@@ -9,7 +9,7 @@ This build is for personal, self-hosted use. All game content and trademarks bel
 Requirements: [Bun](https://bun.sh/) on Windows, macOS or Linux.
 
 ```sh
-cd ScritchyScratchy_FullWeb
+cd web
 PORT=8093 bun run serve.ts
 ```
 
@@ -44,11 +44,11 @@ Cash-out works repeatedly in one session (tested with 10 Day Job tickets, no con
 
 ## Rebuild from source
 
-The Unity project is in `../ScritchyScratchy_FullUnityProject` (Unity **6000.0.83f1** with the WebGL Build Support module). Open it once in Unity so the `Library` folder exists, then build with `BuildWebGL.Build`, either from the Unity menu or from a terminal:
+The Unity project is in `../unity-project` (Unity **6000.0.83f1** with the WebGL Build Support module). Open it once in Unity so the `Library` folder exists, then build with `BuildWebGL.Build`, either from the Unity menu or from a terminal:
 
 ```sh
 "C:/Users/JWT05/UnityEditors/6000.0.83f1/Editor/Unity.exe" -batchmode -nographics -quit \
-  -projectPath "<path to ScritchyScratchy_FullUnityProject>" \
+  -projectPath "<path to unity-project>" \
   -executeMethod BuildWebGL.Build -logFile build.log
 ```
 
@@ -59,7 +59,7 @@ Unity writes `Builds/WebGL/Build/WebGL.*` inside the project. Copy those four fi
 - `WebGL.framework.js` → `Scritchy Scratchy.framework.js`
 - `WebGL.wasm` → `Scritchy Scratchy.wasm`
 
-Copy the whole `Builds/WebGL/StreamingAssets` folder into `ScritchyScratchy_FullWeb/StreamingAssets` too.
+Copy the whole `Builds/WebGL/StreamingAssets` folder into `web/StreamingAssets` too.
 
 Increase `cacheBust` in `app.js` after replacing build files so browsers fetch the new version.
 
@@ -69,7 +69,7 @@ Addressables content is not rebuilt by the player build (`DoNotBuildWithPlayer`)
 
 ```sh
 "C:/Users/JWT05/UnityEditors/6000.0.83f1/Editor/Unity.exe" -batchmode -nographics -quit -buildTarget WebGL \
-  -projectPath "<path to ScritchyScratchy_FullUnityProject>" \
+  -projectPath "<path to unity-project>" \
   -executeMethod BuildAddressablesWebGL.Build -logFile addr.log
 ```
 
