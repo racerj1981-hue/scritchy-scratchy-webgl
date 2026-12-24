@@ -1,0 +1,3909 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 161545b4c7b288e40a87f92843d02d99, type: 2}
+  m_Metadata:
+    m_Items:
+      Array: []
+  m_TableData:
+  - m_Id: 11949189275648
+    m_Localized: Trampo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658902384640
+    m_Localized: Rende pouco, mas é um ganha-pão honesto.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858560
+    m_Localized: Par premiado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104896
+    m_Localized: 2 iguais para GANHAR.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858561
+    m_Localized: Míni sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104897
+    m_Localized: 3 iguais para GANHAR.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858562
+    m_Localized: Macieira
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104898
+    m_Localized: Ganhe $ para cada maçã que encontrar, mas cuidado com os bichinhos!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858563
+    m_Localized: Grana rápida
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104899
+    m_Localized: 3 iguais para GANHAR.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858564
+    m_Localized: Gato rico
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104900
+    m_Localized: Cuidado com as espinhas de peixe!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858565
+    m_Localized: Tudo ou nada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104901
+    m_Localized: A chance de ganhar tudo!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858566
+    m_Localized: Coça-costas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104902
+    m_Localized: Alimente a tartaruga. A comida predileta dela é água-viva, mas tome cuidado, pois as sacolas de plástico são parecidas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858567
+    m_Localized: Dados certos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104903
+    m_Localized: Encontre um número de dados igual ao valor dos mesmos, mas evite tirar um.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858568
+    m_Localized: Bomba
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104904
+    m_Localized: Encontre 2 luzinhas iguais para ganhar!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858571
+    m_Localized: Sorte da raspagem
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 29377603507757056
+    m_Localized: Tamanho da raspagem
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858572
+    m_Localized: Lixeira
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858573
+    m_Localized: Ventilador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24037525348589568
+    m_Localized: Coleção de insígnias
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899264
+    m_Localized: Moeda de estanho
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899265
+    m_Localized: Moeda de alumínio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899266
+    m_Localized: Moeda de cobre
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899267
+    m_Localized: Moeda de bronze
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899268
+    m_Localized: Moeda de ferro
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899269
+    m_Localized: Moeda de aço
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899270
+    m_Localized: Moeda de titânio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093568
+    m_Localized: Moeda de tungstênio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858578
+    m_Localized: Reciclagem
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858579
+    m_Localized: Descarte bilhetes premiados para ganhar {x} vezes a EXP.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858582
+    m_Localized: Mãos macias
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858583
+    m_Localized: -{x}% de chance de quebrar pratos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858584
+    m_Localized: Obsessão por limpeza
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858585
+    m_Localized: +{x}% no Trampo para cada nível atingido.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858592
+    m_Localized: Fortuna própria
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858593
+    m_Localized: +{x}% para bilhetes raspados à mão.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858594
+    m_Localized: Kit básico
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858595
+    m_Localized: Comece com o raspabot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669573996544
+    m_Localized: Mercado noturno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939590
+    m_Localized: Gaste suas fichas no mercado noturno.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939584
+    m_Localized: Kit reforçado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939591
+    m_Localized: O raspabot começa com mais capacidade, força e velocidade.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939585
+    m_Localized: Menos é mais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939592
+    m_Localized: +{x}% em raspadinhas sem maior prêmio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939587
+    m_Localized: Poder do maior prêmio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939594
+    m_Localized: +{x} PS a cada maior prêmio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939588
+    m_Localized: O que os olhos não veem
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939595
+    m_Localized: +{x}% para cada espaço nem um pouco raspado.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939589
+    m_Localized: Desafios
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939596
+    m_Localized: Desbloqueie desafios para dificultar o jogo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093571
+    m_Localized: Memória motora
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093572
+    m_Localized: "Fica disponível após perder a vida uma vez.\n\n+{x}% em todos as raspadinhas."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858602
+    m_Localized: Voltar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858603
+    m_Localized: Redefinir progresso
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858604
+    m_Localized: Sair do jogo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093573
+    m_Localized: 'Atalho: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858607
+    m_Localized: Exclui o jogo salvo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858608
+    m_Localized: Áudio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858609
+    m_Localized: Principal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858610
+    m_Localized: Efeitos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858611
+    m_Localized: Música
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858612
+    m_Localized: Dados salvos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858613
+    m_Localized: Exportar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858614
+    m_Localized: Importar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858615
+    m_Localized: Transfira seus dados salvos entre dispositivos usando um código.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858616
+    m_Localized: Dados salvos copiados para a área de transferência.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858617
+    m_Localized: Área de transferência vazia.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858618
+    m_Localized: A área de transferência não contém dados salvos válidos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858619
+    m_Localized: Falha ao importar dados salvos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846641168384
+    m_Localized: Coleta de dados
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846670528512
+    m_Localized: Coletamos dados de jogabilidade anônimos para aprimorar o jogo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858620
+    m_Localized: Raspadinhas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858621
+    m_Localized: Engenhocas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858622
+    m_Localized: Melhorias
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858623
+    m_Localized: Relatar erro
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858624
+    m_Localized: Indisponível
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858625
+    m_Localized: Em breve
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858626
+    m_Localized: Recompensas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858627
+    m_Localized: Disponível
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858628
+    m_Localized: Prestígio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858630
+    m_Localized: Maior prêmio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23652784350863360
+    m_Localized: Superprêmio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858631
+    m_Localized: Você ganhou {x} em {y}!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858632
+    m_Localized: Agradecemos por jogar a demonstração de Scritchy Scratchy!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502144
+    m_Localized: Agradecemos por jogar a nossa demonstração!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858633
+    m_Localized: Caso tenha gostado do jogo, obtenha a versão completa no Steam ou entre no nosso Discord. Isso ajuda muito!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848064
+    m_Localized: A versão completa está <color=#FFBB00>disponível</color> e inclui diversas raspadinhas novas, desafios e muito mais!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678301728768
+    m_Localized: Caso queira receber notificações sobre o lançamento, <color=#FFB200>adicione o jogo à sua lista de desejos no Steam</color>. Isso ajuda muito!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678339477504
+    m_Localized: "Coletamos dados de jogabilidade anônimos.\nVocê pode recusar a coleta aqui ou no menu de configurações quando quiser."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858634
+    m_Localized: Adicionar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205274718511104
+    m_Localized: Discord
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848065
+    m_Localized: Enquete
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858635
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40932249346048
+    m_Localized: Vantagens
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43096724119552
+    m_Localized: Voltar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44127122006016
+    m_Localized: Máx.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57548009807872
+    m_Localized: Português (Brazilian Portuguese)
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57818311729152
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205487327780864
+    m_Localized: Jogar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205767163355136
+    m_Localized: Configurações
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10231269647360000
+    m_Localized: Menu principal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547840
+    m_Localized: Jogabilidade
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547841
+    m_Localized: Gráficos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547842
+    m_Localized: Aplicar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547843
+    m_Localized: Tela inteira
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17788775349264384
+    m_Localized: Desafios
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751160688640
+    m_Localized: 'Recompensa:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279096069365760
+    m_Localized: 'Preço:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751185854464
+    m_Localized: Indisponível na demonstração
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21048843637067776
+    m_Localized: Abandonar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21053395354488832
+    m_Localized: 'Desafio atual:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919087374336
+    m_Localized: Empréstimo #{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919120928768
+    m_Localized: Quitar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24016050163982336
+    m_Localized: Falência
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24079903140782080
+    m_Localized: Resgatar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27964490526924800
+    m_Localized: Resgatou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785814269952
+    m_Localized: Comprar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047168
+    m_Localized: Equipar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047169
+    m_Localized: Remover
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24391365704982528
+    m_Localized: Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845014024192
+    m_Localized: Catálogo #{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848066
+    m_Localized: Força {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27987378525085696
+    m_Localized: Subiu de nível!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27989411290324992
+    m_Localized: Força muito baixa!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990023545462784
+    m_Localized: Iniciar desafio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990704897564672
+    m_Localized: Coletando dados de relato de erro...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27991786931527680
+    m_Localized: Nv.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578624
+    m_Localized: Este é Scritchy Scratchy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578625
+    m_Localized: Neste jogo, você vai raspar MUITO!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578626
+    m_Localized: Caso costume ter dor no pulso ou sinta algum desconforto durante o jogo, acesse os modos de proteção de pulso nas configurações ou aperte {x} para alterar o modo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578627
+    m_Localized: 'Modos de proteção de pulso:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093574
+    m_Localized: Modo de proteção de pulso
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578628
+    m_Localized: Clássico
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578629
+    m_Localized: Recomendado para pessoas que não sentem dor ou fadiga no pulso.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578630
+    m_Localized: Mover cursor
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578631
+    m_Localized: Recomendado para pessoas que sentem fadiga no pulso.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578632
+    m_Localized: Clicar e segurar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578633
+    m_Localized: Recomendado para pessoas que sentem dor no pulso.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502145
+    m_Localized: 'Dureza: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31539539254939648
+    m_Localized: Créditos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31654840407658496
+    m_Localized: Já tem
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142727
+    m_Localized: Jogo incremental
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142728
+    m_Localized: Comece com todas as engenhocas de automação disponíveis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206592
+    m_Localized: Não leia as letras miúdas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206593
+    m_Localized: Pegue um empréstimo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206604
+    m_Localized: Qual a probabilidade?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206605
+    m_Localized: Ganhe um superprêmio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206606
+    m_Localized: Que azar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206607
+    m_Localized: Quebre 2 pratos seguidos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206610
+    m_Localized: Que sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206611
+    m_Localized: Ganhe o maior prêmio no primeiro bilhete que raspar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789504
+    m_Localized: Por quê?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789505
+    m_Localized: Descarte um bilhete com maior prêmio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789512
+    m_Localized: Correria
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789513
+    m_Localized: Alcance o final em 30 min ou menos após o prestígio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789514
+    m_Localized: Apostar nunca compensa
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789515
+    m_Localized: Perca a vida.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789516
+    m_Localized: Aposta perdida
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789517
+    m_Localized: Perca a vida 2 vezes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789524
+    m_Localized: Ganhou tudo!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789525
+    m_Localized: Raspe Tudo ou Nada sem perder a vida.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123072
+    m_Localized: O seu lucro é reduzido em {x}%.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23991132034605056
+    m_Localized: As raspadinhas ficam {x}% mais caras.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123074
+    m_Localized: O tamanho da sua raspagem é reduzido em {x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123075
+    m_Localized: A velocidade do raspabot é reduzida em {x}%.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123076
+    m_Localized: 1 em {x} raspadinhas será diferente do que você pediu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174621831168
+    m_Localized: Telefone creme
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579904
+    m_Localized: Telefone azul
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287872
+    m_Localized: Telefone moderno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579905
+    m_Localized: Telefone dourado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24370025052676096
+    m_Localized: Lixeira rosa
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579907
+    m_Localized: Lixeira enferrujada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287873
+    m_Localized: Lixeira galáctica
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579908
+    m_Localized: Lixeira dourada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579909
+    m_Localized: Raspabot dourado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579910
+    m_Localized: Prato dourado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287874
+    m_Localized: Raspabot bobinho
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287875
+    m_Localized: Raspabot fofinho
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287876
+    m_Localized: Raspabot espacial
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287877
+    m_Localized: Mesa de mogno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287878
+    m_Localized: Mesa de piquenique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287879
+    m_Localized: Mesa de astronomia
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33113777971830784
+    m_Localized: 'Atual: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116565556218470400
+    m_Localized: Comprar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33418678182518784
+    m_Localized: Chance de símbolo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33473084143869952
+    m_Localized: Máx
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 35614940042334208
+    m_Localized: Há dados salvos mais recentes!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298165727232
+    m_Localized: Abandonar jogo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298211864576
+    m_Localized: Nenhum PS obtido
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36640828569853952
+    m_Localized: Ventilador dourado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36965021740081152
+    m_Localized: Ganhou tudo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36981085735657472
+    m_Localized: Obrigado por jogar!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37697475857784832
+    m_Localized: 'Dar:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37733458733080576
+    m_Localized: Máquina
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38488388452392960
+    m_Localized: Reembolsar PS
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409345114112
+    m_Localized: Praia premiada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057152
+    m_Localized: Ache tesouro na areia. 3 iguais para GANHAR.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057153
+    m_Localized: Cofre invadido
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057154
+    m_Localized: Invada o cofre do banco para ver o que tem dentro.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057155
+    m_Localized: Rumo ao Natal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057156
+    m_Localized: 24 dias até o Natal. Encontre símbolos iguais para ganhar! Você se comportou este ano?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057157
+    m_Localized: Brechó
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057158
+    m_Localized: Que tesouros da moda você vai achar no Roupa Rara? Cuidado com as traças!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057159
+    m_Localized: Frutas do bosque
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057160
+    m_Localized: Colha frutinhas deliciosas e ganhe multiplicadores para aumentar seus prêmios, mas cuidado com os bichinhos!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251456
+    m_Localized: Doces ou travessuras
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251457
+    m_Localized: Ache o melhor doce para a galera. 2 iguais para GANHAR.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251458
+    m_Localized: Caça-níqueis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251459
+    m_Localized: Ache 3 iguais para receber um prêmio e acerte 3 multiplicadores para deixá-los ainda melhor!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251460
+    m_Localized: Booster
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251461
+    m_Localized: Encontre as cartas mais raras e multiplique-as com versões brilhantes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251462
+    m_Localized: O céu é o limite
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251463
+    m_Localized: Hora de ganhar na bolsa de valores, mas tome cuidado com as quedas bruscas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793640931328
+    m_Localized: Velocidade do ventilador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125632
+    m_Localized: Tapete antiderrapante
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125633
+    m_Localized: Bateria do ventilador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125634
+    m_Localized: Carga do ventilador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125635
+    m_Localized: Ofélia
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125636
+    m_Localized: Velocidade da Ofélia
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125637
+    m_Localized: Livro de feitiços
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125638
+    m_Localized: Velocidade da carga do feitiço
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125641
+    m_Localized: Ovo temporizador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125642
+    m_Localized: Capacidade do temporizador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125643
+    m_Localized: Carga do temporizador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736489701376
+    m_Localized: Mesada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255808
+    m_Localized: "Fica disponível após perder a vida duas vezes.\n\nComece com ${x}."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255811
+    m_Localized: Agiota
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255812
+    m_Localized: Os ganhos são multiplicados pela quantidade de empréstimos que você fez.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255813
+    m_Localized: Experiente
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255814
+    m_Localized: Aumenta o nível máximo das raspadinhas em {x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044096
+    m_Localized: Prêmio vitorioso
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044097
+    m_Localized: +{x}% para maior prêmio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044098
+    m_Localized: Perfeccionismo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044099
+    m_Localized: +{x}% em bilhetes totalmente raspados.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044100
+    m_Localized: Coleção
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044101
+    m_Localized: +{x}% por tipo diferente de raspadinha na mesa.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044102
+    m_Localized: Investimento inteligente
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044103
+    m_Localized: +{x}% por nível de raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821312
+    m_Localized: Aprendizado na prática
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821313
+    m_Localized: Bilhetes raspados à mão concedem EXP x{x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298081820672
+    m_Localized: Ventilador elétrico
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375104
+    m_Localized: Adiciona uma bateria para o ventilador ficar ligado por mais tempo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375105
+    m_Localized: Frescor
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375106
+    m_Localized: Comece com o ventilador.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375107
+    m_Localized: Amor pelos animais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375108
+    m_Localized: Comece com a Ofélia.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375109
+    m_Localized: Paladar exigente
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375110
+    m_Localized: A Ofélia joga fora raspadinhas ruins.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375111
+    m_Localized: Automatização total
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375112
+    m_Localized: Comece com o bot de compra.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375113
+    m_Localized: Lava-louças
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375114
+    m_Localized: O raspabot pode lavar pratos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375115
+    m_Localized: Prato da sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375116
+    m_Localized: Acrescenta um maior prêmio e um superprêmio ao Trampo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375117
+    m_Localized: Esponja grande
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375121
+    m_Localized: Magia?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375122
+    m_Localized: Comece com o livro de feitiços.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375123
+    m_Localized: Consumista
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375124
+    m_Localized: Libera compra em massa de raspadinhas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375125
+    m_Localized: Atalhos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375126
+    m_Localized: "Resgatar recompensa: {claimButton}\nDescartar raspadinha: {trashButton}\nComprar várias: {multiBuyButtons}\nUsar feitiço: {spellButton}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375127
+    m_Localized: Reembolso
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375128
+    m_Localized: '{x}% de chance de raspadinhas descartadas serem reembolsadas com uma nova raspadinha.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569408
+    m_Localized: Sorte suprema
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569409
+    m_Localized: "Fica disponível após perder a vida três vezes.\n\nSuperprêmios são mais comuns. "
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569410
+    m_Localized: Viagem no tempo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569411
+    m_Localized: "Fica disponível após perder a vida quatro vezes.\n\nComece com o ovo temporizador."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966179155968
+    m_Localized: Cinto de ferramentas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966221099008
+    m_Localized: Comece com {y}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43582816988864512
+    m_Localized: Moeda básica
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060601774080
+    m_Localized: PoderosoPratão5000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717120
+    m_Localized: Trampo não tem limite de nível e sobe de nível duas vezes mais rápido.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717121
+    m_Localized: Outro patamar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717122
+    m_Localized: -{x}% de EXP necessária para subir o nível das raspadinhas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44311187494244352
+    m_Localized: Máx
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942042841088
+    m_Localized: Raspabot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589824
+    m_Localized: Velocidade do raspabot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589825
+    m_Localized: Capacidade do raspabot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589826
+    m_Localized: Força do raspabot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589827
+    m_Localized: Bot de compra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978432
+    m_Localized: "Gostou de Scritchy Scratchy?\nDeixe uma avaliação!"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978433
+    m_Localized: Há dados salvos mais recentes!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978434
+    m_Localized: Pacote de Apoiadores
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978435
+    m_Localized: Mesa cheia
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978436
+    m_Localized: Risco total
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978437
+    m_Localized: Perca a vida 3 vezes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978438
+    m_Localized: A casa sempre ganha
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978439
+    m_Localized: Perca a vida 4 vezes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978440
+    m_Localized: Gatinha malvada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978441
+    m_Localized: Deixe a Ofélia te levar à falência.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978442
+    m_Localized: Gata da sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978443
+    m_Localized: Faça a Ofélia raspar um superprêmio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172736
+    m_Localized: Trampo de sucesso
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172737
+    m_Localized: Ganhe um maior prêmio no Trampo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172738
+    m_Localized: Um de cada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172739
+    m_Localized: Coloque todas as raspadinhas diferentes dos 4 catálogos na mesa ao mesmo tempo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172740
+    m_Localized: Sequência de vitórias
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172741
+    m_Localized: Ganhe um maior prêmio em todas as raspadinhas de todos os 4 catálogos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172742
+    m_Localized: Catálogo ignorado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172743
+    m_Localized: Raspe o Tudo ou Nada com um catálogo ainda na mesa.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172744
+    m_Localized: Todo o dinheiro do mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172745
+    m_Localized: Compre algo mais caro do que a economia mundial.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172746
+    m_Localized: Hora da soneca
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172747
+    m_Localized: Ganhe 1Sx enquanto fica ausente por pelo menos 5 min.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172748
+    m_Localized: Raspadinha da sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172749
+    m_Localized: Ganhe um prêmio que seja pelo menos 1000 vezes maior do que o custo da raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172750
+    m_Localized: Grande lucro
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172751
+    m_Localized: Ganhe um prêmio que seja pelo menos 10.000 vezes maior do que o custo da raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172752
+    m_Localized: Aposta de alto nível
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172753
+    m_Localized: Ganhe um prêmio que seja pelo menos 100.000 vezes maior do que o custo da raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172754
+    m_Localized: Clicar é bom demais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172755
+    m_Localized: Tenha uma pilha de 100 ou mais bilhetes raspados no raspabot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367040
+    m_Localized: Árvore de habilidades no máximo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367041
+    m_Localized: Compre todas as melhorias de prestígio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367042
+    m_Localized: Visita ao mercado noturno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367043
+    m_Localized: Compre e equipe um item cosmético.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367046
+    m_Localized: Ganha-pão honesto
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367047
+    m_Localized: Obtenha $2000 sem comprar uma raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367048
+    m_Localized: Vício em trabalho
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367049
+    m_Localized: Obtenha $20M sem comprar uma raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367050
+    m_Localized: Drenagem de alma
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367051
+    m_Localized: Crie uma alma artificial.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367052
+    m_Localized: Não é tecnologia, é feitiçaria
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367053
+    m_Localized: Use magia para raspar um bilhete.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367054
+    m_Localized: Máquina do tempo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367055
+    m_Localized: Melhore o ovo temporizador para a velocidade x5.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367056
+    m_Localized: Caça-conquistas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367057
+    m_Localized: Obtenha todas as conquistas do jogo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367059
+    m_Localized: Lixeira arborizada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367060
+    m_Localized: Lixeira clássica
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367061
+    m_Localized: Raspabot imundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367062
+    m_Localized: Raspabot da selva
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367063
+    m_Localized: Mesa suja
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367064
+    m_Localized: Mesa coberta de vegetação
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367065
+    m_Localized: Mesa chique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367066
+    m_Localized: Ventilador do amor
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367067
+    m_Localized: Ventilador fajuto
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367068
+    m_Localized: Ventilador noturno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367069
+    m_Localized: Ventilador verde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367070
+    m_Localized: Ofélia branca
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367071
+    m_Localized: Ofélia escaminha
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367072
+    m_Localized: Ofélia alienígena
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367073
+    m_Localized: Ofélia-sapo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367074
+    m_Localized: Ofélia cinza
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367075
+    m_Localized: Ofélia laranja
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367076
+    m_Localized: Bot de compra rosa
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367077
+    m_Localized: Bot de compra patife
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367078
+    m_Localized: Bot de compra de ficção científica
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367079
+    m_Localized: Bot de compra vegetal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367080
+    m_Localized: Bot de compra dos anos 90
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367081
+    m_Localized: Bot de compra milionário
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367082
+    m_Localized: Ovo temporizador bonito
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367083
+    m_Localized: Ovo temporizador inteligente
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367084
+    m_Localized: Ovo temporizador cintilante
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367085
+    m_Localized: Ovo temporizador de ampulheta
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367087
+    m_Localized: Desenvolvido por Lunch Money Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367088
+    m_Localized: Distribuído por Funday Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367089
+    m_Localized: 'Música: Clothing Club'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367090
+    m_Localized: 'Localização: ECI Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367091
+    m_Localized: Testadores
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561344
+    m_Localized: Agradecimento especial
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561345
+    m_Localized: Criadores de conteúdo incríveis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561346
+    m_Localized: Sons de Zapsplat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561347
+    m_Localized: Design e arte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561348
+    m_Localized: Programação e áudio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561349
+    m_Localized: Design e arte da tartaruga
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561350
+    m_Localized: Áudio adicional
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561351
+    m_Localized: Marketing
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561352
+    m_Localized: Produto
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561353
+    m_Localized: Empresa
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561354
+    m_Localized: Análise de dados
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561355
+    m_Localized: Testes e comunidade
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561356
+    m_Localized: Conteúdo e visuais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561357
+    m_Localized: Vídeo e trailer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561358
+    m_Localized: Controle de qualidade
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132389621760
+    m_Localized: Velocidade de compra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132423176192
+    m_Localized: Velocidade de dobra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350523256832
+    m_Localized: Compra restaurada.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005568
+    m_Localized: Restaurar compras
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005569
+    m_Localized: Isso excluirá o seu jogo salvo. Tem certeza?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005570
+    m_Localized: Excluir jogo salvo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350565199872
+    m_Localized: Cancelar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47132781832802304
+    m_Localized: Avaliar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47133651920195584
+    m_Localized: Falha na compra.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47195646577053696
+    m_Localized: Autorizar coleta de dados
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213476978368512
+    m_Localized: Fashionista
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117248
+    m_Localized: Compre todos os itens cosméticos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367058
+    m_Localized: Telefone velho
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117249
+    m_Localized: Ovo temporizador Fabergé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575561277440
+    m_Localized: Produção e bateria
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248960
+    m_Localized: Teclado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248961
+    m_Localized: Baixo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48313178872782848
+    m_Localized: 'Chance de vitória: {x}%'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126224969728
+    m_Localized: Vestiu a camisa
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126262718464
+    m_Localized: Entregue o Tudo ou Nada vencedor para a corporação.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 50512184428171264
+    m_Localized: "Caso queira apoiar o desenvolvimento de Scritchy Scratchy, temos algo perfeito para você. O Pacote de Apoiadores inclui:\n\nLixeira dourada!\nTelefone dourado!\nRaspabot dourado!\nVentilador dourado! \nNossa imensa gratidão <3\n\nAviso importante: \nItens dourados não afetam a jogabilidade. Compre esse pacote para demonstrar o seu apoio ao jogo, à Lunch Money (desenvolvedora) e à Funday (editora)."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324639178752
+    m_Localized: "Desafio\nconcluído"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316096
+    m_Localized: Vibração
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316097
+    m_Localized: Limite de quadros/s
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316098
+    m_Localized: Sem limite
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316099
+    m_Localized: '{x} quadros/s'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316100
+    m_Localized: VSync
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019283058688
+    m_Localized: Localização adicional
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001728
+    m_Localized: Turco
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001729
+    m_Localized: Italiano
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287689793536
+    m_Localized: Realizar prestígio?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287731736576
+    m_Localized: Abandone a partida quando quiser no menu de pausa.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 67020763881504768
+    m_Localized: Reembolsar fichas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694513393664
+    m_Localized: Cansou do seu trampo?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531008
+    m_Localized: Eu tenho a solução pra você...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531009
+    m_Localized: Raspadinhas!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531010
+    m_Localized: Demora um pouco pra raspar essas, né?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531011
+    m_Localized: Relaxa. Seus problemas acabaram agora com as melhorias!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531012
+    m_Localized: Melhorando a ferramenta, raspar fica uma moleza!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531013
+    m_Localized: Vai por mim, você vai precisar dessa força pras raspadinhas mais duras depois...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531014
+    m_Localized: E dá até pra melhorar a sorte. Que maravilha!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531015
+    m_Localized: Opa, chegou uma nova raspadinha pra você!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531016
+    m_Localized: Essa tem prêmios bem melhores...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531017
+    m_Localized: Mas você vai precisar de mais sorte pra ganhar eles...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531018
+    m_Localized: Cansou de raspar os bilhetes à mão?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531019
+    m_Localized: O ventilador é ótimo e tudo isso...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531020
+    m_Localized: Mas às vezes é bom guardar as raspadinhas pra depois.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531021
+    m_Localized: É pra isso que serve o tapete antiderrapante!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531022
+    m_Localized: Não dá pra ganhar sempre. Às vezes a gente perde.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531023
+    m_Localized: Mas relaxa. Dá pra simplesmente jogar fora.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531024
+    m_Localized: Que deselegante! São edição limitada.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531025
+    m_Localized: Não deu certo dessa vez...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531026
+    m_Localized: 'A gente vai precisar de mais sorte. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531027
+    m_Localized: Vamos recomeçar. Limpa tudo aqui.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531028
+    m_Localized: Eu vou preparar as novas raspadinhas!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531029
+    m_Localized: 'Quer um empréstimo? '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531030
+    m_Localized: Tranquilo. Eu vou te mandar o contrato.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531031
+    m_Localized: Não precisa ler as letras miúdas, basta assinar embaixo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531032
+    m_Localized: 'A gente tem um novo produto incrível pra você. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531033
+    m_Localized: Um aparelho especial pra facilitar o uso do seu raspabot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531034
+    m_Localized: Um ventilador de mesa! Clique nele e segure pra soprar as raspadinhas direto pro raspabot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531035
+    m_Localized: Parece que você tá com problemas financeiros.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531036
+    m_Localized: Relaxa, dá pra pegar um empréstimo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531037
+    m_Localized: A gente tem a solução perfeita pra você se precisar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531038
+    m_Localized: Me liga que eu te mando o contrato.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531039
+    m_Localized: O quê? Alô...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531040
+    m_Localized: Por que tá me ligando se não precisa de dinheiro?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531041
+    m_Localized: Eu não tenho tempo pra ficar de papo. Me liga se ficar no vermelho.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531042
+    m_Localized: Se quiser o empréstimo, vai ter que assinar o documento.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531043
+    m_Localized: 'Se não quiser, é só jogar no lixo. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531044
+    m_Localized: Você pode ficar admirando tudo que já conquistou na coleção de insígnias.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531045
+    m_Localized: E conferir o que ainda tem pra conquistar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531046
+    m_Localized: Tem até algumas recompensas pra coletar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531047
+    m_Localized: Você tá brincando com fogo! Se tiver 3 empréstimos e for à falência, os banqueiros não vão deixar barato.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531048
+    m_Localized: Tá dado o recado...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531049
+    m_Localized: Quando for raspar a Macieira, cuidado com os bichinhos!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531050
+    m_Localized: Se achar um bichinho, não raspe!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531051
+    m_Localized: Os bichinhos só reduzem o valor do prêmio se forem raspados por inteiro.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531052
+    m_Localized: Ótima decisão...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531053
+    m_Localized: Aliás, os nossos empréstimos têm uma taxa de juros de 6000%.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531054
+    m_Localized: Pra garantir o pagamento, você vai receber um efeito negativo aleatório até que o empréstimo seja liquidado.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531055
+    m_Localized: Veja as informações do seu empréstimo no canto superior direito.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531056
+    m_Localized: Temos algumas novas raspadinhas exclusivas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531057
+    m_Localized: Elas estão disponíveis apenas para clientes leais.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531058
+    m_Localized: Elas são bem mais rígidas do que as outras.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531059
+    m_Localized: Caso não consiga avançar, sempre é possível realizar o prestígio para gastar seus PS.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531060
+    m_Localized: 'Droga! '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531061
+    m_Localized: Achei que fosse dar certo dessa vez.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531062
+    m_Localized: Mas, mesmo com tanta sorte assim, ainda nem chegamos perto.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531063
+    m_Localized: Agora a coisa ficou séria.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531064
+    m_Localized: Limpa essa bagunça. Eu vou fazer umas ligações.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531065
+    m_Localized: Olha, eu não tenho muito tempo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531066
+    m_Localized: Eu criei um aparelho que transforma dinheiro em ALMAS!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531067
+    m_Localized: Ele vai te ajudar a sobreviver ao Tudo ou Nada. Cada alma te dá mais uma chance na raspadinha.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531068
+    m_Localized: Eu coloquei na loja de engenhocas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531069
+    m_Localized: NÃO CONTA PRA NINGUÉM!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531070
+    m_Localized: Não dá pra saber o que vão fazer com isso.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531071
+    m_Localized: AAAHHH! ISSO! ISSO! ISSO!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531072
+    m_Localized: EU CONSEGUI! ATÉ QUE ENFIM!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531073
+    m_Localized: RÁ HA HA HA HA HA HA! He he he he he...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531074
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531075
+    m_Localized: Não importa o que aconteça, NÃO resgate essa recompensa...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531076
+    m_Localized: Eu passo aí daqui a pouco pra coletar!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531077
+    m_Localized: Hum...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531078
+    m_Localized: Ainda falta muito.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531079
+    m_Localized: Os dados sugerem que, se continuar nesse nível de sorte...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531080
+    m_Localized: Toda a população mundial morreria antes de a gente vencer...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531081
+    m_Localized: Vou ter que pedir pro departamento de pesquisa aprovar umas raspadinhas experimentais...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531082
+    m_Localized: Beleza, vamos falar sobre isso quando você voltar. Dá um jeito no cadáver e volta VOANDO!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531083
+    m_Localized: Pode deixar...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531084
+    m_Localized: Ah, até que enfim, que incrível...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531085
+    m_Localized: Tá sentindo?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531086
+    m_Localized: Sentindo o quê?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531087
+    m_Localized: Estamos perto! As chances estão melhorando...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531088
+    m_Localized: Com essa quantidade de sorte, a gente só vai precisar realizar mais uns mil testes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531089
+    m_Localized: Aí devemos conseguir vencer!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531090
+    m_Localized: MAIS UNS MIL?!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531091
+    m_Localized: E as cobaias?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531092
+    m_Localized: Isso não importa. NINGUÉM CHEGOU TÃO PERTO ASSIM!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531093
+    m_Localized: Estamos perto. A gente só tem que ter paciência.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531094
+    m_Localized: Limpa essa bagunça e prepara a próxima cobaia.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531095
+    m_Localized: Isso é loucura!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531096
+    m_Localized: Mais quantos vão ter que perder a vida?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531097
+    m_Localized: Quantos forem necessários!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531098
+    m_Localized: Você quer isso tanto quanto eu! FALTA TÃO POUCO AGORA!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531099
+    m_Localized: Precisa de ajuda pra coletar os lucros do raspabot?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531100
+    m_Localized: A Ofélia pode te ajudar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531101
+    m_Localized: E ela é fofinha!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531102
+    m_Localized: Eu vou te contar um segredinho...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531103
+    m_Localized: A gente tem umas raspadinhas especiais pra quem gasta bastante.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531104
+    m_Localized: Ah, e essas dão 25 PS por maior prêmio!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531105
+    m_Localized: Ao longo dos anos, a gente tentou de tudo...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531106
+    m_Localized: Até magia das trevas...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531107
+    m_Localized: E, mesmo sem os resultados que a gente queria, transformamos ela em um produto.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531108
+    m_Localized: Agora você também pode usar magia pra raspar aqueles bilhetes mais rígidos!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531109
+    m_Localized: Eu tava pensando aqui...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531110
+    m_Localized: Você fiel a gente há tanto tempo...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531111
+    m_Localized: Eu vou te oferecer um bot de compra pra te ajudar a comprar raspadinhas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531112
+    m_Localized: Esse é o último catálogo, com as nossas raspadinhas mais caras!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531113
+    m_Localized: Elas são mais poderosas do que qualquer outra e dão 125 PS por maior prêmio!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531114
+    m_Localized: E você é a primeira pessoa que vai raspá-las!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531115
+    m_Localized: E se eu te dissesse que a gente fez um aparelho capaz de manipular o tempo?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531116
+    m_Localized: Pois pode acreditar!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531117
+    m_Localized: O ovo temporizador acelera o tempo de todas as suas outras engenhocas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531118
+    m_Localized: Então relaxa e fica vendo o dinheiro entrando!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531120
+    m_Localized: Pressione e segure o botão
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531119
+    m_Localized: Pular
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531121
+    m_Localized: Tiragem limitada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531122
+    m_Localized: Vença com menos de 400 bilhetes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531123
+    m_Localized: Chegue aos créditos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531124
+    m_Localized: Mundo começa rápido em toda partida
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531127
+    m_Localized: Chegue aos créditos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531128
+    m_Localized: A bateria do ventilador nunca acaba
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531129
+    m_Localized: Modo 2048
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531130
+    m_Localized: Só pode comprar o Trabalho; quando 2 bilhetes iguais ficam próximos, eles se combinam no nível seguinte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531131
+    m_Localized: Morra 3 vezes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531132
+    m_Localized: Comece toda partida com $10.000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531135
+    m_Localized: Morra 2 vezes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531136
+    m_Localized: +100 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531137
+    m_Localized: Erro de impressão
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531138
+    m_Localized: Cada bilhete está sem X casas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531139
+    m_Localized: Chegue aos créditos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531140
+    m_Localized: Sua moeda raspa uma área maior
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531143
+    m_Localized: Compre o Ovo temporizador
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531144
+    m_Localized: Todos os bilhetes começam no nível 2
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531145
+    m_Localized: Desafio concluído!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531146
+    m_Localized: 'Meta:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531147
+    m_Localized: 'Bilhetes restantes: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 100699591928700928
+    m_Localized: Desafio fracassado!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 83815325303300096
+    m_Localized: Sensibilidade do ponteiro
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074560
+    m_Localized: Pular
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074561
+    m_Localized: Segure o botão.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074562
+    m_Localized: Desafio concluído!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074563
+    m_Localized: 'Objetivo:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074564
+    m_Localized: 'Raspadinhas restantes: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074565
+    m_Localized: O desafio falhou!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268864
+    m_Localized: Apenas engenhocas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268865
+    m_Localized: Raspadinhas só podem ser compradas, raspadas e resgatadas por engenhocas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268866
+    m_Localized: Perca a vida 4 vezes e conclua pelo menos 4 desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268867
+    m_Localized: Ofélia inicia rápido em todo jogo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268868
+    m_Localized: Empréstimos impagáveis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268869
+    m_Localized: Comece com 3 empréstimos altos, sem lixeira e cada símbolo fica oculto até ser totalmente raspado.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268870
+    m_Localized: Perca a vida 1 vez.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268871
+    m_Localized: +50 PS.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268872
+    m_Localized: Sem influência da sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268873
+    m_Localized: Sem melhorias de sorte, mas o valor do maior prêmio é multiplicado por 1000 e valor do superprêmio é multiplicado por 1.000.000.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268874
+    m_Localized: Chegue aos créditos e conclua pelo menos 5 desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268875
+    m_Localized: A bateria do ventilador elétrico nunca acaba.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268876
+    m_Localized: Estoque limitado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268877
+    m_Localized: Você só pode comprar 15 raspadinhas, mas começa com $8000 e tudo desbloqueado até a Macieira.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268878
+    m_Localized: Perca a vida 2 vezes e conclua pelo menos 1 desafio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268879
+    m_Localized: Todas as raspadinhas iniciam no nível 2.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268880
+    m_Localized: Combinação de raspadinhas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268881
+    m_Localized: Você só pode comprar pratos, mas eles se combinam e viram raspadinhas de níveis maiores.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268882
+    m_Localized: Perca a vida 2 vezes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268883
+    m_Localized: Esponja ainda maior
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268884
+    m_Localized: Erro de impressão
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268885
+    m_Localized: As raspadinhas são impressas. Se a impressora ficar com pouca tinta, pode haver erros de impressão, e, se a tinta acabar, o jogo acaba.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268886
+    m_Localized: Perca a vida 3 vezes e conclua pelo menos 2 desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268887
+    m_Localized: Inicie cada jogo com $10.000.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203362910208
+    m_Localized: Tinta
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545025
+    m_Localized: Saco da sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545026
+    m_Localized: Você só pode comprar sacos da sorte que contêm uma seleção aleatória de raspadinhas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545027
+    m_Localized: Perca a vida 3 vezes e conclua pelo menos 1 desafio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545028
+    m_Localized: Tudo misturado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545029
+    m_Localized: As raspadinhas têm símbolos aleatórios de outras raspadinhas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545030
+    m_Localized: Perca a vida 4 vezes e conclua pelo menos 3 desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545031
+    m_Localized: Saco marrom
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545032
+    m_Localized: Saco azul
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545033
+    m_Localized: Saco roxo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545034
+    m_Localized: Saco dourado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545035
+    m_Localized: Saco de diamante
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545036
+    m_Localized: '???'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545037
+    m_Localized: Andei fuçando no departamento de pesquisa e desenvolvimento e descobri uma maneira de acessar o catálogo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545038
+    m_Localized: É isso!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545039
+    m_Localized: Desculpe por tudo...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192787623936
+    m_Localized: +250 PS.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192808595456
+    m_Localized: +1000 PS.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274196639744
+    m_Localized: Fornalha de raspadinhas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416960
+    m_Localized: Alimente a fornalha para sobreviver. Use a raspadinha mais cara que você já desbloqueou para repor o combustível até 100%.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416961
+    m_Localized: Chegue aos créditos e conclua pelo menos 8 desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416962
+    m_Localized: Novo catálogo e ganhos de PS multiplicados por 5
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702883192832
+    m_Localized: Aprendiz dos desafios
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358656
+    m_Localized: Conclua 1 desafio.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358657
+    m_Localized: Principiante dos desafios
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358658
+    m_Localized: Conclua 5 desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358659
+    m_Localized: Especialista dos desafios
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358660
+    m_Localized: Conclua todos os desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358661
+    m_Localized: Chega de apostas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358662
+    m_Localized: Encontre e raspe a sede da Scritchy Scratchy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590574088192
+    m_Localized: Não era pra essas raspadinhas serem lançadas. Elas são bizarras... e perigosas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059712
+    m_Localized: Tome cuidado... Acho que as pessoas estão começando a suspeitar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059713
+    m_Localized: Esse mapa mostra a localização da sede secreta deles!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059714
+    m_Localized: Mas só a localização não vai ser o bastante...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059715
+    m_Localized: Você vai precisar de muita força para acabar com eles!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254016
+    m_Localized: Boa sorte, camarada.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254017
+    m_Localized: Nunca pensei que te colocariam sob proteção de testemunhas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254018
+    m_Localized: E sinto muito por terem confiscado todo o seu dinheiro...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254019
+    m_Localized: A corporação foi derrotada, mas as autoridades ainda estão investigando.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254020
+    m_Localized: Parece que essa conspiração existe há centenas de anos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108601403449188352
+    m_Localized: -1 alma
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108693737164210176
+    m_Localized: Haverá um novo catálogo no próximo jogo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108986065166180352
+    m_Localized: Aperte {trashButton} para jogar a raspadinha fora.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203140612096
+    m_Localized: Pedra rúnica
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607040
+    m_Localized: Uma pedra ancestral cheia de magia. Rígida demais para raspar à mão ou com engenhocas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866286006272
+    m_Localized: Mão da morte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866306977792
+    m_Localized: Jogue com a morte. Encontre 2 iguais para ganhar, mas um ás custará a sua alma!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607043
+    m_Localized: Documentos internos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607044
+    m_Localized: Cartas de um remetente desconhecido. Algumas são bem antigas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175882297344
+    m_Localized: Tempo de combinação
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175894880256
+    m_Localized: Contagem de combinações
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866319560704
+    m_Localized: '[Para uso interno]'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074566
+    m_Localized: Entrega errada!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074567
+    m_Localized: Pode haver erro de impressão em {min}-{max}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336707527106560
+    m_Localized: Exporta / Importa dados salvos em dispositivos diferentes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330568245075968
+    m_Localized: Carregando.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330625790926848
+    m_Localized: Dados salvos carregados!\nInsira este código no seu outro dispositivo.\n
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330967194689536
+    m_Localized: Falha ao carregar dados salvos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331120219676672
+    m_Localized: Baixando dados salvos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074568
+    m_Localized: Não foi possível baixar os dados salvos.\nSeu código pode estar incorreto ou ter expirado.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331460616806400
+    m_Localized: Falha ao importar dados salvos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104171742753185792
+    m_Localized: Insira o seu código abaixo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 109033756034244608
+    m_Localized: Disponível no jogo completo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 110118038492323840
+    m_Localized: Este jogo salvo foi criado na versão completa e não pode ser usado na demo. Quer excluí-lo e começar de novo?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626304
+    m_Localized: Os desafios mudam o jeito de jogar!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626305
+    m_Localized: 'Tempo:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626306
+    m_Localized: 'Melhor tempo:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072959873024
+    m_Localized: Manter salvamento
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072993427456
+    m_Localized: Você perderá seu progresso até na versão completa. Tem certeza de que deseja continuar?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 111290069225037824
+    m_Localized: Zoom habilitado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170207134539776
+    m_Localized: Jogo salvo atual
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170301795786752
+    m_Localized: Novo jogo salvo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114171587471597568
+    m_Localized: Tempo de jogo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857348
+    m_Localized: Bebê da produção
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857349
+    m_Localized: Programação adicional
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857350
+    m_Localized: Design de jogo adicional
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857351
+    m_Localized: Versões e otimizações
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857352
+    m_Localized: E ainda nem descobriram tudo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857353
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857354
+    m_Localized: Mas pelo menos acabou agora.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857355
+    m_Localized: Ah, aliás, eu tenho um presente de despedida pra você.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116195620556021760
+    m_Localized: Suas melhorias de prestígio ficam inativas durante os desafios.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882785374208
+    m_Localized: Olha só… É dívida que não acaba mais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957120
+    m_Localized: Desculpa, mas vou ter que te dar alguns dos nossos piores empréstimos pra garantir que você pague tudo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957121
+    m_Localized: Esse desafio vai dar um trabalhão…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957122
+    m_Localized: Ah, e dessa vez nada de espiar os símbolos nem de jogar fora as raspadinhas ruins
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957123
+    m_Localized: Ha ha! O pessoal da pesquisa e desenvolvimento fez de novo!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957124
+    m_Localized: A gente nem precisa te vender raspadinhas pra você continuar APOSTANDO
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957125
+    m_Localized: Neste desafio, os pratos se combinam e viram raspadinhas Par premiado. Elas se combinam e viram o próximo tipo de raspadinha, e assim por diante!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957126
+    m_Localized: Temos algumas melhorias especiais de combinação pra este desafio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957127
+    m_Localized: Tempo de combinação faz suas raspadinhas se combinarem mais rápido
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957128
+    m_Localized: E Contagem de combinações permite combinar mais raspadinhas ao mesmo tempo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957129
+    m_Localized: Que época boa pra se estar vivo!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957130
+    m_Localized: Neste desafio, temos pouquíssimas raspadinhas disponíveis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957131
+    m_Localized: Você vai precisar planejar melhor que o normal… e contar com a sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957132
+    m_Localized: Colocamos um botão de reinício rápido pra facilitar as novas tentativas…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957133
+    m_Localized: Você vai precisar dele… Esse desafio pode levar algumas tentativas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957134
+    m_Localized: Este desafio tem algumas melhorias especiais pra te dar uma chance de vencer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957135
+    m_Localized: 'Subir de nível é simples: aumenta o nível de todas as suas raspadinhas'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957136
+    m_Localized: 'Reiniciar e multiplicar é um pouco diferente: adiciona um multiplicador a todos os ganhos futuros, mas tira todas as raspadinhas da mesa e deixa seu dinheiro em 10'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957137
+    m_Localized: Hum…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957138
+    m_Localized: Neste desafio, tiramos todas as raspadinhas da loja. Agora, só dá pra conseguir raspadinhas comprando sacos da sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957139
+    m_Localized: Não gosto disso…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345728
+    m_Localized: Sacos da sorte são uma enganação óbvia. Só servem pra vender mercadoria velha que ninguém queria
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345729
+    m_Localized: É tudo na sorte, e as chances nunca estão do seu lado
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345730
+    m_Localized: Eu sei o que você tá pensando, e a resposta é não
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345731
+    m_Localized: Não tem nada a ver com raspadinhas!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345734
+    m_Localized: Tô vendo que você descobriu como imprimir suas próprias raspadinhas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345735
+    m_Localized: Sim, eu sei que sai mais barato e que, por algum motivo, a nossa máquina não percebe a diferença
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345736
+    m_Localized: Ela até paga o triplo se você imprimir um x3 em qualquer lugar da raspadinha
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345737
+    m_Localized: A gente PRECISA consertar isso!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345738
+    m_Localized: Mas não vai pensando que vai ser fácil
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345739
+    m_Localized: Impressoras domésticas dão erro direto, e você precisa ficar repondo a tinta
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345740
+    m_Localized: E ouvi dizer que o preço da tinta tá subindo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345743
+    m_Localized: Não me pergunta
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345744
+    m_Localized: Não faço ideia do que tá acontecendo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345745
+    m_Localized: Neste desafio, você não vai poder tocar nas raspadinhas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345746
+    m_Localized: É que a gente tá tentando substituir todo mundo que raspa os bilhetes à mão
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345747
+    m_Localized: Esse conjunto ainda é só um protótipo e precisa de alguém pra operar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345748
+    m_Localized: Mas no futuro a gente não vai precisar de humanos… só de máquinas raspando sem parar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345749
+    m_Localized: E da Ofélia, é claro. A Ofélia é insubstituível
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345750
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345751
+    m_Localized: Ah, cuidado com as raspadinhas arriscadas. A Ofélia resgata qualquer uma que caia nas patinhas dela
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345752
+    m_Localized: E se você falir, vai ter que começar de novo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345753
+    m_Localized: Este desafio recria a época em que ainda não existiam melhorias de sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345754
+    m_Localized: Naquele tempo, você tinha que contar só com a própria sorte
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345755
+    m_Localized: Mas os maiores prêmios eram bem mais altos, já que a gente quase nunca precisava pagar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345756
+    m_Localized: Tá esfriando lá fora, e este lugar não tem isolamento térmico
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345757
+    m_Localized: Mas relaxa, instalamos uma fornalha na sua lixeira pra te manter aquecido
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345758
+    m_Localized: Recomendo usar as suas raspadinhas mais caras como combustível. Elas dão mais calor
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345759
+    m_Localized: Não deixe o fogo da fornalha apagar de jeito nenhum!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116568494311645184
+    m_Localized: A versão completa está disponível! Caso tenha gostado do jogo, <color=#FFB200>adquira-o no Steam</color>. Isso ajuda muito!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739251691520
+    m_Localized: Chinês tradicional
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857344
+    m_Localized: Tcheco
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857345
+    m_Localized: Vietnamita
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857346
+    m_Localized: Ucraniano
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857347
+    m_Localized: Romeno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958386338308096
+    m_Localized: Sem efeito neste desafio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958826085916672
+    m_Localized: 'Recorde:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117050182590439424
+    m_Localized: Este código expira em 30 minutos.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117098753163436032
+    m_Localized: Arte adicional
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 119632385165926400
+    m_Localized: Você abandonará a partida atual e não receberá PS. Tem certeza?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932112666624
+    m_Localized: Qual jogo salvo quer manter?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832448
+    m_Localized: Seu progresso está salvo neste dispositivo. A sincronização com a nuvem está pendente.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832449
+    m_Localized: Seu progresso está salvo na nuvem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832450
+    m_Localized: Confira seus jogos salvos na nuvem. Escolha um para continuar a sincronização.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832451
+    m_Localized: Jogo salvo na nuvem {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832452
+    m_Localized: "Tempo de jogo: {0}\nSalvo em: {1}\nPrestígio: {2}\nTotal de PS obtidos: {3}\nDesafios concluídos: {4}\nAto: {5}\nNo momento: {6}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832453
+    m_Localized: Escolher jogo salvo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832454
+    m_Localized: Depois que você escolher um jogo salvo, o outro será excluído.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832455
+    m_Localized: Você encerrará a partida atual e receberá PS, mas a história não avançará. Tem certeza?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339840
+    m_Localized: Subir de nível
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339841
+    m_Localized: Reiniciar e multiplicar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686272
+    m_Localized: Erro no arquivo de salvamento
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686273
+    m_Localized: Não foi possível ler o arquivo de salvamento
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121766481837072384
+    m_Localized: Neerlandês
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952494739456
+    m_Localized: Este jogo salvo na nuvem é de antes de você redefinir seu progresso.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952519905280
+    m_Localized: Prestígio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256512
+    m_Localized: Recuperar progresso
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256513
+    m_Localized: Vamos tentar recuperar seu progresso perdido com base nas suas conquistas. Como elas fornecem apenas informações limitadas, não será possível recuperar todo o progresso. Quer continuar?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256514
+    m_Localized: Você lembra em que ato estava?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256515
+    m_Localized: 'O progresso recuperado será integrado ao seu jogo salvo, e a partida atual será abandonada. O resultado final será:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256516
+    m_Localized: 'Ato: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256517
+    m_Localized: 'JP: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256518
+    m_Localized: 'Fichas: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256519
+    m_Localized: 'Insígnias: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256520
+    m_Localized: 'Desafios concluídos: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256521
+    m_Localized: Todos os desafios concluídos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256522
+    m_Localized: Final visto
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256523
+    m_Localized: Tem certeza de que quer continuar?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122470683852840960
+    m_Localized: Recuperar e reiniciar a partida
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122476227921616896
+    m_Localized: Seu progresso já inclui tudo o que suas conquistas comprovam. Nada a recuperar.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995904
+    m_Localized: Agora mesmo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995905
+    m_Localized: Há {0} minutos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995906
+    m_Localized: Hoje, {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995907
+    m_Localized: Ontem, {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995908
+    m_Localized: 1 minuto
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995909
+    m_Localized: '{0} minutos'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995910
+    m_Localized: 1 hora
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995911
+    m_Localized: '{0} horas'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995912
+    m_Localized: Desafio “{0}”
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995913
+    m_Localized: Partida normal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995914
+    m_Localized: Escolhendo a próxima partida
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122509529734881280
+    m_Localized: 'Dinheiro: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122584865839423488
+    m_Localized: Não foi possível carregar suas conquistas da nuvem. Verifique se você está conectado à sua conta e tente novamente.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122597760564371456
+    m_Localized: OK
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423296
+    m_Localized: Não foi possível zerar seu progresso. Tente novamente.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423297
+    m_Localized: Não foi possível restaurar sua compra. Verifique se você está conectado à sua conta e tente novamente.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226624
+    m_Localized: Conflito com o jogo salvo na nuvem
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226625
+    m_Localized: Escolher jogo salvo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 126958191932252160
+    m_Localized: Melhorias de prestígio compradas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265817034752
+    m_Localized: Jogos salvos excluídos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617664
+    m_Localized: Jogos salvos excluídos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617665
+    m_Localized: Ao recuperar um jogo salvo excluído, você substituirá seu jogo salvo atual.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617666
+    m_Localized: Jogo salvo excluído
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617667
+    m_Localized: Recuperar
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617668
+    m_Localized: Não foi possível recuperar este jogo salvo. Tente novamente.
+    m_Metadata:
+      m_Items:
+        Array: []
+  references:
+    version: 2
+    RefIds: []

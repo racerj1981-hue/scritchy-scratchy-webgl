@@ -1,0 +1,3909 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_fr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 161545b4c7b288e40a87f92843d02d99, type: 2}
+  m_Metadata:
+    m_Items:
+      Array: []
+  m_TableData:
+  - m_Id: 11949189275648
+    m_Localized: Métro, boulot, dodo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658902384640
+    m_Localized: C'est pas grand-chose, mais c'est un boulot honnête.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858560
+    m_Localized: Doublette
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104896
+    m_Localized: Trouvez 2 symboles identiques pour gagner !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858561
+    m_Localized: Mini ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104897
+    m_Localized: Trouvez 3 symboles identiques pour gagner !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858562
+    m_Localized: Pommier
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104898
+    m_Localized: Gagnez de l'argent pour chaque pomme trouvée, mais gare aux vers !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858563
+    m_Localized: Argent facile
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104899
+    m_Localized: Trouvez 3 symboles identiques pour gagner !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858564
+    m_Localized: Chat chanceux
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104900
+    m_Localized: Attention aux arêtes !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858565
+    m_Localized: Dernière chance
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104901
+    m_Localized: Une chance de rafler la mise !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858566
+    m_Localized: Gratte-moi l'dos
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104902
+    m_Localized: Donnez à manger à la tortue. Elle adore la méduse, mais prudence ! Les sacs en plastique leur ressemblent beaucoup.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858567
+    m_Localized: Yeux de serpent
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104903
+    m_Localized: Faites correspondre le nombre de dés identiques avec leur nombre de points, mais évitez les 1.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858568
+    m_Localized: La bombe
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104904
+    m_Localized: Trouvez 2 lumières identiques pour gagner !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858571
+    m_Localized: Chance
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 29377603507757056
+    m_Localized: Surface de grattage
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858572
+    m_Localized: Poubelle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858573
+    m_Localized: Ventilateur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24037525348589568
+    m_Localized: Collection de badges
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899264
+    m_Localized: Pièce en étain
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899265
+    m_Localized: Pièce en aluminium
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899266
+    m_Localized: Pièce en cuivre
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899267
+    m_Localized: Pièce en bronze
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899268
+    m_Localized: Pièce en fer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899269
+    m_Localized: Pièce en acier
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899270
+    m_Localized: Pièce en titane
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093568
+    m_Localized: Pièce en tungstène
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858578
+    m_Localized: Recyclage
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858579
+    m_Localized: Jeter des tickets gagnants à la poubelle octroie {x} fois l’EXP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858582
+    m_Localized: Mains douces
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858583
+    m_Localized: '{x} % de chances en moins de casser des assiettes'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858584
+    m_Localized: Maniaque
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858585
+    m_Localized: +{x} % sur Métro, boulot, dodo à chaque nouveau niveau.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858592
+    m_Localized: Millionnaire au mérite
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858593
+    m_Localized: +{x} % pour les tickets grattés à la main
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858594
+    m_Localized: Kit de démarrage
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858595
+    m_Localized: Commencer avec l'autogratteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669573996544
+    m_Localized: Marché nocturne
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939590
+    m_Localized: Dépensez vos jetons au marché nocturne.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939584
+    m_Localized: Kit avancé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939591
+    m_Localized: La force, la capacité et la vitesse de l'autogratteur sont plus importantes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939585
+    m_Localized: Faire moins avec plus
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939592
+    m_Localized: +{x} % sur les tickets sans jackpot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939587
+    m_Localized: Points Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939594
+    m_Localized: +{x} PJ sur les jackpots
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939588
+    m_Localized: Le don de l'ignorance
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939595
+    m_Localized: +{x} % pour chaque emplacement totalement intact.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939589
+    m_Localized: Défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939596
+    m_Localized: Débloquez les défis pour rendre le jeu plus difficile.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093571
+    m_Localized: Mémoire musculaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093572
+    m_Localized: "Se débloque automatiquement après avoir péri une fois.\n\n+{x} % sur tous les tickets."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858602
+    m_Localized: Retour
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858603
+    m_Localized: Réinitialiser la progression
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858604
+    m_Localized: Quitter le jeu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093573
+    m_Localized: 'Raccourci : {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858607
+    m_Localized: Supprimera la sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858608
+    m_Localized: Audio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858609
+    m_Localized: Principal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858610
+    m_Localized: Effets
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858611
+    m_Localized: Musique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858612
+    m_Localized: Données de sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858613
+    m_Localized: Exporter
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858614
+    m_Localized: Importer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858615
+    m_Localized: Transférez vos données de sauvegarde entre appareils à l’aide d’un code
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858616
+    m_Localized: Données de sauvegarde copiées dans le presse-papier.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858617
+    m_Localized: Presse-papier vide
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858618
+    m_Localized: Le presse-papier ne contient pas de données de sauvegarde valides.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858619
+    m_Localized: Échec de l'importation des données
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846641168384
+    m_Localized: Collecte de données
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846670528512
+    m_Localized: Nous collectons des données de jeu de façon anonyme afin d'améliorer votre expérience.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858620
+    m_Localized: Tickets
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858621
+    m_Localized: Gadgets
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858622
+    m_Localized: Améliorations
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858623
+    m_Localized: Signaler un bug
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858624
+    m_Localized: Verrouillé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858625
+    m_Localized: À venir
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858626
+    m_Localized: Récompenses
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858627
+    m_Localized: Déverrouillé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858628
+    m_Localized: Prestige
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858630
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23652784350863360
+    m_Localized: Super Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858631
+    m_Localized: Vous avez gagné {x} en {y} !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858632
+    m_Localized: Merci d'avoir joué à la démo de Scritchy Scratchy !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502144
+    m_Localized: Merci d'avoir joué à notre démo !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858633
+    m_Localized: Si vous avez aimé notre jeu, n'hésitez pas vous procurer la version complète sur Steam ou à rejoindre notre Discord ! Cela nous aiderait énormément !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848064
+    m_Localized: La version complète est disponible <color=#FFBB00>dès maintenant</color>. Elle comprend tout un tas de nouveaux tickets à gratter, de nouveaux défis et bien plus encore !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678301728768
+    m_Localized: Pour recevoir une notification le jour de la sortie complète, <color=#FFB200>ajoutez le jeu à votre liste de souhaits Steam</color>, cela nous aide énormément !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678339477504
+    m_Localized: "Nous collectons des données de jeu de façon anonyme.\nVous pouvez désactiver cette option depuis le menu Paramètres à n'importe quel moment."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858634
+    m_Localized: Liste de souhaits
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205274718511104
+    m_Localized: Discord
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848065
+    m_Localized: Questionnaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858635
+    m_Localized: Continuer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40932249346048
+    m_Localized: Avantages
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43096724119552
+    m_Localized: Retour
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44127122006016
+    m_Localized: Niveau max !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57548009807872
+    m_Localized: Français (French)
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57818311729152
+    m_Localized: Langue
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205487327780864
+    m_Localized: Jouer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205767163355136
+    m_Localized: Paramètres
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10231269647360000
+    m_Localized: Menu principal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547840
+    m_Localized: Jeu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547841
+    m_Localized: Graphismes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547842
+    m_Localized: Appliquer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547843
+    m_Localized: Plein écran
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17788775349264384
+    m_Localized: Défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751160688640
+    m_Localized: 'Récompense :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279096069365760
+    m_Localized: 'Coût :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751185854464
+    m_Localized: Indisponible dans la démo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21048843637067776
+    m_Localized: Abandonner
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21053395354488832
+    m_Localized: 'Défi en cours :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919087374336
+    m_Localized: Prêt n° {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919120928768
+    m_Localized: Rembourser
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24016050163982336
+    m_Localized: Banqueroute
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24079903140782080
+    m_Localized: Récupérer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27964490526924800
+    m_Localized: Récupérée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785814269952
+    m_Localized: Acheter
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047168
+    m_Localized: Équiper
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047169
+    m_Localized: Déséquiper
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24391365704982528
+    m_Localized: Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845014024192
+    m_Localized: Catalogue n° {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848066
+    m_Localized: Force niv. {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27987378525085696
+    m_Localized: Niveau supérieur !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27989411290324992
+    m_Localized: Force insuffisante !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990023545462784
+    m_Localized: Commencer le défi
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990704897564672
+    m_Localized: Récupération des données du signalement de bug…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27991786931527680
+    m_Localized: Niv.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578624
+    m_Localized: Bienvenue dans Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578625
+    m_Localized: Préparez-vous à gratter, gratter et encore gratter !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578626
+    m_Localized: Si vos poignets sont douloureux ou que jouer au jeu vous cause des douleurs, activez les modes de protection du poignet dans les paramètres. Sinon, utilisez {x} pour changer de mode.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578627
+    m_Localized: 'Modes de protection du poignet :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093574
+    m_Localized: Mode de protection du poignet
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578628
+    m_Localized: Classique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578629
+    m_Localized: Recommandé pour les personnes qui ne sont pas sujettes à des douleurs ou à de la fatigue du poignet.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578630
+    m_Localized: Survol
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578631
+    m_Localized: Recommandé pour les personnes sujettes à de la fatigue du poignet.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578632
+    m_Localized: Cliquer et maintenir
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578633
+    m_Localized: Recommandé pour les personnes sujettes à des douleurs du poignet.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502145
+    m_Localized: 'Épaisseur : {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31539539254939648
+    m_Localized: Crédits
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31654840407658496
+    m_Localized: Possédé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142727
+    m_Localized: Inactivité
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142728
+    m_Localized: Commencer avec tous les gadgets d’automatisation
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206592
+    m_Localized: Oubliez les petits caractères…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206593
+    m_Localized: Faire un emprunt
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206604
+    m_Localized: Quelles étaient les chances ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206605
+    m_Localized: Obtenir un Super Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206606
+    m_Localized: Pas de bol
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206607
+    m_Localized: Briser deux assiettes de suite
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206610
+    m_Localized: Ça, c'est du bol
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206611
+    m_Localized: Obtenir un Jackpot dès le premier ticket gratté
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789504
+    m_Localized: Mais, pourquoi ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789505
+    m_Localized: Jeter un ticket Jackpot à la poubelle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789512
+    m_Localized: Et que ça gratte !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789513
+    m_Localized: Atteindre la fin en moins de 30 minutes après avoir débloqué le prestige
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789514
+    m_Localized: La maison est toujours gagnante
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789515
+    m_Localized: Mourir
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789516
+    m_Localized: Un pari risqué
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789517
+    m_Localized: Mourir 2 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789524
+    m_Localized: Tout est gagné ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789525
+    m_Localized: Gratter la Dernière chance sans mourir
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123072
+    m_Localized: Revenu réduit de {x} %
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23991132034605056
+    m_Localized: Coût des tickets augmenté de {x} %
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123074
+    m_Localized: Surface de grattage réduite de {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123075
+    m_Localized: Vitesse de l'autogratteur réduite de {x} %
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123076
+    m_Localized: À chaque achat, le ticket obtenu a une chance sur {x} d'être différent de celui acheté
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174621831168
+    m_Localized: Téléphone beige
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579904
+    m_Localized: Téléphone bleu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287872
+    m_Localized: Téléphone moderne
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579905
+    m_Localized: Téléphone doré
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24370025052676096
+    m_Localized: Poubelle rose
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579907
+    m_Localized: Poubelle rouillée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287873
+    m_Localized: Poubelle galactique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579908
+    m_Localized: Poubelle dorée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579909
+    m_Localized: Autogratteur doré
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579910
+    m_Localized: Assiette dorée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287874
+    m_Localized: Autogratteur fou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287875
+    m_Localized: Autogratteur mignon
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287876
+    m_Localized: Autogratteur spatial
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287877
+    m_Localized: Table en acajou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287878
+    m_Localized: Table de pique-nique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287879
+    m_Localized: Table d'astronomie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33113777971830784
+    m_Localized: 'Actuellement : {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116565556218470400
+    m_Localized: Acheter
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33418678182518784
+    m_Localized: Chance de symbole
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33473084143869952
+    m_Localized: Max
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 35614940042334208
+    m_Localized: Une sauvegarde plus récente a été trouvée !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298165727232
+    m_Localized: Abandonner
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298211864576
+    m_Localized: Aucun PJ gagné
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36640828569853952
+    m_Localized: Ventilateur doré
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36965021740081152
+    m_Localized: Tout est gagné
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36981085735657472
+    m_Localized: Merci d'avoir joué !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37697475857784832
+    m_Localized: Insérer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37733458733080576
+    m_Localized: La Machine
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38488388452392960
+    m_Localized: Réinitialiser PJ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409345114112
+    m_Localized: Dollars du désert
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057152
+    m_Localized: Déterrez des trésors enfouis. Trouvez 3 symboles identiques pour gagner !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057153
+    m_Localized: Cambriolage
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057154
+    m_Localized: Pénétrez dans la chambre forte de la banque pour découvrir ce qu'elle contient.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057155
+    m_Localized: Compte à rebours de Noël
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057156
+    m_Localized: 24 jours avant Noël. Faites correspondre les symboles pour gagner ! Vous êtes-vous bien comporté cette année ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057157
+    m_Localized: Friperie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057158
+    m_Localized: Quel genre de trésors allez-vous dénicher au Club de mode ? Faites attention aux mites !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057159
+    m_Localized: Opération cueillette
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057160
+    m_Localized: Cueillez de succulentes baies et obtenez des multiplicateurs pour augmenter les récompenses. Mais attention aux vers !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251456
+    m_Localized: Des bonbons ou un sort ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251457
+    m_Localized: Trouvez le meilleur bonbon à partager. 2 symboles identiques et c'est gagné !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251458
+    m_Localized: Bandit manchot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251459
+    m_Localized: Obtenez 3 symboles identiques pour gagner une récompense et 3 multiplicateurs pour l'améliorer !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251460
+    m_Localized: Pack avancé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251461
+    m_Localized: Trouvez les cartes les plus rares et multipliez-les avec les cartes shiny.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251462
+    m_Localized: DÉCOLLAGE
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251463
+    m_Localized: Gagnez au jeu de la bourse, mais attention aux crash !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793640931328
+    m_Localized: Vitesse du ventilateur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125632
+    m_Localized: Tapis collant
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125633
+    m_Localized: Vitesse ventilateur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125634
+    m_Localized: Charge ventilateur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125635
+    m_Localized: Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125636
+    m_Localized: Vitesse de Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125637
+    m_Localized: Grimoire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125638
+    m_Localized: Vitesse du grimoire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125641
+    m_Localized: Minuteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125642
+    m_Localized: Capacité du minuteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125643
+    m_Localized: Charge du minuteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736489701376
+    m_Localized: Argent de poche
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255808
+    m_Localized: "Se débloque automatiquement après avoir péri deux fois.\n\nCommencez avec {x} $."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255811
+    m_Localized: Requin bancaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255812
+    m_Localized: Les gains sont multipliés par le nombre de prêts en cours.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255813
+    m_Localized: L'expérience paye
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255814
+    m_Localized: Augmente le niveau max. des tickets de {x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044096
+    m_Localized: Réussite éclatante
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044097
+    m_Localized: +{x} % pour les jackpots
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044098
+    m_Localized: Jusqu'au-boutisme
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044099
+    m_Localized: +{x} % sur les tickets entièrement grattés
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044100
+    m_Localized: Collection
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044101
+    m_Localized: +{x} % par type de tickets différent sur la table
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044102
+    m_Localized: Super investissement
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044103
+    m_Localized: +{x} % par niveau de ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821312
+    m_Localized: C'est en forgeant qu'on devient forgeron
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821313
+    m_Localized: Les tickets grattés à la main rapportent {x}x plus d'EXP.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298081820672
+    m_Localized: Ventilateur électrique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375104
+    m_Localized: Ajoute une batterie à votre ventilateur pour qu'il puisse tourner plus longtemps.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375105
+    m_Localized: Air conditionné
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375106
+    m_Localized: Commencez avec un ventilateur.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375107
+    m_Localized: Amour des bêtes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375108
+    m_Localized: Commencez avec Mundo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375109
+    m_Localized: Fine bouche
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375110
+    m_Localized: Mundo jette les tickets perdants à la poubelle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375111
+    m_Localized: Automatisation
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375112
+    m_Localized: Commencez avec l'aborobot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375113
+    m_Localized: Lave-vaisselle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375114
+    m_Localized: L'autogratteur peut laver les assiettes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375115
+    m_Localized: Haute gastronomie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375116
+    m_Localized: Ajoute un jackpot et un super jackpot à Métro, boulot, dodo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375117
+    m_Localized: Grosse éponge
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375121
+    m_Localized: De la magie ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375122
+    m_Localized: Commencez avec le grimoire.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375123
+    m_Localized: Shopping en folie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375124
+    m_Localized: Débloque l'achat de tickets en lot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375125
+    m_Localized: Raccourcis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375126
+    m_Localized: "Récupérer la récompense : {claimButton}\nJeter le ticket : {trashButton}\nAchat en lot : {multiBuyButtons}\nUtiliser le sort : {spellButton}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375127
+    m_Localized: Remboursement
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375128
+    m_Localized: '{x} % de chances de récupérer un ticket gratuitement lorsqu''un ticket est jeté à la poubelle.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569408
+    m_Localized: Super chance
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569409
+    m_Localized: "Se débloque de façon permanente après avoir péri trois fois.\n\nLes super jackpots sont plus fréquents. "
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569410
+    m_Localized: Voyage dans le temps
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569411
+    m_Localized: "Se débloque automatiquement après avoir péri quatre fois.\n\nCommencez avec le minuteur."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966179155968
+    m_Localized: Ceinture à outils
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966221099008
+    m_Localized: Commencez avec {y}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43582816988864512
+    m_Localized: Pièce de base
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060601774080
+    m_Localized: As-siette5000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717120
+    m_Localized: Métro, boulot, dodo n'a pas de limite de niveau et les niveaux montent 2x plus vite.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717121
+    m_Localized: Point faible, trop fort
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717122
+    m_Localized: '{x} % d''EXP en moins nécessaire pour monter les tickets de niveau.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44311187494244352
+    m_Localized: Max
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942042841088
+    m_Localized: Autogratteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589824
+    m_Localized: Vitesse autogratteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589825
+    m_Localized: Cap. autogratteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589826
+    m_Localized: Force autogratteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589827
+    m_Localized: Aborobot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978432
+    m_Localized: "Vous aimez Scritchy Scratchy ?\nLaissez-nous un avis !"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978433
+    m_Localized: Une sauvegarde plus récente a été trouvée !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978434
+    m_Localized: Pack de soutien
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978435
+    m_Localized: Table pleine
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978436
+    m_Localized: Mieux vaut être pauvre
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978437
+    m_Localized: Mourir 3 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978438
+    m_Localized: La maison gagne toujours
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978439
+    m_Localized: Mourir 4 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978440
+    m_Localized: Vilain matou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978441
+    m_Localized: Tout perdre à cause de Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978442
+    m_Localized: Chat chanceux
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978443
+    m_Localized: Obtenir un Super Jackpot grâce à Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172736
+    m_Localized: Maîtrise du boulot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172737
+    m_Localized: Gagner le jackpot sur Métro, boulot, dodo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172738
+    m_Localized: Un de chaque, s'il vous plaît
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172739
+    m_Localized: Poser tous les tickets des 4 catalogues sur la table en même temps
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172740
+    m_Localized: Série de victoires
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172741
+    m_Localized: Gagner le jackpot sur tous les tickets de chacun des 4 catalogues
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172742
+    m_Localized: Pas ce catalogue
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172743
+    m_Localized: Gratter la Dernière chance avec un catalogue toujours posé sur la table
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172744
+    m_Localized: Tout l'argent du monde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172745
+    m_Localized: Acheter quelque chose valant plus que toute l'économie mondiale
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172746
+    m_Localized: À la sieste
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172747
+    m_Localized: Générer 1Sx en ne faisant rien pendant au moins 5 minutes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172748
+    m_Localized: Ticket chanceux
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172749
+    m_Localized: Remporter un prix d'une valeur au moins 1 000 fois plus élevé que le coût du ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172750
+    m_Localized: Grosse victoire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172751
+    m_Localized: Remporter un prix d'une valeur au moins 10 000 fois plus élevé que le coût du ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172752
+    m_Localized: Paris de haut niveau
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172753
+    m_Localized: Remporter un prix d'une valeur au moins 100 000 fois plus élevé que le coût du ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172754
+    m_Localized: Mini-jeu de clics
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172755
+    m_Localized: Empiler au moins 100 tickets grattés dans l'autogratteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367040
+    m_Localized: Arbre de compétences au max.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367041
+    m_Localized: Acheter toutes les améliorations Prestige
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367042
+    m_Localized: Visite au Marché nocturne
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367043
+    m_Localized: Acheter et équiper une amélioration cosmétique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367046
+    m_Localized: Un travail honnête
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367047
+    m_Localized: Remporter 2 000 $ sans acheter de tickets à gratter
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367048
+    m_Localized: Accro au travail
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367049
+    m_Localized: Remporter 20 M$ sans acheter de tickets à gratter
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367050
+    m_Localized: Aspirateur d'âme
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367051
+    m_Localized: Créer une âme artificielle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367052
+    m_Localized: Mage
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367053
+    m_Localized: Utiliser la magie pour gratter un ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367054
+    m_Localized: Machine à voyager dans le temps
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367055
+    m_Localized: Améliorer le minuteur pour accélérer le temps 5 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367056
+    m_Localized: Chasse au succès
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367057
+    m_Localized: Remporter tous les succès du jeu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367059
+    m_Localized: Poubelle feuillue
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367060
+    m_Localized: Poubelle classique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367061
+    m_Localized: Autogratteur sale
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367062
+    m_Localized: Autogratteur de la jungle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367063
+    m_Localized: Table sale
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367064
+    m_Localized: Table envahie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367065
+    m_Localized: Table de luxe
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367066
+    m_Localized: Ventilateur d'amour
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367067
+    m_Localized: Ventilateur miteux
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367068
+    m_Localized: Ventilateur nocturne
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367069
+    m_Localized: Ventilateur vert
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367070
+    m_Localized: Mundo blanche
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367071
+    m_Localized: Mundo écailles de tortue
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367072
+    m_Localized: Mundo alien
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367073
+    m_Localized: Mundo grenouille
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367074
+    m_Localized: Mundo grise
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367075
+    m_Localized: Mundo rousse
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367076
+    m_Localized: Aborobot rose
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367077
+    m_Localized: Aborobot écœurant
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367078
+    m_Localized: Aborobot futuriste
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367079
+    m_Localized: Aborobot végétal
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367080
+    m_Localized: Aborobot rétro
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367081
+    m_Localized: Aborobot millionnaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367082
+    m_Localized: Minuteur joli
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367083
+    m_Localized: Minuteur connecté
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367084
+    m_Localized: Minuteur étincelant
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367085
+    m_Localized: Minuteur sablier
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367087
+    m_Localized: Développé par Lunch Money Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367088
+    m_Localized: Édité par Funday Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367089
+    m_Localized: Musique par Clothing Club
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367090
+    m_Localized: Localisation par ECI Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367091
+    m_Localized: Testeurs·ses
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561344
+    m_Localized: Remerciements spéciaux
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561345
+    m_Localized: Créateurs·rices de contenu incroyables
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561346
+    m_Localized: Son par Zapsplat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561347
+    m_Localized: Design et direction artistique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561348
+    m_Localized: Programmation et audio
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561349
+    m_Localized: Design et réalisation de la tortue
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561350
+    m_Localized: Audio supplémentaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561351
+    m_Localized: Marketing
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561352
+    m_Localized: Produit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561353
+    m_Localized: Commerce
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561354
+    m_Localized: Retours des joueurs et joueuses
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561355
+    m_Localized: Playtest et communauté
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561356
+    m_Localized: Contenu et visuels
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561357
+    m_Localized: Vidéo et bande-annonce
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561358
+    m_Localized: QA
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132389621760
+    m_Localized: Vitesse d'achat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132423176192
+    m_Localized: Hyper vitesse
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350523256832
+    m_Localized: Achat restauré
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005568
+    m_Localized: Restaurer les achats
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005569
+    m_Localized: Cette action supprimera votre fichier de sauvegarde. Voulez-vous vraiment continuer ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005570
+    m_Localized: Supprimer la sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350565199872
+    m_Localized: Annuler
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47132781832802304
+    m_Localized: Laisser un avis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47133651920195584
+    m_Localized: Échec de l'achat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47195646577053696
+    m_Localized: Autorise la collecte de données.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213476978368512
+    m_Localized: Dressing
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117248
+    m_Localized: Acheter toutes les améliorations cosmétiques
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367058
+    m_Localized: Vieux téléphone
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117249
+    m_Localized: Minuteur de Fabergé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575561277440
+    m_Localized: Production et percussions
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248960
+    m_Localized: Clavier
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248961
+    m_Localized: Basse
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48313178872782848
+    m_Localized: 'Chances de victoire : {x} %'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126224969728
+    m_Localized: Servitude loyale
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126262718464
+    m_Localized: Donner un ticket Dernière chance gagnant à l'entreprise
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 50512184428171264
+    m_Localized: "Si vous voulez nous soutenir pendant le développement de Scritchy Scratchy, nous avons la solution ! Le pack de soutien comprend les éléments suivants :\n\nPoubelle dorée !\nTéléphone doré !\nAutogratteur doré !\nVentilateur doré !\nNos remerciements les plus sincères <3.\n\nRemarque importante :\nLes objets dorés n'ont aucune influence sur le jeu ou sur l'équilibrage. Acheter le Pack de soutien vous permet avant tout d'afficher votre soutien au jeu et à Lunch Money (développement) et Funday (édition)."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324639178752
+    m_Localized: "Défi\nTerminé"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316096
+    m_Localized: Vibrations
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316097
+    m_Localized: Limite de FPS
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316098
+    m_Localized: Sans limites
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316099
+    m_Localized: '{x} FPS'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316100
+    m_Localized: V-Sync
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019283058688
+    m_Localized: Localisation supplémentaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001728
+    m_Localized: Turque
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001729
+    m_Localized: Italien
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287689793536
+    m_Localized: Prestige ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287731736576
+    m_Localized: Vous pouvez toujours abandonner votre partie depuis le menu Pause.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 67020763881504768
+    m_Localized: Réinitialiser les jetons
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694513393664
+    m_Localized: Vous en avez marre de votre travail ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531008
+    m_Localized: J'ai quelque chose pour vous…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531009
+    m_Localized: Des tickets à gratter !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531010
+    m_Localized: Ça prend du temps de gratter ces trucs, hein ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531011
+    m_Localized: Ne vous en faites pas, j'ai exactement ce qu'il vous faut. Des améliorations !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531012
+    m_Localized: Améliorez votre outil de grattage pour gratter beaucoup plus facilement !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531013
+    m_Localized: Faites-moi confiance. Vous allez en avoir besoin pour les revêtements les plus costauds.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531014
+    m_Localized: Vous pouvez même améliorer votre chance ! Ça, c'est incroyable !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531015
+    m_Localized: Wouah ! Un nouveau ticket est disponible !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531016
+    m_Localized: Les prix y sont bien plus intéressants…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531017
+    m_Localized: Mais vous risquez d'avoir besoin d'un peu plus de chance pour les remporter…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531018
+    m_Localized: Vous en avez marre de gratter à la main ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531019
+    m_Localized: Le ventilateur est bien pratique...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531020
+    m_Localized: Mais vous voulez parfois garder des tickets pour plus tard.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531021
+    m_Localized: C'est là que le tapis collant entre en scène !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531022
+    m_Localized: On ne peut pas gagner à chaque fois. Parfois, les résultats sont même négatifs !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531023
+    m_Localized: Mais ne vous en faites pas. Vous pouvez juste le jeter à la poubelle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531024
+    m_Localized: Eh, c'est pas sympa ! Ce sont des éditions limitées !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531025
+    m_Localized: Arf, c'est pas pour cette fois.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531026
+    m_Localized: 'Vous allez avoir besoin de plus de chance. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531027
+    m_Localized: Recommençons. Commencez par les assiettes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531028
+    m_Localized: Je vais préparer les tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531029
+    m_Localized: 'Il vous faut un prêt, pas vrai ? '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531030
+    m_Localized: Pas de problème. Je vais vous envoyer un contrat.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531031
+    m_Localized: Ne faites pas attention aux petits caractères. Contentez-vous de signer en bas de la page.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531032
+    m_Localized: 'Nous avons quelque chose d''incroyable à vous proposer. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531033
+    m_Localized: Un appareil qui vous permettra d'envoyer facilement vos tickets vers l'autogratteur.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531034
+    m_Localized: Un ventilateur ! Cliquez dessus et maintenez le bouton enfoncé pour souffler sur les tickets et les envoyer vers l'autogratteur !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531035
+    m_Localized: J'ai bien l'impression que vous êtes dans une situation précaire. Financièrement parlant, je veux dire.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531036
+    m_Localized: Ne vous en faites pas. Vous pouvez toujours contracter un prêt.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531037
+    m_Localized: Nous avons l'offre parfaite pour vous, d'ailleurs. Si jamais vous avez besoin,
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531038
+    m_Localized: appelez-moi et je vous enverrai le contrat.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531039
+    m_Localized: Quoi ? Allô ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531040
+    m_Localized: Pourquoi est-ce que vous m'appelez si vous n'avez pas besoin d'argent ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531041
+    m_Localized: J'ai pas le temps de discuter. Appelez-moi si jamais vous avez des dettes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531042
+    m_Localized: Si vous voulez un prêt, vous allez devoir signer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531043
+    m_Localized: 'Si vous n''en voulez pas, alors jetez le document à la poubelle. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531044
+    m_Localized: Grâce à cette collection de badges, vous allez pouvoir admirer le chemin que vous avez parcouru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531045
+    m_Localized: Mais aussi découvrir ce qu'il vous reste à accomplir.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531046
+    m_Localized: Il y a même des récompenses à récupérer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531047
+    m_Localized: Vous êtes au bord du gouffre ! Vous avez déjà trois prêts. Les banquiers ne laisseront pas passer ça si vous êtes à nouveau en banqueroute.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531048
+    m_Localized: Je vous l'avais dit…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531049
+    m_Localized: Quand vous grattez le pommier, faites attention aux VERS !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531050
+    m_Localized: Si vous voyez un ver, ne le grattez PAS !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531051
+    m_Localized: Les vers ne vous coûtent de l'argent que si vous grattez la case complètement.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531052
+    m_Localized: Bon choix !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531053
+    m_Localized: À titre d'information, nos prêts ont un taux intérêt de 6 000 %.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531054
+    m_Localized: Pour nous assurer du bon remboursement, nous vous appliquerons un malus jusqu'à ce que vous ayez tout payé.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531055
+    m_Localized: Vous pouvez consulter les informations du prêt dans le coin supérieur droit.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531056
+    m_Localized: Nous avons de nouveaux tickets à gratter exclusifs !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531057
+    m_Localized: Ils ne sont disponibles que pour notre clientèle la plus fidèle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531058
+    m_Localized: Attention, ils sont bien plus coriaces que ceux dont vous avez l'habitude.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531059
+    m_Localized: Si vous ne pouvez plus avancer, n'hésitez pas à dépenser vos PJ dans le prestige !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531060
+    m_Localized: 'Mince ! '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531061
+    m_Localized: Je pensais vraiment que cette fois, ça allait fonctionner.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531062
+    m_Localized: Mais même avec toute cette chance, on en était loin.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531063
+    m_Localized: Il est temps de sortir l'artillerie lourde.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531064
+    m_Localized: Nettoyez ce bazar. J'ai des coups de fil à passer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531065
+    m_Localized: Écoutez, je n'ai pas beaucoup de temps.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531066
+    m_Localized: J'ai créé une machine qui transforme l'argent en ÂMES !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531067
+    m_Localized: Ça vous aidera à survivre à la Dernière chance. Chaque âme vous donne une chance de remporter le ticket.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531068
+    m_Localized: Je l'ai discrètement ajoutée à votre boutique de gadget.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531069
+    m_Localized: NE LE DITES À PERSONNE !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531070
+    m_Localized: Je ne fais pas confiance à l'entreprise.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531071
+    m_Localized: AAAAHHHAAAhhhh OUI OUI OUI !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531072
+    m_Localized: J'AI RÉUSSI ! J'AI ENFIN RÉUSSI !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531073
+    m_Localized: AAHAHA HA HA HA A HA HE HA Hé ha hé ha…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531074
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531075
+    m_Localized: Peu importe ce que vous faites, ne récupérez pas ça...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531076
+    m_Localized: Je m'en occupe. J'arrive bientôt.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531077
+    m_Localized: Mmmh...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531078
+    m_Localized: On en est encore loin.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531079
+    m_Localized: Les données montrent que si on continue, avec ce niveau de chance...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531080
+    m_Localized: On devra anéantir l'intégralité de la population mondiale avant de gagner...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531081
+    m_Localized: Je vais essayer pousser la R&D à approuver les tickets expérimentaux.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531082
+    m_Localized: Bon. On discutera à votre retour. Débarrassez-vous du corps et revenez au plus vite.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531083
+    m_Localized: Ça sera fait, Monsieur.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531084
+    m_Localized: Oh, enfin. C'est incroyable !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531085
+    m_Localized: Vous le ressentez ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531086
+    m_Localized: Quoi donc, Monsieur ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531087
+    m_Localized: On se rapproche ! Nos chances s'améliorent...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531088
+    m_Localized: Avec ce niveau de chance, on pourrait s'en sortir en quelques milliers de tests seulement.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531089
+    m_Localized: Et d'après les statistiques, on pourrait gagner !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531090
+    m_Localized: QUELQUES MILLIERS ?!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531091
+    m_Localized: Et tous ces gens ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531092
+    m_Localized: Ce n'est pas important. PERSONNE N'A JAMAIS ÉTÉ AUSSI PROCHE DU BUT AUPARAVANT !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531093
+    m_Localized: On est à deux doigts de réussir. Il faut juste s'armer de patience.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531094
+    m_Localized: Nettoyez-moi tout ça et amenez la prochaine personne.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531095
+    m_Localized: C'est de la folie !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531096
+    m_Localized: Combien devront encore mourir ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531097
+    m_Localized: Autant qu'il en faudra !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531098
+    m_Localized: C'est autant mon but que le vôtre ! ON EST SI PROCHE DU BUT !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531099
+    m_Localized: Vous avez besoin d'aide pour récupérer les prix de l'autogratteur ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531100
+    m_Localized: Mundo peut vous y aider.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531101
+    m_Localized: Et en plus, elle est trop mignonne !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531102
+    m_Localized: Je vais vous donner un petit secret...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531103
+    m_Localized: On a des tickets un peu spéciaux, réservés aux plus dépensiers.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531104
+    m_Localized: Et d'ailleurs, ils octroient 25 PJ par jackpot !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531105
+    m_Localized: On a tout essayé au fil des ans...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531106
+    m_Localized: Même la magie noire...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531107
+    m_Localized: Et même si ça s'est toujours conclu par un échec, nous avons pu en faire un produit.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531108
+    m_Localized: Maintenant, vous pouvez utiliser de la magie noire pour gratter les tickets les plus coriaces !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531109
+    m_Localized: Vous savez quoi ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531110
+    m_Localized: Ça fait tellement longtemps que vous êtes avec nous.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531111
+    m_Localized: Laissez-moi vous offrir un aborobot. Il vous aidera à acheter des tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531112
+    m_Localized: Ceci est notre dernier catalogue. Il contient nos tickets les plus chers qui soient !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531113
+    m_Localized: Ils sont également extrêmement puissants et rapportent 125 PJ par jackpot !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531114
+    m_Localized: Vous êtes la première personne au monde à pouvoir les utiliser !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531115
+    m_Localized: Et si je vous disais qu'on avait une machine capable de manipuler le temps ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531116
+    m_Localized: Eh bien je vous le dis !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531117
+    m_Localized: Ce minuteur accélère le temps sur tous les autres gadgets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531118
+    m_Localized: Alors détendez-vous et laissez l'argent affluer !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531120
+    m_Localized: Maintenez le bouton enfoncé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531119
+    m_Localized: Passer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531121
+    m_Localized: Édition limitée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531122
+    m_Localized: Gagnez avec moins de 400 tickets
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531123
+    m_Localized: Atteignez le générique de fin
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531124
+    m_Localized: Mundo démarre rapide à chaque partie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531127
+    m_Localized: Atteignez le générique de fin
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531128
+    m_Localized: La batterie du ventilateur ne se vide jamais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531129
+    m_Localized: Mode 2048
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531130
+    m_Localized: Vous ne pouvez acheter que le Petit boulot ; quand 2 tickets identiques sont proches, ils fusionnent en ticket du niveau supérieur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531131
+    m_Localized: Mourez 3 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531132
+    m_Localized: Commence chaque partie avec 10 000 $
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531135
+    m_Localized: Mourez 2 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531136
+    m_Localized: +100 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531137
+    m_Localized: Erreur d'impression
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531138
+    m_Localized: Il manque X cases sur chaque ticket
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531139
+    m_Localized: Atteignez le générique de fin
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531140
+    m_Localized: Ta pièce gratte une plus grande zone
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531143
+    m_Localized: Achetez le Minuteur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531144
+    m_Localized: Tous les tickets commencent au niveau 2
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531145
+    m_Localized: Défi terminé !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531146
+    m_Localized: 'Objectif :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531147
+    m_Localized: 'Tickets restants : {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 100699591928700928
+    m_Localized: Défi échoué !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 83815325303300096
+    m_Localized: Sensibilité du curseur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074560
+    m_Localized: Passer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074561
+    m_Localized: Maintenir le bouton enfoncé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074562
+    m_Localized: Défi terminé !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074563
+    m_Localized: 'Objectif :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074564
+    m_Localized: 'Tickets restants : {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074565
+    m_Localized: Échec du défi !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268864
+    m_Localized: Gadgets uniquement
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268865
+    m_Localized: Seuls les gadgets permettent d'acheter, de gratter et de récupérer les tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268866
+    m_Localized: Mourez 4 fois et terminez au moins 4 défis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268867
+    m_Localized: Mundo commence rapidement à chaque partie.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268868
+    m_Localized: Prêt étudiant
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268869
+    m_Localized: Vous commencez avec 3 prêts très mauvais, la poubelle n'est pas disponible et chaque symbole des tickets est masqué jusqu'à ce qu'il soit entièrement gratté.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268870
+    m_Localized: Mourir une fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268871
+    m_Localized: +50 PJ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268872
+    m_Localized: La chance ne compte pas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268873
+    m_Localized: Aucune amélioration de chance disponible, mais les jackpots rapportent 1 000 fois plus et les super-jackpots rapportent 1 million de fois plus.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268874
+    m_Localized: Atteignez le générique et terminez au moins 5 défis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268875
+    m_Localized: La batterie du ventilateur ne se vide jamais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268876
+    m_Localized: Quantité limitée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268877
+    m_Localized: Vous ne pouvez acheter que 15 tickets, mais vous commencez avec 8 000 $ et tout est débloqué jusqu'au Pommier.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268878
+    m_Localized: Mourez 2 fois et terminez au moins 1 défi.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268879
+    m_Localized: Tous les tickets commencent au niveau 2.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268880
+    m_Localized: Fusion de tickets
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268881
+    m_Localized: Vous ne pouvez acheter que des assiettes, mais elles fusionnent pour donner de meilleurs tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268882
+    m_Localized: Mourir 2 fois
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268883
+    m_Localized: Une éponge encore plus grosse
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268884
+    m_Localized: Erreur d'impression
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268885
+    m_Localized: Les tickets sont imprimés dans une imprimante. Si l'imprimante manque d'encre, des erreurs d'impression peuvent apparaître. Une fois l'encre épuisée, la partie se termine.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268886
+    m_Localized: Mourez 3 fois et terminez au moins 2 défis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268887
+    m_Localized: Vous commencez chaque partie avec 10 000 $.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203362910208
+    m_Localized: Encre
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545025
+    m_Localized: Sac chanceux
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545026
+    m_Localized: Vous ne pouvez acheter que des Sacs chanceux. Ceux-ci contiennent une sélection aléatoire de tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545027
+    m_Localized: Mourez 3 fois et terminez au moins 1 défi.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545028
+    m_Localized: Mélange
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545029
+    m_Localized: Les tickets affichent des symboles aléatoires tirés d'autres tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545030
+    m_Localized: Mourez 4 fois et terminez au moins 3 défis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545031
+    m_Localized: Sac marron
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545032
+    m_Localized: Sac bleu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545033
+    m_Localized: Sac violet
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545034
+    m_Localized: Sac doré
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545035
+    m_Localized: Sac en diamant
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545036
+    m_Localized: '???'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545037
+    m_Localized: J'ai fait quelques recherches à la R&D et j'ai trouvé un moyen d'accéder à ce catalogue.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545038
+    m_Localized: C'est ça !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545039
+    m_Localized: J'espère que vous me pardonnerez...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192787623936
+    m_Localized: +250 PJ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192808595456
+    m_Localized: +1000 PJ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274196639744
+    m_Localized: Fournaise de tickets
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416960
+    m_Localized: Alimentez la fournaise pour rester en vie. Utilisez le ticket le plus cher que vous avez débloqué pour refaire le plein de combustible à 100 %.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416961
+    m_Localized: Atteignez le générique et terminez au moins 8 défis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416962
+    m_Localized: Nouveau catalogue et gains de PJ multipliés par 5
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702883192832
+    m_Localized: Enthousiaste des défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358656
+    m_Localized: Terminer un défi
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358657
+    m_Localized: Novice des défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358658
+    m_Localized: Terminer 5 défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358659
+    m_Localized: Maîtrise des défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358660
+    m_Localized: Terminer tous les défis
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358661
+    m_Localized: La fin des paris
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358662
+    m_Localized: Trouver le QG de Scritchy Scratchy et le gratter
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590574088192
+    m_Localized: Les tickets qui s'y trouvent n'étaient pas censés être rendus disponibles. Ils sont bizarres... et dangereux.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059712
+    m_Localized: Faites attention, je crois que les gens commencent à se douter de quelque chose.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059713
+    m_Localized: Cette carte montre l'emplacement de leur QG secret !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059714
+    m_Localized: Mais il ne suffit pas de savoir où il se trouve...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059715
+    m_Localized: Vous allez avoir besoin de beaucoup de puissance si vous voulez mettre un terme à tout ça !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254016
+    m_Localized: Bon courage, camarade.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254017
+    m_Localized: Je n'aurais jamais imaginé qu'on vous placerait dans un programme de protection des témoins.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254018
+    m_Localized: Et ça me désole qu'on vous ait confisqué tout votre argent.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254019
+    m_Localized: L'entreprise s'est effondrée, mais les autorités compétentes continuent d'enquêter.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254020
+    m_Localized: Il semble que ce complot dure depuis des centaines d'années !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108601403449188352
+    m_Localized: -1 âme
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108693737164210176
+    m_Localized: Un nouveau catalogue sera disponible lors de votre prochaine partie.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108986065166180352
+    m_Localized: Appuyez sur {trashButton} pour jeter le ticket à la poubelle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203140612096
+    m_Localized: Pierre runique
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607040
+    m_Localized: Une pierre ancienne de laquelle émane de la magie. Elle est trop dure pour être grattée à la main ou avec une machine.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866286006272
+    m_Localized: Main de la mort
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866306977792
+    m_Localized: Affrontez la mort en duel. Trouvez 2 symboles identiques pour gagner, mais attention ! Un as pourrait vous coûter votre âme !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607043
+    m_Localized: Documents internes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607044
+    m_Localized: Des lettres envoyées par une personne inconnue. Certains de ces documents ont l'air très anciens !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175882297344
+    m_Localized: Temps de fusion
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175894880256
+    m_Localized: Nombre de fusions
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866319560704
+    m_Localized: '[Usage interne uniquement]'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074566
+    m_Localized: Mauvaise livraison !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074567
+    m_Localized: '{min} à {max} erreurs d''impression'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336707527106560
+    m_Localized: Exporter/importer les données de sauvegarde sur d'autres appareils
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330568245075968
+    m_Localized: Exportation
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330625790926848
+    m_Localized: Exportation terminée !\nSaisissez ce code sur votre autre appareil.\n
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330967194689536
+    m_Localized: Échec de l'exportation de sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331120219676672
+    m_Localized: Téléchargement de la sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074568
+    m_Localized: Échec du téléchargement de sauvegarde.\nVotre code est peut-être erroné ou a expiré.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331460616806400
+    m_Localized: Échec de l'importation des données
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104171742753185792
+    m_Localized: Saisissez le code ci-dessous.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 109033756034244608
+    m_Localized: Disponible dans la version complète
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 110118038492323840
+    m_Localized: Cette sauvegarde provient de la version complète et ne peut pas être utilisée dans la démo. Voulez-vous la supprimer et recommencer à zéro ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626304
+    m_Localized: Les défis changent votre façon de jouer !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626305
+    m_Localized: 'Temps :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626306
+    m_Localized: 'Meilleur temps :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072959873024
+    m_Localized: Garder la sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072993427456
+    m_Localized: Vous perdrez votre progression même dans la version complète. Voulez-vous vraiment continuer ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 111290069225037824
+    m_Localized: Zoom activé
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170207134539776
+    m_Localized: Sauvegarde actuelle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170301795786752
+    m_Localized: Nouvelle sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114171587471597568
+    m_Localized: Temps de jeu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857348
+    m_Localized: Bébés de la production
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857349
+    m_Localized: Programmation supplémentaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857350
+    m_Localized: Game design supplémentaire
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857351
+    m_Localized: Portage et optimisations
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857352
+    m_Localized: Il manque encore des pièces au puzzle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857353
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857354
+    m_Localized: Mais au moins, c'est terminé.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857355
+    m_Localized: Oh, au fait ! J'ai un cadeau d'adieu pour vous.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116195620556021760
+    m_Localized: Vos améliorations Prestige sont désactivées pendant les défis.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882785374208
+    m_Localized: Eh bien… Ça en fait, des dettes !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957120
+    m_Localized: Je suis désolé, mais je vais devoir vous imposer certains de nos prêts les moins avantageux pour m'assurer que vous rembourserez tout.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957121
+    m_Localized: Ce défi va vous demander pas mal de patience…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957122
+    m_Localized: Et au fait, cette fois, pas question de regarder les symboles à l'avance ni de jeter les mauvais tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957123
+    m_Localized: Ha ha ! La R&D a encore frappé !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957124
+    m_Localized: On n'a même plus besoin de vous vendre des tickets pour que vous continuiez à JOUER !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957125
+    m_Localized: Dans ce défi, les assiettes fusionnent pour former des tickets Doublette, qui fusionnent à leur tour pour former le ticket suivant, et ainsi de suite !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957126
+    m_Localized: Des améliorations de fusion spéciales sont disponibles pour ce défi.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957127
+    m_Localized: L'amélioration Temps de fusion permet à vos tickets de fusionner plus vite.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957128
+    m_Localized: Et l'amélioration Nombre de fusions permet à davantage de tickets de fusionner en même temps.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957129
+    m_Localized: On n'arrête pas le progrès !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957130
+    m_Localized: Pour ce défi, nous n'avons qu'un nombre très limité de tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957131
+    m_Localized: Il faudra vous organiser un peu mieux que d'habitude… et avoir de la chance.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957132
+    m_Localized: Nous avons ajouté un bouton pour recommencer rapidement et faciliter vos nouvelles tentatives…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957133
+    m_Localized: Vous allez en avoir besoin… Vous risquez de devoir vous y reprendre à plusieurs fois.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957134
+    m_Localized: Ce défi propose des améliorations spéciales pour vous donner une chance de réussir.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957135
+    m_Localized: 'Niveau supérieur est assez simple : cette amélioration augmente le niveau de tous vos tickets.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957136
+    m_Localized: 'Réinitialiser et multiplier est un peu différente : elle ajoute un multiplicateur à tous vos gains futurs, mais retire tous les tickets de la table et fixe votre argent à 10.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957137
+    m_Localized: Hmm…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957138
+    m_Localized: Pour ce défi, nous avons retiré tous les tickets. Le seul moyen d'en obtenir est d'acheter des sacs chanceux.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957139
+    m_Localized: Je n'aime pas ça…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345728
+    m_Localized: Les sacs chanceux sont clairement une arnaque. C'est juste un moyen d'écouler de vieux articles dont personne ne voulait.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345729
+    m_Localized: Tout repose sur la chance, et les probabilités sont toujours en votre défaveur.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345730
+    m_Localized: Je sais ce que vous pensez, et la réponse est non.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345731
+    m_Localized: Ça n'a rien à voir avec les tickets à gratter !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345734
+    m_Localized: Je vois que vous avez trouvé un moyen d'imprimer vos propres tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345735
+    m_Localized: Oui, je sais que c'est moins cher et que, pour une raison qui m'échappe, notre machine n'y voit que du feu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345736
+    m_Localized: Elle vous versera même le triple si vous imprimez simplement un x3 n'importe où sur le ticket.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345737
+    m_Localized: Il faut ABSOLUMENT qu'on corrige ça !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345738
+    m_Localized: Mais ne croyez pas que ce sera si facile.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345739
+    m_Localized: Les imprimantes domestiques ont tendance à faire des erreurs, et il faut sans cesse remettre de l'encre.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345740
+    m_Localized: Et j'ai entendu dire que le prix de l'encre était en hausse.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345743
+    m_Localized: Ne me demandez pas.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345744
+    m_Localized: Je n'ai aucune idée de ce qui se passe.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345745
+    m_Localized: Dans ce défi, vous ne pourrez pas toucher aux tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345746
+    m_Localized: Voyez-vous, nous essayons de remplacer tous les humains qui grattent les tickets.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345747
+    m_Localized: Cette installation n'est qu'un prototype. Il faut encore un humain pour la faire fonctionner.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345748
+    m_Localized: Mais à l'avenir, plus besoin d'humains… juste des machines qui grattent sans relâche.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345749
+    m_Localized: Et de Mundo, bien sûr. Personne ne pourra jamais remplacer Mundo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345750
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345751
+    m_Localized: Au fait, faites attention aux tickets risqués. Mundo encaisse tout ce qui lui tombe sous la patte.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345752
+    m_Localized: Et si vous faites faillite, vous devrez recommencer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345753
+    m_Localized: Ce défi vous replonge à l'époque où les améliorations de chance n'existaient pas encore.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345754
+    m_Localized: À l'époque, il fallait compter uniquement sur sa propre chance.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345755
+    m_Localized: Mais les jackpots étaient bien plus gros, puisque nous devions rarement les verser.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345756
+    m_Localized: Il commence à faire froid dehors, et cet endroit n'est pas isolé.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345757
+    m_Localized: 'Mais ne vous inquiétez pas : nous avons installé une fournaise dans votre poubelle pour vous tenir chaud.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345758
+    m_Localized: 'Je vous conseille d''utiliser vos tickets les plus chers comme combustible : ce sont eux qui chauffent le plus.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345759
+    m_Localized: Ne laissez surtout pas la fournaise s'éteindre !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116568494311645184
+    m_Localized: La version complète est maintenant disponible ! Si vous avez aimé notre jeu, n'hésitez pas à vous la <color=#FFB200>procurer sur Steam</color> ! Cela nous aide énormément !
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739251691520
+    m_Localized: Chinois traditionnel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857344
+    m_Localized: Tchèque
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857345
+    m_Localized: Vietnamien
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857346
+    m_Localized: Ukrainien
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857347
+    m_Localized: Roumain
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958386338308096
+    m_Localized: Sans effet dans ce défi
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958826085916672
+    m_Localized: 'Record :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117050182590439424
+    m_Localized: Ce code expire dans 30 minutes.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117098753163436032
+    m_Localized: Graphismes supplémentaires
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 119632385165926400
+    m_Localized: Vous allez abandonner votre partie en cours sans gagner de PJ. Voulez-vous vraiment continuer ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932112666624
+    m_Localized: Quelle sauvegarde garder ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832448
+    m_Localized: Votre progression est sauvegardée sur cet appareil. La synchronisation avec le cloud est en attente.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832449
+    m_Localized: Votre progression est sauvegardée dans le cloud.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832450
+    m_Localized: Vérifiez vos sauvegardes dans le cloud. Choisissez-en une pour reprendre la synchronisation.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832451
+    m_Localized: Sauvegarde cloud {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832452
+    m_Localized: "Temps de jeu : {0}\nDate de sauvegarde : {1}\nPrestige : {2}\nTotal de PJ gagnés : {3}\nDéfis terminés : {4}\nActe : {5}\nActuellement : {6}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832453
+    m_Localized: Choisir une sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832454
+    m_Localized: Quand vous aurez choisi une sauvegarde, l’autre sera supprimée.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832455
+    m_Localized: Vous allez terminer votre partie en cours et gagner des PJ, mais l'histoire n'avancera pas. Voulez-vous vraiment continuer ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339840
+    m_Localized: Niveau supérieur
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339841
+    m_Localized: Réinitialiser et multiplier
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686272
+    m_Localized: Erreur du fichier de sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686273
+    m_Localized: Impossible de lire le fichier de sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121766481837072384
+    m_Localized: Néerlandais
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952494739456
+    m_Localized: Cette sauvegarde dans le cloud date d’avant la réinitialisation de votre progression.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952519905280
+    m_Localized: Prestige
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256512
+    m_Localized: Restaurer la progression
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256513
+    m_Localized: Nous allons tenter de restaurer votre progression perdue à partir de vos succès. Comme les informations qu’ils fournissent sont limitées, votre progression ne pourra pas être entièrement restaurée. Voulez-vous continuer ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256514
+    m_Localized: Vous souvenez-vous de l’acte que vous aviez atteint ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256515
+    m_Localized: 'La progression restaurée sera intégrée à votre sauvegarde et votre partie en cours sera abandonnée. Voici le résultat final :'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256516
+    m_Localized: 'Acte : {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256517
+    m_Localized: 'JP : {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256518
+    m_Localized: 'Jetons : {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256519
+    m_Localized: 'Badges : {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256520
+    m_Localized: 'Défis terminés : {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256521
+    m_Localized: Tous les défis terminés
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256522
+    m_Localized: Fin vue
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256523
+    m_Localized: Voulez-vous vraiment continuer ?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122470683852840960
+    m_Localized: Restaurer et réinitialiser la partie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122476227921616896
+    m_Localized: Votre progression tient déjà compte de tous vos succès. Rien à restaurer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995904
+    m_Localized: À l’instant
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995905
+    m_Localized: Il y a {0} minutes
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995906
+    m_Localized: Aujourd’hui à {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995907
+    m_Localized: Hier à {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995908
+    m_Localized: 1 minute
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995909
+    m_Localized: '{0} minutes'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995910
+    m_Localized: 1 heure
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995911
+    m_Localized: '{0} heures'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995912
+    m_Localized: Défi « {0} »
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995913
+    m_Localized: Partie normale
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995914
+    m_Localized: Choix de la prochaine partie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122509529734881280
+    m_Localized: 'Argent : {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122584865839423488
+    m_Localized: Impossible de récupérer vos succès depuis le cloud. Vérifiez que vous êtes connecté à votre compte et réessayez.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122597760564371456
+    m_Localized: OK
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423296
+    m_Localized: Impossible de réinitialiser votre progression. Veuillez réessayer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423297
+    m_Localized: Impossible de restaurer votre achat. Vérifiez que vous êtes connecté à votre compte et réessayez.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226624
+    m_Localized: Conflit de sauvegarde cloud
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226625
+    m_Localized: Choisir une sauvegarde
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 126958191932252160
+    m_Localized: Améliorations Prestige achetées
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265817034752
+    m_Localized: Sauvegardes supprimées
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617664
+    m_Localized: Sauvegardes supprimées
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617665
+    m_Localized: Restaurer une sauvegarde supprimée remplace votre sauvegarde actuelle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617666
+    m_Localized: Sauvegarde supprimée
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617667
+    m_Localized: Restaurer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617668
+    m_Localized: Impossible de restaurer cette sauvegarde. Veuillez réessayer.
+    m_Metadata:
+      m_Items:
+        Array: []
+  references:
+    version: 2
+    RefIds: []

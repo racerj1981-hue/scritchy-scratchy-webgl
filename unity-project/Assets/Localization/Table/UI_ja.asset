@@ -1,0 +1,3909 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_ja
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja
+  m_SharedData: {fileID: 11400000, guid: 161545b4c7b288e40a87f92843d02d99, type: 2}
+  m_Metadata:
+    m_Items:
+      Array: []
+  m_TableData:
+  - m_Id: 11949189275648
+    m_Localized: 毎日の仕事
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658902384640
+    m_Localized: たいして稼げないが、まっとうな仕事
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858560
+    m_Localized: ツーウィン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104896
+    m_Localized: 同じ絵柄2個で当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858561
+    m_Localized: ミニスクラッチ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104897
+    m_Localized: 同じ絵柄3個で当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858562
+    m_Localized: リンゴの木
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104898
+    m_Localized: リンゴ1個ごとに$を獲得！ただし虫には気を付けよう！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858563
+    m_Localized: クイックキャッシュ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104899
+    m_Localized: 同じ絵柄3個で当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858564
+    m_Localized: 招き猫
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104900
+    m_Localized: 魚の骨に気を付けよう！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858565
+    m_Localized: ラストチャンス
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104901
+    m_Localized: すべてを手に入れるチャンス！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858566
+    m_Localized: 背中カイカイ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104902
+    m_Localized: カメにエサをあげよう。カメの大好物はクラゲ。でもクラゲにそっくりなビニール袋に気をつけて
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858567
+    m_Localized: ピンゾロはダメ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104903
+    m_Localized: 同じ目のサイコロを、目の数と同じ個数そろえよう。ただし「1」は避けて
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858568
+    m_Localized: ドッカーン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104904
+    m_Localized: ライトを2つそろえれば当たり！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858571
+    m_Localized: スクラッチ運
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 29377603507757056
+    m_Localized: スクラッチサイズ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858572
+    m_Localized: ゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858573
+    m_Localized: 扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24037525348589568
+    m_Localized: バッジコレクション
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899264
+    m_Localized: スズコイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899265
+    m_Localized: アルミコイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899266
+    m_Localized: 銅コイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899267
+    m_Localized: 青銅コイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899268
+    m_Localized: 鉄コイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899269
+    m_Localized: 鋼鉄コイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899270
+    m_Localized: チタンコイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093568
+    m_Localized: タングステンコイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858578
+    m_Localized: リサイクル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858579
+    m_Localized: 当たりくじを捨てると{x}倍のXPを獲得
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858582
+    m_Localized: せんさいな手
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858583
+    m_Localized: 皿を割る確率が{x}%減少
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858584
+    m_Localized: 潔癖症
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858585
+    m_Localized: 毎日の仕事がレベルアップするたびに+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858592
+    m_Localized: 叩き上げの億万長者
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858593
+    m_Localized: 手で削ったくじに+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858594
+    m_Localized: スターターキット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858595
+    m_Localized: スクラッチボットで開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669573996544
+    m_Localized: ナイトマーケット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939590
+    m_Localized: トークンをナイトマーケットで使う
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939584
+    m_Localized: ブースターキット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939591
+    m_Localized: スクラッチボットの容量・強度・速度を強化して開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939585
+    m_Localized: 少ないほどいい
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939592
+    m_Localized: ジャックポットがないくじに+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939587
+    m_Localized: ジャックポットパワー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939594
+    m_Localized: ジャックポットに+{x}JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939588
+    m_Localized: 知らぬが仏
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939595
+    m_Localized: まったく削っていないマス1個に+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939589
+    m_Localized: チャレンジ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939596
+    m_Localized: チャレンジをアンロックしてゲームの難易度を上げる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093571
+    m_Localized: マッスルメモリー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093572
+    m_Localized: "1回死亡した後に永久アンロック。\n\nすべてのくじが+{x}%"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858602
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858603
+    m_Localized: 進行状況をリセット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858604
+    m_Localized: ゲームを終了
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093573
+    m_Localized: ショートカット：{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858607
+    m_Localized: セーブデータを削除
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858608
+    m_Localized: オーディオ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858609
+    m_Localized: 主音量
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858610
+    m_Localized: 効果音
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858611
+    m_Localized: BGM
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858612
+    m_Localized: セーブデータ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858613
+    m_Localized: エクスポート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858614
+    m_Localized: インポート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858615
+    m_Localized: コードを使ってデバイス間でセーブデータを移行できます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858616
+    m_Localized: セーブデータをクリップボードにコピーしました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858617
+    m_Localized: クリップボードは空です
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858618
+    m_Localized: クリップボードに有効なセーブデータがありません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858619
+    m_Localized: セーブデータをインポートできませんでした
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846641168384
+    m_Localized: データ収集
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846670528512
+    m_Localized: ゲーム改善のため、匿名のプレイデータを収集しています
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858620
+    m_Localized: くじ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858621
+    m_Localized: ガジェット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858622
+    m_Localized: アップグレード
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858623
+    m_Localized: バグを報告
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858624
+    m_Localized: ロック中
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858625
+    m_Localized: 近日登場
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858626
+    m_Localized: 報酬
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858627
+    m_Localized: アンロック成功
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858628
+    m_Localized: プレステージ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858630
+    m_Localized: ジャックポット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23652784350863360
+    m_Localized: スーパージャックポット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858631
+    m_Localized: '{x}で{y}を獲得しました！'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858632
+    m_Localized: Scritchy Scratchyの体験版をプレイしてくれてありがとう！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502144
+    m_Localized: 体験版をプレイしてくれてありがとう！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858633
+    m_Localized: ゲームを楽しんでもらえたかな？ぜひSteamを購入したり、Discordへご参加ください。私達にとって大きな力となります！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848064
+    m_Localized: 製品版は<color=#FFBB00>発売中</color>。新しいスクラッチくじやチャレンジなどをたくさん用意しているから、もっと楽しめるよ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678301728768
+    m_Localized: 製品版について通知を受け取りたい場合は、Steamの<color=#FFB200>ウィッシュリストに登録</color>しよう！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678339477504
+    m_Localized: "匿名のプレイデータを収集しています。\nここまたは設定メニューからいつでも無効にできます。"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858634
+    m_Localized: ウィッシュリスト
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205274718511104
+    m_Localized: Discord
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848065
+    m_Localized: アンケート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858635
+    m_Localized: 続ける
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40932249346048
+    m_Localized: 特典
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43096724119552
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44127122006016
+    m_Localized: 最大
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57548009807872
+    m_Localized: 日本語 (Japanese)
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57818311729152
+    m_Localized: 言語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205487327780864
+    m_Localized: プレイ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205767163355136
+    m_Localized: 設定
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10231269647360000
+    m_Localized: メインメニュー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547840
+    m_Localized: ゲームプレイ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547841
+    m_Localized: グラフィック
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547842
+    m_Localized: 適用
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547843
+    m_Localized: フルスクリーン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17788775349264384
+    m_Localized: チャレンジ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751160688640
+    m_Localized: 報酬：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279096069365760
+    m_Localized: 価格：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751185854464
+    m_Localized: 体験版では利用できません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21048843637067776
+    m_Localized: 中断
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21053395354488832
+    m_Localized: 現在のチャレンジ：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919087374336
+    m_Localized: ローン番号{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919120928768
+    m_Localized: 返済
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24016050163982336
+    m_Localized: 破産
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24079903140782080
+    m_Localized: 受け取る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27964490526924800
+    m_Localized: 受け取り済み
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785814269952
+    m_Localized: 購入
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047168
+    m_Localized: 装備
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047169
+    m_Localized: 装備解除
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24391365704982528
+    m_Localized: Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845014024192
+    m_Localized: カタログ番号{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848066
+    m_Localized: 強度{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27987378525085696
+    m_Localized: レベルアップ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27989411290324992
+    m_Localized: 強度が足りません！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990023545462784
+    m_Localized: チャレンジ開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990704897564672
+    m_Localized: バグ報告データを収集中…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27991786931527680
+    m_Localized: レベル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578624
+    m_Localized: Scritchy Scratchyへようこそ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578625
+    m_Localized: このゲームではとにかく削りまくります！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578626
+    m_Localized: 手首の痛みが出やすい人や、プレイ中に痛みを感じた場合は、設定で手首保護モードを適用できます。また、{x}キーで切り替えることもできます。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578627
+    m_Localized: 手首保護モード：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093574
+    m_Localized: 手首保護モード
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578628
+    m_Localized: クラシック
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578629
+    m_Localized: 手首の痛みや疲れを感じない人向け
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578630
+    m_Localized: ホバー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578631
+    m_Localized: 手首の疲れを感じる人向け
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578632
+    m_Localized: クリック&ホールド
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578633
+    m_Localized: 手首の痛みを感じる人向け
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502145
+    m_Localized: 難易度：{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31539539254939648
+    m_Localized: クレジット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31654840407658496
+    m_Localized: 所持
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142727
+    m_Localized: 放置ゲーム
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142728
+    m_Localized: すべての自動化ガジェットをアンロックした状態で開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206592
+    m_Localized: 細かい条件は読まないで
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206593
+    m_Localized: ローンを組む
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206604
+    m_Localized: 確率は？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206605
+    m_Localized: スーパージャックポットを当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206606
+    m_Localized: 不運
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206607
+    m_Localized: 連続で皿を2枚割る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206610
+    m_Localized: 幸運
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206611
+    m_Localized: 最初のくじでジャックポットを当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789504
+    m_Localized: なぜ？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789505
+    m_Localized: ジャックポットくじを捨てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789512
+    m_Localized: スピードラン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789513
+    m_Localized: プレステージ後30分以内にエンディングに到達する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789514
+    m_Localized: ギャンブルは身を滅ぼす
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789515
+    m_Localized: 死亡
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789516
+    m_Localized: 勝ち目のない賭け
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789517
+    m_Localized: 2回死亡
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789524
+    m_Localized: すべて当たり？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789525
+    m_Localized: 一度も死亡せずラストチャンスを削る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123072
+    m_Localized: 収入が{x}%減少する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23991132034605056
+    m_Localized: くじの価格が{x}%上昇する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123074
+    m_Localized: スクラッチサイズが{x}減少する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123075
+    m_Localized: スクラッチボットの速度が{x}%減少する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123076
+    m_Localized: '{x}枚に1枚は注文と違うくじになる'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174621831168
+    m_Localized: クリーム色の電話
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579904
+    m_Localized: 青い電話
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287872
+    m_Localized: モダンな電話
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579905
+    m_Localized: 金色の電話
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24370025052676096
+    m_Localized: ピンクのゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579907
+    m_Localized: 錆びたゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287873
+    m_Localized: 宇宙のゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579908
+    m_Localized: 金色のゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579909
+    m_Localized: 金色のスクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579910
+    m_Localized: 金色のプレート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287874
+    m_Localized: おバカなスクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287875
+    m_Localized: かわいいスクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287876
+    m_Localized: 宇宙のスクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287877
+    m_Localized: マホガニーテーブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287878
+    m_Localized: ピクニックテーブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287879
+    m_Localized: 天文テーブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33113777971830784
+    m_Localized: 現在：{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116565556218470400
+    m_Localized: 購入
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33418678182518784
+    m_Localized: 絵柄出現率
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33473084143869952
+    m_Localized: 最大
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 35614940042334208
+    m_Localized: 新しいセーブデータを発見！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298165727232
+    m_Localized: セッションを中断
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298211864576
+    m_Localized: JP獲得なし
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36640828569853952
+    m_Localized: 黄金の扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36965021740081152
+    m_Localized: すべて当たった
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36981085735657472
+    m_Localized: プレイしていただきありがとうございました！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37697475857784832
+    m_Localized: エサ：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37733458733080576
+    m_Localized: ザ・マシン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38488388452392960
+    m_Localized: JP再振り分け
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409345114112
+    m_Localized: 砂の宝探し
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057152
+    m_Localized: 砂の中からお宝を探そう。同じ絵柄3個で当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057153
+    m_Localized: 銀行破り
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057154
+    m_Localized: 銀行の金庫をこじ開けて中身を確かめよう
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057155
+    m_Localized: メリクリカウントダウン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057156
+    m_Localized: クリスマスまであと24日。絵柄をそろえれば当たり！今年はいい子だったかな？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057157
+    m_Localized: 古着屋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057158
+    m_Localized: Clothing Clubでどんなお宝ファッションが見つかるかな？蛾を連れて帰らないように気を付けて！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057159
+    m_Localized: ベリー集め大作戦
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057160
+    m_Localized: おいしいベリーを摘んで倍率を獲得し、賞金額をどんどん増やそう。でも虫には気を付けて！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251456
+    m_Localized: トリックオアトリート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251457
+    m_Localized: いちばんおいしいキャンディを見つけよう。同じ絵柄2個で当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251458
+    m_Localized: スロットチャレンジ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251459
+    m_Localized: スロットを3つそろえて賞金ゲット。倍率を3つそろえればさらにアップ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251460
+    m_Localized: ブースターパック
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251461
+    m_Localized: レアカードを手に入れて、キラカードで倍率アップ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251462
+    m_Localized: 億万長者を目指せ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251463
+    m_Localized: 株式市場で一攫千金を狙おう。でも暴落には注意
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793640931328
+    m_Localized: 扇風機の速度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125632
+    m_Localized: 粘着マット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125633
+    m_Localized: 扇風機の電池
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125634
+    m_Localized: 扇風機のチャージ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125635
+    m_Localized: タマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125636
+    m_Localized: タマの速度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125637
+    m_Localized: 呪文書
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125638
+    m_Localized: 呪文チャージ速度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125641
+    m_Localized: エッグタイマー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125642
+    m_Localized: タイマー容量
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125643
+    m_Localized: タイマーチャージ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736489701376
+    m_Localized: おこづかい
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255808
+    m_Localized: "2回死亡した後に永久アンロック。\n\n${x}を所持して開始"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255811
+    m_Localized: ローンシャーク
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255812
+    m_Localized: 当たりくじの額がローンの数倍にアップ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255813
+    m_Localized: ベテラン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255814
+    m_Localized: くじの最大レベルが+{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044096
+    m_Localized: ビッグウィナー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044097
+    m_Localized: ジャックポットの賞金が+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044098
+    m_Localized: 完ぺき主義
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044099
+    m_Localized: 完全に削ったくじが+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044100
+    m_Localized: コレクター
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044101
+    m_Localized: テーブル上のくじ1種類ごとに+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044102
+    m_Localized: 賢い投資
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044103
+    m_Localized: くじのレベルごとに+{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821312
+    m_Localized: 経験は力なり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821313
+    m_Localized: 手動で削ったくじのXPが{x}倍
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298081820672
+    m_Localized: 電動扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375104
+    m_Localized: 扇風機に電池を入れて長時間送風が可能に
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375105
+    m_Localized: エアコン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375106
+    m_Localized: 扇風機を用意して開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375107
+    m_Localized: ペット好き
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375108
+    m_Localized: タマを用意して開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375109
+    m_Localized: えり好み
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375110
+    m_Localized: タマがハズレくじを捨てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375111
+    m_Localized: 完全自動化
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375112
+    m_Localized: サブスクボットを用意して開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375113
+    m_Localized: 食洗機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375114
+    m_Localized: スクラッチボットが皿を洗うようになる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375115
+    m_Localized: 高級料理
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375116
+    m_Localized: 毎日の仕事にジャックポットとスーパージャックポットが登場
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375117
+    m_Localized: ビッグスポンジ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375121
+    m_Localized: 魔法？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375122
+    m_Localized: 呪文書を用意して開始
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375123
+    m_Localized: 爆買い
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375124
+    m_Localized: くじのまとめ買いをアンロック
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375125
+    m_Localized: ホットキー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375126
+    m_Localized: "報酬を受け取る：{claimButton}\nくじを捨てる：{trashButton}\nまとめ買い：{multiBuyButtons}\n呪文を使う：{spellButton}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375127
+    m_Localized: 返金
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375128
+    m_Localized: 捨てたくじが新しいくじとして返ってくる確率が{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569408
+    m_Localized: 超ラッキー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569409
+    m_Localized: "3回死亡した後に永久アンロック。\n\nスーパージャックポットが出やすくなる "
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569410
+    m_Localized: タイムトラベル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569411
+    m_Localized: "4回死亡した後に永久アンロック。\n\nエッグタイマーを用意して開始"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966179155968
+    m_Localized: ツールベルト
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966221099008
+    m_Localized: '{y}を用意して開始'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43582816988864512
+    m_Localized: ベースコイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060601774080
+    m_Localized: 皿の使い手5000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717120
+    m_Localized: 毎日の仕事のレベル上限がなくなり、レベルアップ速度が2倍になる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717121
+    m_Localized: 特別仕様
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717122
+    m_Localized: くじのレベルアップに必要なXPが{x}%減少
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44311187494244352
+    m_Localized: 最大
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942042841088
+    m_Localized: スクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589824
+    m_Localized: スクラッチボットの速度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589825
+    m_Localized: スクラッチボットの容量
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589826
+    m_Localized: スクラッチボットの強度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589827
+    m_Localized: サブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978432
+    m_Localized: "Scritchy Scratchyを楽しんでる？\nぜひ評価をよろしく！"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978433
+    m_Localized: 新しいセーブデータを発見！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978434
+    m_Localized: サポーターパック
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978435
+    m_Localized: テーブルが満杯
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978436
+    m_Localized: 全部賭ける
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978437
+    m_Localized: 3回死亡
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978438
+    m_Localized: 胴元は常に勝つ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978439
+    m_Localized: 4回死亡
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978440
+    m_Localized: 小悪魔にゃん
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978441
+    m_Localized: タマのせいで破産する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978442
+    m_Localized: 招き猫
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978443
+    m_Localized: タマがスーパージャックポットを削り当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172736
+    m_Localized: 仕事で大当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172737
+    m_Localized: 毎日の仕事でジャックポットを当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172738
+    m_Localized: 全部1枚ずつ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172739
+    m_Localized: 4つのカタログすべてから異なるくじを同時にテーブルに置く
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172740
+    m_Localized: 連勝
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172741
+    m_Localized: 4つのカタログのくじ全部でジャックポットを当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172742
+    m_Localized: カタログをスキップ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172743
+    m_Localized: カタログがテーブルに残ったままラストチャンスを削る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172744
+    m_Localized: 全世界の金を使う
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172745
+    m_Localized: 世界経済より高いものを買う
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172746
+    m_Localized: お昼寝タイム
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172747
+    m_Localized: 5分以上放置して1Sx稼ぐ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172748
+    m_Localized: 幸運のくじ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172749
+    m_Localized: くじ価格の1000倍の賞金を当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172750
+    m_Localized: 大当たり
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172751
+    m_Localized: くじ価格の10000倍の賞金を当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172752
+    m_Localized: ハイレベルギャンブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172753
+    m_Localized: くじ価格の100000倍の賞金を当てる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172754
+    m_Localized: クリッカーミニゲーム
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172755
+    m_Localized: 削り済みのくじをスクラッチボットに100枚以上積む
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367040
+    m_Localized: スキルツリー最大
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367041
+    m_Localized: すべてのプレステージアップグレードを購入
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367042
+    m_Localized: ナイトマーケット訪問
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367043
+    m_Localized: 装飾品を購入して装備
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367046
+    m_Localized: まじめな仕事
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367047
+    m_Localized: スクラッチを買わずに$2000所持
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367048
+    m_Localized: 仕事中毒
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367049
+    m_Localized: スクラッチを買わずに$2000万所持
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367050
+    m_Localized: 魂吸収
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367051
+    m_Localized: 人工の魂を作る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367052
+    m_Localized: 魔術師
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367053
+    m_Localized: 魔法でくじを削る
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367054
+    m_Localized: タイムマシン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367055
+    m_Localized: エッグタイマーを5倍速度にアップグレード
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367056
+    m_Localized: 実績ハンター
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367057
+    m_Localized: すべての実績を獲得
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367059
+    m_Localized: 葉っぱのゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367060
+    m_Localized: 定番のゴミ箱
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367061
+    m_Localized: ゲスなスクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367062
+    m_Localized: ジャングルスクラッチボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367063
+    m_Localized: 汚れたテーブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367064
+    m_Localized: 草ぼーぼーテーブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367065
+    m_Localized: 高級テーブル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367066
+    m_Localized: 愛の扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367067
+    m_Localized: ボロ扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367068
+    m_Localized: 夜の扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367069
+    m_Localized: 緑の扇風機
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367070
+    m_Localized: 白いタマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367071
+    m_Localized: 三毛タマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367072
+    m_Localized: 宇宙タマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367073
+    m_Localized: カエルタマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367074
+    m_Localized: 灰色タマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367075
+    m_Localized: 茶トラタマ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367076
+    m_Localized: ローズサブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367077
+    m_Localized: ずる賢いサブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367078
+    m_Localized: SFサブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367079
+    m_Localized: 植物サブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367080
+    m_Localized: なつかしのサブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367081
+    m_Localized: 億万長者サブスクボット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367082
+    m_Localized: かわいいエッグタイマー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367083
+    m_Localized: スマートエッグタイマー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367084
+    m_Localized: キラキラエッグタイマー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367085
+    m_Localized: 砂時計エッグタイマー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367087
+    m_Localized: 開発：Lunch Money Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367088
+    m_Localized: 発売：Funday Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367089
+    m_Localized: 音楽：Clothing Club
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367090
+    m_Localized: ローカライズ：ECI Games
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367091
+    m_Localized: テスター
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561344
+    m_Localized: スペシャルサンクス
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561345
+    m_Localized: 素晴らしいコンテンツクリエイター
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561346
+    m_Localized: 効果音：Zapsplat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561347
+    m_Localized: デザイン＆アート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561348
+    m_Localized: プログラミング＆オーディオ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561349
+    m_Localized: カメのデザイン＆アート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561350
+    m_Localized: 追加オーディオ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561351
+    m_Localized: マーケティング
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561352
+    m_Localized: プロダクト
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561353
+    m_Localized: ビジネス
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561354
+    m_Localized: プレイヤー分析
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561355
+    m_Localized: プレイテスト＆コミュニティ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561356
+    m_Localized: コンテンツ＆ビジュアル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561357
+    m_Localized: 動画＆トレーラー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561358
+    m_Localized: QA
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132389621760
+    m_Localized: 購入速度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132423176192
+    m_Localized: ワープ速度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350523256832
+    m_Localized: 購入を復元しました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005568
+    m_Localized: 購入を復元
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005569
+    m_Localized: これによりセーブファイルが削除されます。よろしいですか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005570
+    m_Localized: セーブを削除
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350565199872
+    m_Localized: キャンセル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47132781832802304
+    m_Localized: 評価
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47133651920195584
+    m_Localized: 購入に失敗しました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47195646577053696
+    m_Localized: データ収集を許可
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213476978368512
+    m_Localized: ウォークインクローゼット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117248
+    m_Localized: すべての装飾品を購入
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367058
+    m_Localized: 古い電話
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117249
+    m_Localized: イースターエッグタイマー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575561277440
+    m_Localized: プロダクションとドラム
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248960
+    m_Localized: キーボード
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248961
+    m_Localized: ベース
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48313178872782848
+    m_Localized: 成功率：{x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126224969728
+    m_Localized: 忠実なしもべ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126262718464
+    m_Localized: 会社に当たったラストチャンスを渡す
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 50512184428171264
+    m_Localized: "Scritchy Scratchyの開発を支援してくださる方に、特別なアイテムを用意しました。サポーターパックの内容：\n\n黄金のゴミ箱！\n黄金の電話！\n黄金のスクラッチボット！\n黄金の扇風機！\n開発チームからの心からの感謝<3\n\n重要：\n黄金アイテムは、ゲームバランスやゲームプレイに影響しません。サポーターパックの購入は、本ゲームと開発担当のLunch Moneyチーム、発売元のFundayへの支援となります。"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324639178752
+    m_Localized: "チャレンジ\nクリア"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316096
+    m_Localized: 振動
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316097
+    m_Localized: FPS制限
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316098
+    m_Localized: 無制限
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316099
+    m_Localized: '{x}FPS'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316100
+    m_Localized: 垂直同期
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019283058688
+    m_Localized: 追加ローカライズ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001728
+    m_Localized: トルコ語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001729
+    m_Localized: イタリア語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287689793536
+    m_Localized: プレステージ？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287731736576
+    m_Localized: ポーズメニューからいつでもセッションを中止できます。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 67020763881504768
+    m_Localized: 再振り分けトークン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694513393664
+    m_Localized: 毎日の仕事にお疲れかな？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531008
+    m_Localized: そんなあなたにおススメなのが…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531009
+    m_Localized: スクラッチくじ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531010
+    m_Localized: 削るの時間かかるよね？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531011
+    m_Localized: 安心して、いいものがあるよ。じゃーん、アップグレード！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531012
+    m_Localized: スクラッチツールをアップグレードすれば、もっと簡単に削れるよ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531013
+    m_Localized: 後半になると出てくる硬いコーティングのくじには、もっとパワーが必要になるんだ…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531014
+    m_Localized: しかも運までアップグレードできる。すごいでしょ？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531015
+    m_Localized: 新しいくじが使えるようになったよ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531016
+    m_Localized: こっちの賞金はすごい…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531017
+    m_Localized: でも当てるにはもう少し運が必要かも…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531018
+    m_Localized: くじを全部自分で削るのに疲れたかな？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531019
+    m_Localized: 扇風機は便利だけど…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531020
+    m_Localized: くじをあとで使うために残しておきたいこともある
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531021
+    m_Localized: そんなときは粘着マット！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531022
+    m_Localized: いつも当たるわけじゃない。マイナスになることもある
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531023
+    m_Localized: でも大丈夫。ゴミ箱に捨てればいい
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531024
+    m_Localized: それはダメ！限定版なんだから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531025
+    m_Localized: 今回はうまくいかなかったね…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531026
+    m_Localized: 'もっと運を味方につけないと '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531027
+    m_Localized: やり直そう。ここを片付けてね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531028
+    m_Localized: 新しいスクラッチくじを用意してくる！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531029
+    m_Localized: 'ローンが必要？ '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531030
+    m_Localized: 安心して。契約書を送るよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531031
+    m_Localized: 細かい条件は読まなくていいよ。下にサインするだけ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531032
+    m_Localized: '新しいワクワク商品が登場したよ '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531033
+    m_Localized: スクラッチボットの「エサやり」をもっと楽にしてくれる特別な装置
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531034
+    m_Localized: テーブル扇風機！クリックして長押しすると、くじを吹き飛ばしてスクラッチボットに入れられるんだ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531035
+    m_Localized: お金に困ってるみたいだね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531036
+    m_Localized: 大丈夫。いつでもローンを組めるから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531037
+    m_Localized: ぴったりのプランがあるよ。もし必要なら
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531038
+    m_Localized: 電話してくれれば契約書を送るから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531039
+    m_Localized: え？もしもし…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531040
+    m_Localized: お金は必要ない？じゃあ、どうして電話かけてきたの？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531041
+    m_Localized: おしゃべりしてる暇はない。借金する気になったら連絡して
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531042
+    m_Localized: ローンを組むなら書類にサインが必要だよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531043
+    m_Localized: 'いらないならゴミ箱に捨てればいい '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531044
+    m_Localized: バッジコレクションを確認すれば、これまでの成果に自己満足できるよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531045
+    m_Localized: まだ達成できていないものも確認しよう
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531046
+    m_Localized: 手に入りそうな報酬もある
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531047
+    m_Localized: 崖っぷちだね！ローンを3つも抱えて破産したら、銀行は許してくれないよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531048
+    m_Localized: 警告したからね…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531049
+    m_Localized: リンゴの木を削るときは虫に注意してね！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531050
+    m_Localized: 虫が見えたら、削っちゃダメ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531051
+    m_Localized: 虫を完全に削っちゃうと、賞金額がマイナスになるからね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531052
+    m_Localized: 賢い判断だ…！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531053
+    m_Localized: ちなみに、ローンの利子は6000%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531054
+    m_Localized: きちんと返済するように、ローン完済までランダムなマイナス効果が発動するよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531055
+    m_Localized: ローン情報は画面右上で確認しよう
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531056
+    m_Localized: 新しい限定スクラッチをご用意しましたよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531057
+    m_Localized: 一番大事なお客さまだけの限定スクラッチです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531058
+    m_Localized: これまでのものよりかなり難しくなってます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531059
+    m_Localized: 行き詰まったらプレステージでJPを使ってくださいね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531060
+    m_Localized: 'くそっ！ '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531061
+    m_Localized: 今度こそうまくいくと思ったのに
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531062
+    m_Localized: これだけ運があってもまだ全然足りない
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531063
+    m_Localized: いよいよ奥の手を使う時がきた
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531064
+    m_Localized: 電話をかけてくるから、このゴミを片付けておいてくれ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531065
+    m_Localized: いいか、もう時間がない
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531066
+    m_Localized: カネを魂に変える装置を作ったんだ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531067
+    m_Localized: これがあればラストチャンスを生き残れるはずだ。魂1個でくじに1回挑戦できる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531068
+    m_Localized: ガジェットショップにこっそり置いておいた
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531069
+    m_Localized: 誰にも言うな！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531070
+    m_Localized: この会社は信用できない
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531071
+    m_Localized: よーーーーし！やった！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531072
+    m_Localized: やったぞ！ついにやった！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531073
+    m_Localized: あははは…ひーっひっひひ…ぐふふ…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531074
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531075
+    m_Localized: 何があってもそれは受け取るな…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531076
+    m_Localized: すぐ行って回収する！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531077
+    m_Localized: うーん…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531078
+    m_Localized: まだかなり遠いな
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531079
+    m_Localized: このレベルの運で続けた場合…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531080
+    m_Localized: 当たりがでるまでに世界人口すべてを使い切る計算になる…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531081
+    m_Localized: 研究部門に実験用くじを承認させる必要があるかもしれない…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531082
+    m_Localized: 戻ったら話そう。死体を処分してすぐ戻ってきてくれ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531083
+    m_Localized: 了解です…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531084
+    m_Localized: おお、ついに！素晴らしい…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531085
+    m_Localized: 感じるか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531086
+    m_Localized: 何をです？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531087
+    m_Localized: 近づいている！確率が上がっている…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531088
+    m_Localized: このくらい運があれば、あと数千回のテストで
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531089
+    m_Localized: 統計的に当たりがでるはずだ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531090
+    m_Localized: 数千回！？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531091
+    m_Localized: 被験者のことは？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531092
+    m_Localized: 関係ない。前代未聞の偉業に挑戦しているのだ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531093
+    m_Localized: もうすぐだ。あと少しの我慢だ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531094
+    m_Localized: このゴミを片付けて次の被験者を準備しろ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531095
+    m_Localized: こんなの狂ってます！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531096
+    m_Localized: あと何人死ななきゃならないんです？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531097
+    m_Localized: 必要とあれば何人でも！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531098
+    m_Localized: これは君の夢でもある！あともうすぐなんだ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531099
+    m_Localized: スクラッチボットの賞金回収にお困りですか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531100
+    m_Localized: タマがお手伝いします
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531101
+    m_Localized: 役に立つだけじゃなくて、かわいいんです！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531102
+    m_Localized: 秘密を教えましょう…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531103
+    m_Localized: 大金を使うお客さまに特別スクラッチをご用意しました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531104
+    m_Localized: しかもジャックポット1回で25JP！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531105
+    m_Localized: 長年いろいろ試した…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531106
+    m_Localized: 闇の魔法さえも…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531107
+    m_Localized: 成功はしなかったが商品化はできた
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531108
+    m_Localized: 魔法で硬いコーティングを素早く削れるようになった！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531109
+    m_Localized: さてさて
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531110
+    m_Localized: あなたは長らくご愛顧いただいてる常連のお客さま
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531111
+    m_Localized: くじ購入を手伝ってくれるサブスクボットをご用意しました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531112
+    m_Localized: これは史上最高額のくじに挑戦できる最後のカタログです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531113
+    m_Localized: これまで以上に強烈ですし、ジャックポット1回でなんと125JP！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531114
+    m_Localized: しかも、あなたがこのカタログを手にする最初のお客さまです！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531115
+    m_Localized: 時間そのものを操作できる装置があると言ったら？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531116
+    m_Localized: 実はあるんです！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531117
+    m_Localized: エッグタイマーは他のガジェットの時間を加速することができます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531118
+    m_Localized: だから、カネが増えるのをのんびり待ってるだけでいいんです！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531120
+    m_Localized: ボタンを長押ししてください
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531119
+    m_Localized: スキップ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531121
+    m_Localized: 限定販売
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531122
+    m_Localized: 400枚未満のくじで勝利する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531123
+    m_Localized: エンドクレジットに到達する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531124
+    m_Localized: 毎回ムンドが速い状態で始まる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531127
+    m_Localized: エンドクレジットに到達する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531128
+    m_Localized: 扇風機のバッテリーが切れなくなる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531129
+    m_Localized: 2048モード
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531130
+    m_Localized: 皿洗いのみ購入可能。同じくじを2枚近づけると、次のティアのくじに合成される
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531131
+    m_Localized: 3回死亡する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531132
+    m_Localized: 毎回$10,000を持って始まる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531135
+    m_Localized: 2回死亡する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531136
+    m_Localized: +100 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531137
+    m_Localized: 印刷ミス
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531138
+    m_Localized: 各くじからマスがX個欠けている
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531139
+    m_Localized: エンドクレジットに到達する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531140
+    m_Localized: コインで削れる範囲が広くなる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531143
+    m_Localized: エッグタイマーを購入する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531144
+    m_Localized: すべてのくじがレベル2から始まる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531145
+    m_Localized: チャレンジクリア！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531146
+    m_Localized: 目標：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531147
+    m_Localized: 残りのくじ：{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 100699591928700928
+    m_Localized: チャレンジ失敗！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 83815325303300096
+    m_Localized: ポインター感度
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074560
+    m_Localized: スキップ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074561
+    m_Localized: ボタンをホールド
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074562
+    m_Localized: チャレンジクリア！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074563
+    m_Localized: 目標：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074564
+    m_Localized: 残りくじ数：{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074565
+    m_Localized: チャレンジ失敗！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268864
+    m_Localized: ガジェット限定
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268865
+    m_Localized: くじの購入、スクラッチ、受け取りはガジェットでのみ行なえる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268866
+    m_Localized: 4回死亡し、チャレンジを4個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268867
+    m_Localized: 全てのセッションでタマが高速で開始する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268868
+    m_Localized: 学生ローン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268869
+    m_Localized: 超高利子ローン3個、ゴミ箱なし、完全にスクラッチするまでシンボル非表示で開始する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268870
+    m_Localized: 1回死亡
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268871
+    m_Localized: +50JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268872
+    m_Localized: 運は絡まず
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268873
+    m_Localized: 運のアップグレードなし。ただし、ジャックポットの配当が1000倍、スーパージャックポットが100万倍になる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268874
+    m_Localized: クレジットまで進み、チャレンジを5個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268875
+    m_Localized: 扇風機のバッテリーが切れない
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268876
+    m_Localized: 限られた物資
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268877
+    m_Localized: くじを15枚しか購入できない。ただし、$8,000を持って、リンゴの木まで全てがアンロックされた状態で開始する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268878
+    m_Localized: 2回死亡し、チャレンジを1個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268879
+    m_Localized: 全てのくじがレベル2で開始する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268880
+    m_Localized: くじの融合
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268881
+    m_Localized: 皿しか購入できないが、より上位のくじに融合できる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268882
+    m_Localized: 2回死亡
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268883
+    m_Localized: さらに大きなスポンジ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268884
+    m_Localized: 印刷エラー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268885
+    m_Localized: くじがプリンターで印刷される。プリンターのインクが少ない場合、印刷エラーが発生する場合がある。また、インク切れになるとゲームオーバーになる
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268886
+    m_Localized: 3回死亡し、チャレンジを2個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268887
+    m_Localized: 全てのセッションを$10,000持って開始する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203362910208
+    m_Localized: インク
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545025
+    m_Localized: 福袋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545026
+    m_Localized: ランダムなくじの入った福袋しか購入できない
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545027
+    m_Localized: 3回死亡し、チャレンジを1個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545028
+    m_Localized: シャッフル
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545029
+    m_Localized: くじに他のくじのランダムなシンボルが出現する
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545030
+    m_Localized: 4回死亡し、チャレンジを3個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545031
+    m_Localized: 茶色の福袋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545032
+    m_Localized: 青い福袋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545033
+    m_Localized: 紫の福袋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545034
+    m_Localized: 金の福袋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545035
+    m_Localized: ダイヤモンドの福袋
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545036
+    m_Localized: '???'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545037
+    m_Localized: 研究開発部門をちょっと調べてみたら、このカタログにアクセスする方法を見つけたんだ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545038
+    m_Localized: これだ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545039
+    m_Localized: 本当にすまない…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192787623936
+    m_Localized: +250JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192808595456
+    m_Localized: +1000JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274196639744
+    m_Localized: くじの炉
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416960
+    m_Localized: 生き延びるには炉にくじをくべつづけよう。アンロック済みの一番高いくじを燃料にすると、炉の燃料が100%まで回復する。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416961
+    m_Localized: クレジットまで進み、チャレンジを8個以上クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416962
+    m_Localized: 新しいカタログとJP獲得量5倍
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702883192832
+    m_Localized: チャレンジ見習い
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358656
+    m_Localized: チャレンジを1個クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358657
+    m_Localized: チャレンジ初心者
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358658
+    m_Localized: チャレンジを5個クリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358659
+    m_Localized: チャレンジマスター
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358660
+    m_Localized: チャレンジを全てクリアする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358661
+    m_Localized: ギャンブルはおしまい
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358662
+    m_Localized: Scritchy Scratchy本社を見つけてスクラッチする
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590574088192
+    m_Localized: このカタログのくじは発売される予定のなかったものだ。これらはとても奇妙で…危険なんだ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059712
+    m_Localized: 気をつけてくれ…みんな、不審なことに感づき始めている
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059713
+    m_Localized: この地図には、秘密の本社の位置が記されている！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059714
+    m_Localized: だが、場所だけでは不十分だ…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059715
+    m_Localized: 奴らを倒すには、多くのパワーが必要だ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254016
+    m_Localized: 健闘を祈るよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254017
+    m_Localized: まさか君が証人保護プログラムに入れられるとは思わなかった
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254018
+    m_Localized: それに、君のお金も全て没収されてしまうなんて…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254019
+    m_Localized: 会社は崩壊したけど、当局の調査は続いている
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254020
+    m_Localized: この陰謀の全容は数百年前にまで遡るみたいだ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108601403449188352
+    m_Localized: 魂 -1
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108693737164210176
+    m_Localized: 次のセッションで新しいカタログが登場
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108986065166180352
+    m_Localized: '{trashButton}でくじを捨てる'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203140612096
+    m_Localized: ルーン石
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607040
+    m_Localized: 魔法が秘められた古代の石。手でも機械でもスクラッチできないほどに硬い。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866286006272
+    m_Localized: 死神の手
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866306977792
+    m_Localized: 死神とゲームで遊ぼう。同じ絵柄2個で勝利、ただしエースの代償はあなたの魂だ！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607043
+    m_Localized: 内部資料
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607044
+    m_Localized: 謎の送り主からの手紙。とても古そうに見えるものもある
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175882297344
+    m_Localized: 融合時間
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175894880256
+    m_Localized: 融合数
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866319560704
+    m_Localized: '[内部使用のみ]'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074566
+    m_Localized: 配送ミス！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074567
+    m_Localized: '{min}～{max}マスが印刷に失敗する可能性がある'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336707527106560
+    m_Localized: デバイス間でセーブデータをエクスポート / インポート
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330568245075968
+    m_Localized: アップロード中
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330625790926848
+    m_Localized: セーブデータをアップロードしました！\n他のデバイスでこのコードを入力してください\n
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330967194689536
+    m_Localized: セーブのアップロードに失敗しました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331120219676672
+    m_Localized: セーブをダウンロード中
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074568
+    m_Localized: セーブをダウンロードできませんでした。\nコードが間違っているか期限が切れています
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331460616806400
+    m_Localized: セーブデータをインポートできませんでした
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104171742753185792
+    m_Localized: 以下にコードを入力してください
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 109033756034244608
+    m_Localized: 製品版で利用可能
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 110118038492323840
+    m_Localized: このセーブデータは製品版のもので、体験版では使用できません。削除して最初からやり直しますか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626304
+    m_Localized: チャレンジでいつもと違う遊び方を楽しもう！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626305
+    m_Localized: タイム：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626306
+    m_Localized: ベストタイム：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072959873024
+    m_Localized: セーブを残す
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072993427456
+    m_Localized: 完全版の進行状況も失われます。本当に続けますか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 111290069225037824
+    m_Localized: ズーム有効化
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170207134539776
+    m_Localized: 現在のセーブデータ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170301795786752
+    m_Localized: 新しいセーブデータ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114171587471597568
+    m_Localized: プレイ時間
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857348
+    m_Localized: 制作期間中に生まれた子ども
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857349
+    m_Localized: 追加プログラミング
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857350
+    m_Localized: 追加ゲームデザイン
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857351
+    m_Localized: 移植と最適化
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857352
+    m_Localized: そして、未だ多くのピースが欠けている
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857353
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857354
+    m_Localized: でも、少なくともひとまず終わったんだ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857355
+    m_Localized: 最後に、お別れの贈り物を用意したよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116195620556021760
+    m_Localized: チャレンジ中はプレステージアップグレードの効果が無効になります。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882785374208
+    m_Localized: おやおや…ずいぶん借金が膨らみましたね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957120
+    m_Localized: 申し訳ないですが、きちんと全額返してもらうために、今回は特に厳しい条件のローンをいくつか付けさせてもらいます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957121
+    m_Localized: このチャレンジは、かなり根気が要りますよ…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957122
+    m_Localized: それから今回は、絵柄をのぞき見したり、ハズレくじを捨てたりすることはできません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957123
+    m_Localized: ハハ！研究開発部がまたやってくれました！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957124
+    m_Localized: くじを売らなくたって、お客さまにギャンブルを続けてもらえるんです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957125
+    m_Localized: このチャレンジでは、皿が融合して「ツーウィン」になります。それがまた融合して次のくじに…と、どんどん変わっていきます！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957126
+    m_Localized: このチャレンジ専用に、融合を強化するアップグレードを用意しました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957127
+    m_Localized: 「融合時間」を強化すると、くじがより早く融合するようになります
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957128
+    m_Localized: 「融合数」を上げると、一度に融合するくじの数が増えます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957129
+    m_Localized: いい時代になりましたね！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957130
+    m_Localized: このチャレンジでは、用意できるくじの枚数がとても限られています
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957131
+    m_Localized: いつも以上に計画的に進める必要がありますね…もちろん、運も必要です
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957132
+    m_Localized: やり直しやすいように、すぐに再挑戦できるボタンを付けておきました…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957133
+    m_Localized: きっと役に立ちますよ…何度か挑戦することになるでしょうから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957134
+    m_Localized: 少しでも勝ち目があるように、このチャレンジには特別なアップグレードがあります
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957135
+    m_Localized: 「レベルアップ」は単純です。すべてのくじのレベルを上げます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957136
+    m_Localized: 「リセット＆倍増」は少し違います。以降のすべての賞金に倍率が加わりますが、テーブルのくじはすべてなくなり、所持金は10に戻ります
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957137
+    m_Localized: うーん…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957138
+    m_Localized: このチャレンジでは、くじの販売をすべて取りやめました。くじを手に入れるには、福袋を買うしかありません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957139
+    m_Localized: これは好きになれませんね…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345728
+    m_Localized: 福袋なんて、どう見ても詐欺ですよ。誰も欲しがらなかった古い商品の在庫処分にすぎません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345729
+    m_Localized: すべてが運任せで、買う側がいつも不利なんです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345730
+    m_Localized: 言いたいことはわかります。でも、それは違います
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345731
+    m_Localized: スクラッチくじとはまったく別物ですから！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345734
+    m_Localized: 自分でくじを印刷する方法を見つけたようですね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345735
+    m_Localized: そのほうが安いのは知ってますよ。なぜかうちの機械には見分けがつかないこともね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345736
+    m_Localized: くじのどこかに「x3」と印刷するだけで、なんと3倍の金額を払い出してしまうんです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345737
+    m_Localized: これは絶対に直さないと！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345738
+    m_Localized: でも、そう簡単にいくと思わないでください
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345739
+    m_Localized: 家庭用プリンターは印刷ミスも多いし、こまめにインクを補充しないといけません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345740
+    m_Localized: それに、インクの値段も上がっているそうですよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345743
+    m_Localized: 私に聞かれても困ります
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345744
+    m_Localized: 何が起きているのか、さっぱりわかりません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345745
+    m_Localized: このチャレンジでは、くじに手を触れられません
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345746
+    m_Localized: 実は、くじを削る作業から人間をなくそうとしているんです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345747
+    m_Localized: この仕組みはまだ試作品なので、操作する人間が必要なんですけどね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345748
+    m_Localized: でも将来は人間なんて不要です…機械がひたすらくじを削ってくれますから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345749
+    m_Localized: もちろん、タマも必要です。タマの代わりはいませんから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345750
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345751
+    m_Localized: それと、危ないくじには気をつけてください。タマは手にしたくじを何でも換金してしまいます
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345752
+    m_Localized: 破産したら最初からやり直しですよ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345753
+    m_Localized: このチャレンジは、運のアップグレードがなかった昔を再現しています
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345754
+    m_Localized: 当時は自分の運だけを頼りにするしかなかったんです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345755
+    m_Localized: でも、ジャックポットはずっと高額でした。めったに払わずに済みましたからね
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345756
+    m_Localized: 外は寒くなってきましたね。この部屋、断熱されていないんです
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345757
+    m_Localized: でもご安心を。暖まれるよう、ゴミ箱に炉を取り付けておきました
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345758
+    m_Localized: 燃料には一番高いくじがおすすめです。一番熱く燃えますから
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345759
+    m_Localized: 絶対に炉の火を絶やさないでくださいね！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116568494311645184
+    m_Localized: 製品版が発売！ゲームを楽しんだなら、ぜひ<color=#FFB200>Steamでご購入</color>ください。私達にとって大きな力となります！
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739251691520
+    m_Localized: 繁体字中国語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857344
+    m_Localized: チェコ語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857345
+    m_Localized: ベトナム語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857346
+    m_Localized: ウクライナ語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857347
+    m_Localized: ルーマニア語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958386338308096
+    m_Localized: このチャレンジでは効果なし
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958826085916672
+    m_Localized: 最高記録：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117050182590439424
+    m_Localized: このコードは30分で期限切れになります
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117098753163436032
+    m_Localized: アート協力
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 119632385165926400
+    m_Localized: 現在のセッションを中断します。JPは獲得できません。よろしいですか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932112666624
+    m_Localized: どのセーブデータを残しますか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832448
+    m_Localized: 進行状況はこのデバイスに保存されています。クラウドとの同期はまだ完了していません。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832449
+    m_Localized: 進行状況はクラウドに保存されています。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832450
+    m_Localized: クラウド上のセーブデータを確認してください。同期を続けるには、セーブデータを選んでください。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832451
+    m_Localized: クラウドセーブデータ {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832452
+    m_Localized: "プレイ時間：{0}\n保存日時：{1}\nプレステージ回数：{2}\n累計獲得JP：{3}\nチャレンジクリア数：{4}\n幕：{5}\n現在：{6}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832453
+    m_Localized: セーブデータを選択
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832454
+    m_Localized: セーブデータを選ぶと、もう一方のセーブデータは削除されます。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832455
+    m_Localized: 現在のセッションを終了します。JPは獲得できますが、ストーリーは進みません。よろしいですか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339840
+    m_Localized: レベルアップ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339841
+    m_Localized: リセット＆倍増
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686272
+    m_Localized: セーブファイルエラー
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686273
+    m_Localized: セーブファイルを読み込めませんでした
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121766481837072384
+    m_Localized: オランダ語
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952494739456
+    m_Localized: このクラウド上のセーブデータは、進行状況をリセットする前のものです。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952519905280
+    m_Localized: プレステージ回数
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256512
+    m_Localized: 進行状況を復元
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256513
+    m_Localized: 実績をもとに、失われた進行状況の復元を試みます。実績から得られる情報は限られているため、すべての進行状況を復元することはできません。続けますか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256514
+    m_Localized: 第何幕まで進んでいたか覚えていますか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256515
+    m_Localized: 復元した進行状況をセーブに統合し、現在のセッションを破棄します。最終的な状態：
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256516
+    m_Localized: 幕：{0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256517
+    m_Localized: JP：{0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256518
+    m_Localized: トークン：{0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256519
+    m_Localized: バッジ：{0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256520
+    m_Localized: チャレンジクリア数：{0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256521
+    m_Localized: 全チャレンジクリア
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256522
+    m_Localized: エンディング閲覧済み
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256523
+    m_Localized: 本当に続けますか？
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122470683852840960
+    m_Localized: 復元してセッションをリセット
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122476227921616896
+    m_Localized: 実績で確認できる進行状況はすべて反映済みです。復元するものはありません。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995904
+    m_Localized: たった今
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995905
+    m_Localized: '{0}分前'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995906
+    m_Localized: 今日 {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995907
+    m_Localized: 昨日 {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995908
+    m_Localized: 1分
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995909
+    m_Localized: '{0}分'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995910
+    m_Localized: 1時間
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995911
+    m_Localized: '{0}時間'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995912
+    m_Localized: 「{0}」チャレンジ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995913
+    m_Localized: 通常プレイ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995914
+    m_Localized: 次のプレイを選択中
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122509529734881280
+    m_Localized: 所持金：{0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122584865839423488
+    m_Localized: クラウドから実績を取得できませんでした。サインインしていることを確認し、もう一度お試しください。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122597760564371456
+    m_Localized: OK
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423296
+    m_Localized: 進行状況をリセットできませんでした。もう一度お試しください。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423297
+    m_Localized: 購入内容を復元できませんでした。サインインしていることを確認し、もう一度お試しください。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226624
+    m_Localized: クラウドセーブデータの競合
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226625
+    m_Localized: セーブデータを選択
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 126958191932252160
+    m_Localized: 全プレステージアップグレード購入済み
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265817034752
+    m_Localized: 削除済みセーブデータ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617664
+    m_Localized: 削除済みセーブデータ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617665
+    m_Localized: 削除したセーブデータを復元すると、現在のセーブデータは上書きされます。
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617666
+    m_Localized: 削除済みセーブデータ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617667
+    m_Localized: 復元
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617668
+    m_Localized: このセーブデータを復元できませんでした。もう一度お試しください。
+    m_Metadata:
+      m_Items:
+        Array: []
+  references:
+    version: 2
+    RefIds: []

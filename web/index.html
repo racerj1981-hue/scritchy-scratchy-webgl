@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-game-version="1.2.98d">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10140c">
+  <meta name="description" content="Play the full Scritchy Scratchy game in your browser, a satisfying scratch-card incremental game by Lunch Money Games and Funday Games.">
+  <title>Scritchy Scratchy — Full Game</title>
+  <link rel="icon" href="TemplateData/favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Scritchy Scratchy full game">
+        <img src="TemplateData/logo.png" alt="Scritchy Scratchy" width="294" height="128">
+      </a>
+      <div class="topbar-right">
+        <span class="badge">Full game · v<span data-version></span></span>
+        <button class="btn" id="helpBtn" type="button" aria-haspopup="dialog">
+          <span class="wide">How to play</span><span class="narrow">Help</span>
+        </button>
+        <button class="btn" id="fullscreenBtn" type="button">Fullscreen</button>
+      </div>
+    </header>
+
+    <main id="stage">
+      <div id="gameFrame">
+        <canvas id="unity-canvas" tabindex="0" aria-label="Scritchy Scratchy game"></canvas>
+        <div class="rotate-hint" role="note">
+          <span class="rotate-icon" aria-hidden="true">&#8635;</span>
+          Turn your device sideways for a bigger view.
+        </div>
+      </div>
+
+      <div id="loading" role="status" aria-live="polite">
+        <div class="load-inner">
+          <img class="load-logo" src="TemplateData/logo.png" alt="Scritchy Scratchy" width="294" height="128">
+          <p class="load-tag">Scratch tickets. Chase jackpots. Go all in.</p>
+          <div class="progress" id="progressBar" role="progressbar" aria-label="Game loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progressFill"></div>
+          </div>
+          <div class="load-meta">
+            <span id="loadText">Loading game…</span>
+            <span id="loadPercent">0%</span>
+          </div>
+          <p class="load-note" id="loadNote">The game loads from local files on this site. Progress is saved in your browser.</p>
+          <button class="btn retry-btn" id="retryBtn" type="button" hidden>Reload page</button>
+        </div>
+      </div>
+
+      <div id="notice" class="notice" hidden aria-live="polite"></div>
+      <noscript>
+        <div class="notice-line error" style="position:absolute;left:50%;top:40%;transform:translateX(-50%)">
+          This game needs JavaScript and WebGL 2. Turn on JavaScript in your browser and reload the page.
+        </div>
+      </noscript>
+    </main>
+
+    <dialog id="helpDialog" aria-labelledby="helpTitle">
+      <form method="dialog" class="dialog-card">
+        <div class="dialog-head">
+          <h2 id="helpTitle">How to play</h2>
+          <button class="close-btn" type="submit" value="close" aria-label="Close help">×</button>
+        </div>
+
+        <ol>
+          <li><strong>Scratch a ticket.</strong> Hold your mouse button or finger on the silver coating and rub it away.</li>
+          <li><strong>Claim the result.</strong> Finish the ticket, then take your winnings and move on.</li>
+          <li><strong>Spend your money.</strong> Buy more tickets and upgrades, then chase bigger jackpots.</li>
+        </ol>
+
+        <h3>Good to know</h3>
+        <p>Your progress is saved automatically in this browser. Clearing this site's data resets your progress.</p>
+
+        <h3>About this page</h3>
+        <p>This is the full game, version <span data-version></span>, rebuilt from the desktop release to run in a browser. It runs from local files on this site and needs no account.</p>
+        <p>Scritchy Scratchy is made by Lunch Money Games and published by Funday Games. This is an unofficial self-hosted browser build for personal use. All game content belongs to its creators.</p>
+        <p><a href="https://funday-games.itch.io/scritchy-scratchy" target="_blank" rel="noopener noreferrer">Official itch.io page</a> · <a href="https://store.steampowered.com/app/3948120/Scritchy_Scratchy/" target="_blank" rel="noopener noreferrer">Full game on Steam</a></p>
+      </form>
+    </dialog>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

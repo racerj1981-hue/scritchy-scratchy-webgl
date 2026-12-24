@@ -1,0 +1,3789 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_cs
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: cs
+  m_SharedData: {fileID: 11400000, guid: 161545b4c7b288e40a87f92843d02d99, type: 2}
+  m_Metadata:
+    m_Items:
+      Array: []
+  m_TableData:
+  - m_Id: 11949189275648
+    m_Localized: Práce
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658902384640
+    m_Localized: Neni z toho moc, ale je to poctivá práce.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858560
+    m_Localized: Výherní Dvojka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104896
+    m_Localized: Měj 2 schodné znaky pro výhru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858561
+    m_Localized: Mini-Los
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104897
+    m_Localized: Měj 3 schodné znaky pro výhru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858562
+    m_Localized: Jabloň
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104898
+    m_Localized: Vyhraj $ za každé jablko které setřeš, ale pozor na červi!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858563
+    m_Localized: Rychlá Výhra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104899
+    m_Localized: Měj 3 schodné znaky, abys vyhrál.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858564
+    m_Localized: Kočka Štěstí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104900
+    m_Localized: Pozor na rybí kostry!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858565
+    m_Localized: Poslední Šance
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104901
+    m_Localized: Šance na to, vyhrát všechno.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409345114112
+    m_Localized: Zlatá Poušť
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057152
+    m_Localized: Najdi poklad skrytý v poušti. Měj 3 schodné znaky pro výhru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858566
+    m_Localized: Poškrábej mi záda
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104902
+    m_Localized: Nakrm želvu. Její oblíbené jsou medůzy, ale pozor, igelitky vypadají podobně!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858567
+    m_Localized: Hadí Oči
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104903
+    m_Localized: Měj 2 kostky s dvojkou, 3 s trojkou a tak dál až po 6 se šestkou. Dávej pozor na jedničky!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858568
+    m_Localized: Bomba
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104904
+    m_Localized: Měj 2 schodné diody pro výhru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057153
+    m_Localized: Velká Bankovní Loupež
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057154
+    m_Localized: Vloupej se do trezoru a zjisti, co se v něm skrývá.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057155
+    m_Localized: Adventní Kalendář
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057156
+    m_Localized: Zbývá 24 dní do Vánoc. Schoduj znaky pro výhru! Zlobili jste letos?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057157
+    m_Localized: Sekáč
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057158
+    m_Localized: Jaké poklady najdeš v Oděvním Klubu? Jen si nepřines domů můry!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057159
+    m_Localized: Bobule
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057160
+    m_Localized: Zbírej bobule a najdi násobitele pro větší výhry, ale bacha na červi!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251456
+    m_Localized: Koleda
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251457
+    m_Localized: Najdi nejlepší sladkosti o které se podělit. Měj 2 schodné znaky pro výhru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251458
+    m_Localized: Sloty
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251459
+    m_Localized: Měj 3 schodné znaky pro výhru. Měj 3 schodné násobitele pro ještě větší výhru!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251460
+    m_Localized: Balíček Karet
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251461
+    m_Localized: Dostaň ty nejdražší karty. Jejich cenu vynásobíš shiny kartami.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251462
+    m_Localized: Až na Měsíc!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251463
+    m_Localized: Čas na to, vydělat na burze! Ale rychle, než to krachne!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203140612096
+    m_Localized: Runový Kámen
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607040
+    m_Localized: Dávný kámen překypující magií. Je moc tvrdý na setření rukou či strojem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866286006272
+    m_Localized: Ruka Smrti
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866306977792
+    m_Localized: Zahraj si hru se smrtí. Měj 2 schodné znaky pro výhru, ale eso tě bude stát duši!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607043
+    m_Localized: Interní Dokumenty
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607044
+    m_Localized: Dopisy od neznámého odesílatele. Některý z nich vypadaj opravdu staře.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858571
+    m_Localized: Štěstí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 29377603507757056
+    m_Localized: Velikost Stěru
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858572
+    m_Localized: Koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858573
+    m_Localized: Větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793640931328
+    m_Localized: Rychlost Větráku
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125632
+    m_Localized: Lepivá Podložka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125633
+    m_Localized: Baterie Větráku
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125634
+    m_Localized: Výdrž Větráku
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942042841088
+    m_Localized: Stírák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589824
+    m_Localized: Rychlost Stíráka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589825
+    m_Localized: Výdrž Stíráka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589826
+    m_Localized: Sílá Stíráka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24037525348589568
+    m_Localized: Zbírka Odznaků
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375117
+    m_Localized: Velká Houba
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43582816988864512
+    m_Localized: Obyčejná Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899264
+    m_Localized: Cínová Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899265
+    m_Localized: Hliníková mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899266
+    m_Localized: Měděná Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899267
+    m_Localized: Bronzová Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899268
+    m_Localized: Železná Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899269
+    m_Localized: Ocelová Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899270
+    m_Localized: Titanová Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093568
+    m_Localized: Wolframová Mince
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125635
+    m_Localized: Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125636
+    m_Localized: Rychlost Munda
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125637
+    m_Localized: Kniha Kouzel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125638
+    m_Localized: Rychlost Nabití Knihy Kouzel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589827
+    m_Localized: Předplatňák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132389621760
+    m_Localized: Rychlost Koupení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125641
+    m_Localized: Minutka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125642
+    m_Localized: Čas Měření Minutky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125643
+    m_Localized: Nabití Minutky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132423176192
+    m_Localized: Zrychlení Času
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37733458733080576
+    m_Localized: Stroj
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175882297344
+    m_Localized: Čas slučování
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175894880256
+    m_Localized: Počet sloučení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044096
+    m_Localized: Velký vítěz
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044097
+    m_Localized: +{x}% z jackpotů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044098
+    m_Localized: Perfekcionista
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044099
+    m_Localized: +{x}% za stírání celého losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044100
+    m_Localized: Zběratel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044101
+    m_Localized: +{x}% za každý jiný typ losu na stole.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044102
+    m_Localized: Chytrá Investice
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044103
+    m_Localized: +{x}% za level losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858578
+    m_Localized: Recyklace
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858579
+    m_Localized: Vyhazování vyhraných losů dává {x}x XP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858582
+    m_Localized: Šikovné Ruce
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858583
+    m_Localized: O {x}% menší šance na rozbití talířů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858592
+    m_Localized: Vlastnoručně Vypracovaný Milionář
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858593
+    m_Localized: +{x}% za ručně setřené losy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858594
+    m_Localized: Sada Pro Začátečníky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858595
+    m_Localized: Začni novou hru se StírákBotem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669573996544
+    m_Localized: Noční Trh
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939590
+    m_Localized: Utrať své žetony na Nočním Trhu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939584
+    m_Localized: Profi Sada
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939591
+    m_Localized: Stírák začne s větší kapacitou, rychlostí a silou.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939585
+    m_Localized: Méně je Více
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939592
+    m_Localized: +{x}% za losy bez jackpotu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966179155968
+    m_Localized: Opasek na nářadí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966221099008
+    m_Localized: 'Začni novou hru s: {y}.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939587
+    m_Localized: Síla Jackpotu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939594
+    m_Localized: +{x} JP za jackpoty.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939588
+    m_Localized: Někdy je lepší nevědět
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939595
+    m_Localized: +{x}% za každý nesetřený znak.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939589
+    m_Localized: Výzvy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939596
+    m_Localized: Odemkni výzvy pro těžší hru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060601774080
+    m_Localized: UltraMyčka5000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717120
+    m_Localized: Práce nemá limit. Leveluje se 2x rychleji.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093571
+    m_Localized: Svalová Paměť
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093572
+    m_Localized: "Odemknutá navždy po první smrti.\n\n+{x}% ze všech losů."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736489701376
+    m_Localized: Kapesné
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255808
+    m_Localized: "Odemknuto navždy po první smrti.\n\nZačni s {x}$."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821312
+    m_Localized: Praxe dělá mistra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821313
+    m_Localized: Ručně setřené losy dávají {x}x XP.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255811
+    m_Localized: Lichvář
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255812
+    m_Localized: Výhry jsou vynásobeny počtem aktivních půjček.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255813
+    m_Localized: Vyučen
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255814
+    m_Localized: Větší max. level losu o {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298081820672
+    m_Localized: Vylepšený Větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375104
+    m_Localized: Přidá baterii k větráku, kvůli které může foukat déle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375105
+    m_Localized: Klimatizace
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375106
+    m_Localized: Začni s větrákem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375107
+    m_Localized: Milovník zvířat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375108
+    m_Localized: Začni s Mundo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375109
+    m_Localized: Vybíravý
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375110
+    m_Localized: Mundo vyhazuje prohrané losy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375111
+    m_Localized: Plně automatický
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375112
+    m_Localized: Začni s Předplatňákem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375113
+    m_Localized: Myčka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375114
+    m_Localized: Stírák může umývat nádobí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375115
+    m_Localized: Zážitková Gastronomie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375116
+    m_Localized: Přidá jackpot i super jackpot k Práci.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858584
+    m_Localized: Čistotný
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858585
+    m_Localized: +{x}% za Práci za každý level-up.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717121
+    m_Localized: Vyjímečný
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717122
+    m_Localized: O {x}% méně XP potřeba pro level up u losů
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375121
+    m_Localized: Magie?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375122
+    m_Localized: Začni s Knihou Kouzel.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375123
+    m_Localized: Shopaholic
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375124
+    m_Localized: Odemkne nakupování více losů najednou.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375125
+    m_Localized: Zkratky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375126
+    m_Localized: "Vyzvednout odměnu: {claimButton}\nVyhodit los: {trashButton}\nKoupit více: {multiBuyButtons}\nSeslat kouzlo: {spellButton}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375127
+    m_Localized: Reklamace
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375128
+    m_Localized: '{x}% šance na výměnu vyhozeného losu za nový.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569408
+    m_Localized: Super Štěstí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569409
+    m_Localized: "Odemknuto navždy po 3 smrtích.\n\nSuper jackpoty jsou častější. "
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569410
+    m_Localized: Zpátky do Budoucnosti
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569411
+    m_Localized: "Odemknuto navždy po 4 smrtích.\n\nZačni s minutkou."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858602
+    m_Localized: Zpět
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858603
+    m_Localized: Resetovat progres
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858604
+    m_Localized: Opustit hru
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093573
+    m_Localized: 'Zkratka: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858607
+    m_Localized: Smazat save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858608
+    m_Localized: Zvuk
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858609
+    m_Localized: Hlavní
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858610
+    m_Localized: Zvuk. Efekty
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858611
+    m_Localized: Hudba
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858612
+    m_Localized: Save data
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858613
+    m_Localized: Exportovat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858614
+    m_Localized: Importovat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858615
+    m_Localized: Přenáší save data mezi zařízeními pomocí kódu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858616
+    m_Localized: Save kopírován do schránky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858617
+    m_Localized: Schránka je prázdná
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858618
+    m_Localized: Schránka neobsahuje správný save formát
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858619
+    m_Localized: Nepodařilo se importovat save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846641168384
+    m_Localized: Zběr dat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47195646577053696
+    m_Localized: Povolit zběr dat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846670528512
+    m_Localized: Zbíráme anonymní herní data pro zlepšení hry.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 111290069225037824
+    m_Localized: Přiblížení povoleno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858620
+    m_Localized: Stírací losy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858621
+    m_Localized: Gadgety
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858622
+    m_Localized: Upgrady
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858623
+    m_Localized: Nahlásit chybu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858624
+    m_Localized: Zamčeno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858625
+    m_Localized: Brzy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858626
+    m_Localized: Odměny
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858627
+    m_Localized: Odemčeno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858628
+    m_Localized: Prestiž
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38488388452392960
+    m_Localized: Vynulovat JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858630
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23652784350863360
+    m_Localized: Super-Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36965021740081152
+    m_Localized: Vše vyhráno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858631
+    m_Localized: Vydělali jste {x} za {y}!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858632
+    m_Localized: Děkujeme za hraní dema Scritchy Scratchy!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502144
+    m_Localized: Děkujeme za hraní našeho dema!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36981085735657472
+    m_Localized: Děkujeme za hraní!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858633
+    m_Localized: Pokud tě hra baví, kup si plnou verzi na Steamu nebo se připoj k našemu Discordu. Moc nám tím pomůžeš!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848064
+    m_Localized: Plná verze <color=#FFBB00>už vyšla</color> a přináší spoustu nových stíracích losů, výzev a dalšího obsahu!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678301728768
+    m_Localized: Pokud chcete být upozorněni, až vyjde plná verze hry, <color=#FFB200>přidejte si ji do seznamu přání</color>,moc nás to podpoří!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678339477504
+    m_Localized: "Zbíráme anonymní herní data.\nMůžete se odhlásit zde, nebo kdykoliv jindy v nastavení."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858634
+    m_Localized: Seznam přání
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205274718511104
+    m_Localized: Discord
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848065
+    m_Localized: Dotazník
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858635
+    m_Localized: Pokračovat
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40932249346048
+    m_Localized: Prestiž
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43096724119552
+    m_Localized: Zpět
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44127122006016
+    m_Localized: Max.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33473084143869952
+    m_Localized: Max.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57548009807872
+    m_Localized: Čeština (Czech)
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57818311729152
+    m_Localized: Jazyk
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205487327780864
+    m_Localized: Hrát
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205767163355136
+    m_Localized: Nastavení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10231269647360000
+    m_Localized: Hlavní Menu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547840
+    m_Localized: Hra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547841
+    m_Localized: Grafika
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547842
+    m_Localized: Použít
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547843
+    m_Localized: Plná obrazovka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17788775349264384
+    m_Localized: Výzvy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751160688640
+    m_Localized: 'Cena:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279096069365760
+    m_Localized: 'Cena:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751185854464
+    m_Localized: Nedostupné v demu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21048843637067776
+    m_Localized: Opustit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21053395354488832
+    m_Localized: 'Aktuální výzva:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919087374336
+    m_Localized: Půjčka č.{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919120928768
+    m_Localized: Splatit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24016050163982336
+    m_Localized: Bankrot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24079903140782080
+    m_Localized: Vyzvednout
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27964490526924800
+    m_Localized: Vyzvednuto
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785814269952
+    m_Localized: Koupit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047168
+    m_Localized: Vybavit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047169
+    m_Localized: Odložit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24391365704982528
+    m_Localized: Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845014024192
+    m_Localized: Katalog č.{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866319560704
+    m_Localized: '[Pouze pro interní použití]'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848066
+    m_Localized: 'Síla: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27987378525085696
+    m_Localized: Nová úroveň!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27989411290324992
+    m_Localized: Nedost. síla!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990023545462784
+    m_Localized: Začít výzvu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990704897564672
+    m_Localized: Zhromažďujeme data nahlášených chyb.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27991786931527680
+    m_Localized: Úr.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578624
+    m_Localized: Vítejte v Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578625
+    m_Localized: V téhle hře stíráte, a to HODNĚ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578626
+    m_Localized: Pokud máš problémy se zápěstím, nebo tě začne po chvíli bolet, můžeš si v nastavení zapnout režim proti bolesti zápěstí. Tento režim si můžeš kdykoliv změnit při hraní, zmáčknutím {x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578627
+    m_Localized: 'Režimy proti bolesti zápěstí:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093574
+    m_Localized: 'Režim proti bolesti zápěstí:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578628
+    m_Localized: Klasický
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578629
+    m_Localized: Doporučeno, pokun nemáš žádný problém.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578630
+    m_Localized: Přejetím myši
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578631
+    m_Localized: Doporučeno, pokud cítíš únavu zápěstí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578632
+    m_Localized: Klikni a drž
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578633
+    m_Localized: Doporučeno, pokud cítíš bolest zápěstí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502145
+    m_Localized: 'Tvrdost: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31539539254939648
+    m_Localized: Credits
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31654840407658496
+    m_Localized: Vlastněno
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33113777971830784
+    m_Localized: 'Nyní: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33418678182518784
+    m_Localized: Šance na znak
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 35614940042334208
+    m_Localized: Novější save byl nalezen!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298165727232
+    m_Localized: Zrušit run
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298211864576
+    m_Localized: 'Žádné JP získáno. '
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37697475857784832
+    m_Localized: 'Vložit:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44311187494244352
+    m_Localized: Max
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978432
+    m_Localized: "Baví tě Scritchy Scratchy?\nTak prosím zanech hodnocení!"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978433
+    m_Localized: Novější save byl nalezen!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978434
+    m_Localized: Podporovatelský balíček
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978435
+    m_Localized: Stůl je plný
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350523256832
+    m_Localized: Nákupy obnoveny
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005568
+    m_Localized: Obnovit nákupy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47133651920195584
+    m_Localized: Nákup se nepodařil
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005569
+    m_Localized: Tímto smažeš svůj save. Opravdu chceš pokračovat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005570
+    m_Localized: Smazat save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350565199872
+    m_Localized: Zrušit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47132781832802304
+    m_Localized: Ohodnotit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48313178872782848
+    m_Localized: 'Šance na výhru: {x}%'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 50512184428171264
+    m_Localized: "Pokud chceš podpořit vývoj Scritchy Scratchy, máme pro tebe tu pravou věc! Podporovatelský balíček obsahuje:\n\nZlatý koš!\nZlatý telefon!\nZlatého Stíráka!\nZlatý větrák! \nA naše srdečné poděkování <3\n\nDůležitá poznámka: \nZlaté předměty žádným smyslem neovlivňují hru. Zakoupením tohoto balíčku pouze ukážeš podporu pro tuto hru, Lunch Money (Vývojáři) a Funday (Vydavatelé)."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324639178752
+    m_Localized: Výzva dokončena
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316096
+    m_Localized: Vibrace
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316097
+    m_Localized: Limit FPS
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316098
+    m_Localized: Bez limitu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316099
+    m_Localized: '{x} FPS'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316100
+    m_Localized: Vsync
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287689793536
+    m_Localized: Prestiž?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287731736576
+    m_Localized: Vždy můžeš run zrušit v menu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 67020763881504768
+    m_Localized: Resetovat žetony
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 83815325303300096
+    m_Localized: Rychlost kurzoru
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074560
+    m_Localized: Přeskočit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074561
+    m_Localized: Podrž tlačítko
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074562
+    m_Localized: Výzva splňena!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074563
+    m_Localized: 'Cíl:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074564
+    m_Localized: 'Zbývajících losů: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074565
+    m_Localized: Výzva nesplňena!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108693737164210176
+    m_Localized: Další run na tebe bude čekat nový katalog.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074566
+    m_Localized: Špatná dodávka!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074567
+    m_Localized: '{min} až {max} můžou mít tiskovou chybu.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336707527106560
+    m_Localized: Importuje/Exportuje save data napříč zařízení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330568245075968
+    m_Localized: Nahrávám
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330625790926848
+    m_Localized: Save data nahrána!\nVlož tento kód na dalším zařízení\n
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330967194689536
+    m_Localized: Nahrání selhalo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331120219676672
+    m_Localized: Stahuji
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074568
+    m_Localized: Nebylo možné save stáhnout.\nJe možné, že váš kód je nesprávný, nebo expiroval
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331460616806400
+    m_Localized: Nepovedlo se importovat save data
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104171742753185792
+    m_Localized: Vložte svůj kód níže
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203362910208
+    m_Localized: Inkoust
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108601403449188352
+    m_Localized: -1 duše
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108986065166180352
+    m_Localized: Stiskni {trashButton} pro vyhození losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 109033756034244608
+    m_Localized: Dostupné v plné hře.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 110118038492323840
+    m_Localized: Tato uložená hra pochází z plné verze a v demu ji nelze načíst. Chceš ji smazat a začít znovu?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170207134539776
+    m_Localized: Aktuální save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170301795786752
+    m_Localized: Nový save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114171587471597568
+    m_Localized: Herní čas
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268864
+    m_Localized: Je to vychytaný
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268865
+    m_Localized: Losy můžou být pouze koupeny, stírány a vybrány gadgetami.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268866
+    m_Localized: Zemři čtyřikrát a splň alespoň 4 výzvy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268867
+    m_Localized: Mundo začíná rychle každý run.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268868
+    m_Localized: Lichva
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268869
+    m_Localized: Začni se třemi velmi špatnými půjčkami, bez koše, a každý symbol je skrytý, dokud není úplně setřen.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268870
+    m_Localized: Zemři jednou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268871
+    m_Localized: +50 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268872
+    m_Localized: Jde to i bez štěstí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268873
+    m_Localized: Žádné upgrady štěstí, ale jackpoty vyplácejí 1000krát víc a superjackpoty 1 000 000krát víc.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268874
+    m_Localized: Dostaň se k závěrečným titulkům a splň alespoň 5 výzev.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268875
+    m_Localized: Vylepšený větrák se nikdy nevybije.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268876
+    m_Localized: Omezené Zboží
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268877
+    m_Localized: Můžeš zakoupit jen 15 losů, ale začínáš s 8 000$, a každým losem až po "Jabloň" odemknutým.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268878
+    m_Localized: Zemři dvakrát a splň alespoň 1 výzvu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268879
+    m_Localized: Všechny losy začínají na levelu 2.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268880
+    m_Localized: Kombinátor
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268881
+    m_Localized: Můžeš pouze zakoupit talíře, ale ty se slučují do lepších a lepších losů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268882
+    m_Localized: Zemři dvakrát
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268883
+    m_Localized: Ještě větší houba
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268884
+    m_Localized: Zatracená Tiskárna
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268885
+    m_Localized: Losy se tisknou na tiskárně. Když dochází inkoust, mohou se objevit tiskové chyby. Když inkoust dojde úplně, hra končí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268886
+    m_Localized: Zemři třikrát a splň alespoň 2 výzvy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268887
+    m_Localized: Začni každý nový run s 10 000$
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545025
+    m_Localized: Šťastný Pytel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545026
+    m_Localized: Můžeš pouze zakoupit "Šťastné pytle", které v sobě mají náhodný výběr losů
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545027
+    m_Localized: Zemři třikrát a splň alespoň 1 výzvu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192787623936
+    m_Localized: +250 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545028
+    m_Localized: Míchačka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545029
+    m_Localized: Losy mají náhodné symboly z ostatních losů
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545030
+    m_Localized: Zemři čtyřikrát a splň alespoň 3 výzvy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192808595456
+    m_Localized: +1000 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545031
+    m_Localized: Hnědý pytel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545032
+    m_Localized: Modrý pytel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545033
+    m_Localized: Fialový pytel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545034
+    m_Localized: Zlatý pytel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545035
+    m_Localized: Diamantový pytel
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545036
+    m_Localized: '???'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274196639744
+    m_Localized: Pec na losy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416960
+    m_Localized: Přikládej do pece, abys přežil. Nejdražším odemknutým losem doplníš palivo na 100 %.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416961
+    m_Localized: Dostaň se k závěrečným titulkům a splň alespoň 8 výzev.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416962
+    m_Localized: Nový katalog a 5× vyšší příjem JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206592
+    m_Localized: Nečti drobné písmo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206593
+    m_Localized: Vem si půjčku.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206604
+    m_Localized: Kdo by to byl řekl?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206605
+    m_Localized: Vyhraj Super-Jackpot
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206606
+    m_Localized: Smůla
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206607
+    m_Localized: Rozbíj 2 talíře za sebou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206610
+    m_Localized: Štěstí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206611
+    m_Localized: Vyhraj Jackpot na první pokus.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789504
+    m_Localized: Proč?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789505
+    m_Localized: Vyhoď výherní los s Jackpotem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789512
+    m_Localized: Rychlovka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789513
+    m_Localized: Dostaň se ke konci hry do 30 min. či méně po získání prestiže.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789514
+    m_Localized: Riskovat se nevyplácí
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789515
+    m_Localized: Zemři.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789516
+    m_Localized: Prohraná sázka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789517
+    m_Localized: Zemři 2 krát.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978436
+    m_Localized: Na mizině
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978437
+    m_Localized: Zemři 3 krát.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978438
+    m_Localized: Kasino vždy vyhrává
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978439
+    m_Localized: Zemři 4 krát.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789524
+    m_Localized: Vyhrát všechno?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789525
+    m_Localized: Setři "Poslední Šanci" bez umírání.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116565556218470400
+    m_Localized: Koupit
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978440
+    m_Localized: Zlobivá číča
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978441
+    m_Localized: Mundo tě zbankrotovala.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978442
+    m_Localized: Hodná kočka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978443
+    m_Localized: Mundo vyhrála Super-Jackpot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172736
+    m_Localized: Šampión umývání
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172737
+    m_Localized: Vyhraj Jackpot v práci.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172738
+    m_Localized: Od každého jeden, prosím.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172739
+    m_Localized: Měj na stole najednou všechny druhy losů ze všech 4 katalogů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172740
+    m_Localized: Série výher
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172741
+    m_Localized: Vyhraj Jackpot z každého losu ve všech katalozích.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172742
+    m_Localized: Přeskoč katalog
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172743
+    m_Localized: Setři "Poslední Šanci"s katalogem na stole.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172744
+    m_Localized: Všechny peníze na světě.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172745
+    m_Localized: Kup si něco dražšího, než celá světová ekonomika.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172746
+    m_Localized: Šlofík
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172747
+    m_Localized: Vydělej 1Sx bez dělání čehokoliv po dobu 5 minut.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172748
+    m_Localized: Šťastný los
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172749
+    m_Localized: Vyhraj cenu, která je 1000x větší, než cena losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172750
+    m_Localized: Velká výhra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172751
+    m_Localized: Vyhraj cenu, která je 10,000x větší, než cena losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172752
+    m_Localized: Pravý hráč
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172753
+    m_Localized: Vyhraj cenu, která je 100,000x větší, než cena losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172754
+    m_Localized: Clicker
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172755
+    m_Localized: Měj 100, či více losů ve Stírákovi najednou.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142727
+    m_Localized: AFK Hra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142728
+    m_Localized: Začni se všemi automatickými gadgetami.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367040
+    m_Localized: Strom prestiže
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367041
+    m_Localized: Kup si všechny prestižní upgrady.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367042
+    m_Localized: Navštiv Noční Trh
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367043
+    m_Localized: Kup a vybav si cosmetic
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213476978368512
+    m_Localized: Šatník
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117248
+    m_Localized: Kup všechny kosmetiky.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367046
+    m_Localized: Poctivá práce
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367047
+    m_Localized: Měj 2000$ bez kupování stíracího losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367048
+    m_Localized: Workoholik
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367049
+    m_Localized: Měj 20 Mil.$ bez kupování stíracího losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367050
+    m_Localized: Technopatie
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367051
+    m_Localized: Vytvoř umělou duši.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367052
+    m_Localized: Čaroděj
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367053
+    m_Localized: Použíj magii pro setření losu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367054
+    m_Localized: Stroj času
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367055
+    m_Localized: Vylepši minutku na 5x rychlost.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367056
+    m_Localized: Lovce achievementů
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367057
+    m_Localized: Získej všechny achievementy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126224969728
+    m_Localized: Věrný sluha
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126262718464
+    m_Localized: Dej výherní "Poslední šanci" korporátu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702883192832
+    m_Localized: Nováček Výzev
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358656
+    m_Localized: Splň 1 výzvu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358657
+    m_Localized: Učeň Výzev
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358658
+    m_Localized: Splň 5 výzvu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358659
+    m_Localized: Mistr Výzev
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358660
+    m_Localized: Splň všedhny výzvy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358661
+    m_Localized: Konec hazardu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358662
+    m_Localized: Najdi a setři sídlo Scritchy Scratchy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123072
+    m_Localized: Tvůj příjem je zmenšen o {x}%.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23991132034605056
+    m_Localized: Stírací losy jsou o {x}% dražší.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123074
+    m_Localized: Tvá velikost stěru je zmenšena o {x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123075
+    m_Localized: Stírákova rychlost je o {x}% menší.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123076
+    m_Localized: 1 z {x} losů bude jiný, než který jste si zakoupili.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174621831168
+    m_Localized: Krémový telefon
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579904
+    m_Localized: Modrý telefon
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287872
+    m_Localized: Moderní telefon
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579905
+    m_Localized: Zlatý telefon
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367058
+    m_Localized: Starý telefon
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24370025052676096
+    m_Localized: Růžový koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579907
+    m_Localized: Zrezlý koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287873
+    m_Localized: Galaktický koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579908
+    m_Localized: Zlatý koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367059
+    m_Localized: Zarostlý koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367060
+    m_Localized: Klasický koš
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367061
+    m_Localized: Špinavý Stírák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367062
+    m_Localized: Stírák z džungle
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579909
+    m_Localized: Zlatý Stírák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579910
+    m_Localized: Zlatý talíř
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287874
+    m_Localized: Hloupý Stírák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287875
+    m_Localized: Roztomilý Stírák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287876
+    m_Localized: Vesmírný Stírák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287877
+    m_Localized: Mahagonový stůl
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287878
+    m_Localized: Piknikový stůl
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287879
+    m_Localized: Astronomický stůl
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367063
+    m_Localized: Špinavý stůl
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367064
+    m_Localized: Zarostlý stůl
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367065
+    m_Localized: Luxusní stůl
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36640828569853952
+    m_Localized: Zlatý větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367066
+    m_Localized: Milovný větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367067
+    m_Localized: Levný větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367068
+    m_Localized: Noční větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367069
+    m_Localized: Zelený větrák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367070
+    m_Localized: Bílá Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367071
+    m_Localized: Želvovinová Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367072
+    m_Localized: Mimozemšťan Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367073
+    m_Localized: Mundo žába
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367074
+    m_Localized: Šedá Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367075
+    m_Localized: Zrzavá Mundo
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367076
+    m_Localized: Růžový Předplatňák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367077
+    m_Localized: Gangster Předplatňák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367078
+    m_Localized: Sci-fi Předplatňák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367079
+    m_Localized: Rostliňák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367080
+    m_Localized: Předplatňák z devadesátek
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367081
+    m_Localized: Milionář Předplatňák
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367082
+    m_Localized: Pěkná minutka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367083
+    m_Localized: Chytrá minutka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367084
+    m_Localized: Třpytivá minutka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367085
+    m_Localized: Přesýpací hodiny
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117249
+    m_Localized: Fabergého minutka
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367087
+    m_Localized: 'Vývojáři: Lunch Money Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367088
+    m_Localized: 'Vydavatel: Funday Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367089
+    m_Localized: 'Hudba: Clothing Club'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367090
+    m_Localized: 'Lokalizace: ECI Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019283058688
+    m_Localized: Další lokalizace
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001728
+    m_Localized: Turečtina
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001729
+    m_Localized: Italština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367091
+    m_Localized: Testeři
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857348
+    m_Localized: Novorozeně Vývojáře
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561344
+    m_Localized: Zvláštní poděkování
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561345
+    m_Localized: Úžasným tvůrcům kontentu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561346
+    m_Localized: 'Zvuky: Zapsplat'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561347
+    m_Localized: Design a umění
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561348
+    m_Localized: Programování a zvuky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561349
+    m_Localized: Design a umění - želvy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561350
+    m_Localized: Dodatečné zvuky
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857349
+    m_Localized: Dodatečné programování
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857350
+    m_Localized: Dodatečný herní design
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561351
+    m_Localized: Marketingové oddělení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561352
+    m_Localized: Produktové oddělení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561353
+    m_Localized: Byznys oddělení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561354
+    m_Localized: Statistiky hráčů
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561355
+    m_Localized: Testování hry a komunita
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561356
+    m_Localized: Obsah a grafika
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561357
+    m_Localized: Video a trailer
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561358
+    m_Localized: Kontrola kvality
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857351
+    m_Localized: Portování a optimalizace
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575561277440
+    m_Localized: Bubny a perkuse
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248960
+    m_Localized: Klávesy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248961
+    m_Localized: Basa
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694513393664
+    m_Localized: Máš už dost svojí práce?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531008
+    m_Localized: Tak to pro tebe mám tu pravou věc..
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531009
+    m_Localized: Stírací losy!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531010
+    m_Localized: Chvíli to trvá je setřít, co?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531011
+    m_Localized: Neboj se, mám přesně co potřebuješ. Upgrady!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531012
+    m_Localized: Vylepši si svojí minci, a bude ti to stírat, jako po másle!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531013
+    m_Localized: Věr mi, budeš potřebovat větší sílu na ty silný povrchy později.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531014
+    m_Localized: Dokonce si můžeš vylepšit i štěstí. Paráda!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531015
+    m_Localized: Máme pro tebe novej los!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531016
+    m_Localized: Tenhle má daleko lepší výhry...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531017
+    m_Localized: Pokud na to teda máš štěstí...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531018
+    m_Localized: Už tě nebaví ty losy stírat sám?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531019
+    m_Localized: Ten větrák je skvělej...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531020
+    m_Localized: Ale občas si chceš nějaký losy nechat na pozděj.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531021
+    m_Localized: Proto tu je lepivá deska!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531022
+    m_Localized: Né vždycky budeš vyhrávat...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531023
+    m_Localized: Ale neboj, můžeš ten los hodit do koše.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531024
+    m_Localized: Co děláš? To je limitovaný.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531025
+    m_Localized: A je to...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531026
+    m_Localized: No, budem potřebovat víc štěstí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531027
+    m_Localized: Začnem od znova. Nejdřív tu ale ukliď.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531028
+    m_Localized: Připravim ty nový losy!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531029
+    m_Localized: Potřebuješ půjčku?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531030
+    m_Localized: Neboj, hned ti pošlu smlouvu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531031
+    m_Localized: Ani si jí nemusíš číst, jenom mi to tady podpiš.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531032
+    m_Localized: Máme pro tebe novej úžasnej produkt
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531033
+    m_Localized: Speciální zařízení, který ti pomůže podávat losy Stírákovi
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531034
+    m_Localized: Je to větrák! Jen klikni a drž, losy k němu hned poletěj!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531035
+    m_Localized: Vypadá to, že jsi v menším průšvihu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531036
+    m_Localized: Ale dobrý, vždycky si můžeš vzít půjčku.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531037
+    m_Localized: Dokonce máme tu perfektní, přímo pro tebe. Jestli jí vůbec někdy budeš chtít.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531038
+    m_Localized: Jen mi zavolej, a pošlu ti smlouvu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531039
+    m_Localized: Co? Haló...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531040
+    m_Localized: Proč mi voláš, když nepotřebuješ prachy?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531041
+    m_Localized: Já nemám čas jen tak na pokec. Dej mi vědět, až budeš na buben.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531042
+    m_Localized: Jestli tu půjčku chceš, tak mi to tady budeš muset podepsat.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531043
+    m_Localized: Jestli ne, tak tu smlouvu zahoď.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531044
+    m_Localized: S výstavou odznaků se můžeš kochat na všechny tvoje úspěchy!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531045
+    m_Localized: A taky můžeš vidět, kolik ti toho zbývá.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531046
+    m_Localized: Dokonce tam jsou i nějaký odměny, který můžeš získat.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531047
+    m_Localized: Jseš na tenkým ledě! Pokud máš 3 půjčky, a zbankrotuješ, bankéřům se to moc líbit nebude.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531048
+    m_Localized: Varoval jsem tě...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531049
+    m_Localized: Když budeš stírat "Jabloň", dávej pozor na ČERVI!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531050
+    m_Localized: Pokud uvidíš červa, NESTÍREJ ho!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531051
+    m_Localized: Červi dávaji negativní výplatu, pokud jsou plně setřeni.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531052
+    m_Localized: Skvělé rozhodnutí!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531053
+    m_Localized: Jo a jen tak mimochodem, naše půjčky mají 6000% úrok.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531054
+    m_Localized: A abychom jsme si byly opravdu jistí, že tu půjčku splatíš, dostaneš náhodný negativní efekt, dokud nebude splacena.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531055
+    m_Localized: Informace o svých půjčkách najdeš v pravém horním rohu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531056
+    m_Localized: Máme pro tebe nové, exluzivní losy!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531057
+    m_Localized: Pouze naši nejvěrnější zákazníci k nim maji přístup.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531058
+    m_Localized: Jsou daleko tvrdší, než ty předtím.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531059
+    m_Localized: Pokud se zasekneš, vždy můžeš prestižovat a utratit své JP.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531060
+    m_Localized: A sakra!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531061
+    m_Localized: Čekal jsem, že to tentokrát vyjde.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531062
+    m_Localized: Ale i s tolika štěstí nám to nevyšlo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531063
+    m_Localized: Je čas se do toho pořádně vopřít.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531064
+    m_Localized: Jo a ukliď tu ten bordel, já musim si vyřídit pár hovorů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531065
+    m_Localized: Hele, poslouchej, nemám moc času.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531066
+    m_Localized: Podařilo se mi vytvořit stroj, kterej přemění peníze na DUŠE!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531067
+    m_Localized: Pomůže ti to přežít "Poslední šanci". Každá duše ti dá jednu šanci na setření.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531068
+    m_Localized: Propašoval jsem ten stroj do obchodu s gadgetami.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531069
+    m_Localized: NIKOMU TO NEŘÍKEJ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531070
+    m_Localized: S timhle korporaci nevěřim.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531071
+    m_Localized: TAK PŘECE JENOM! ANOOOO!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531072
+    m_Localized: KONEČNĚ! PO TAKOVÉ DOBĚ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531073
+    m_Localized: Ahahahhahahahahahah
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531074
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531075
+    m_Localized: Ať děláš cokoliv, NEVYZVEDÁVEJ to...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531076
+    m_Localized: Zachvíli tam pro to budu!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531077
+    m_Localized: Hmm..
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531078
+    m_Localized: Pořád jsme celkem daleko.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531079
+    m_Localized: Analýza ukazuje, že pokud bychom pokračovali na tomhle levelu štěstí...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531080
+    m_Localized: Prošli bysme celou populací Země, než by jsme vyhráli.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531081
+    m_Localized: Asi budu muset říct vědcům, ať schválí ty experimentální losy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531082
+    m_Localized: Dobrý, popovídáme si, až budeš zpátky. Zbav se toho těla, a vrať se co nejrychleji!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531083
+    m_Localized: Rozumím..
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531084
+    m_Localized: Ah, konečne.. Tohle neni špatný..
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531085
+    m_Localized: Cítíš to?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531086
+    m_Localized: Co mám cítit?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531087
+    m_Localized: Už se blížíme! Šance začínaj být lepší
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531088
+    m_Localized: S tiímhle štěstím by nám mělo stačit jen pár tisíc dalších testů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531089
+    m_Localized: A pak bychom měli vyhrát!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531090
+    m_Localized: PÁR TISÍC?!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531091
+    m_Localized: A co ty lidi?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531092
+    m_Localized: Ty jsou jedno. NIKDO JEŠTĚ NEBYL TAK BLÍZKO!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531093
+    m_Localized: Už jsme tak blízko, jen musíme být trpěliví.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531094
+    m_Localized: Ukliď to tu, a připrav další subjekt.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531095
+    m_Localized: Tohle je šílenství!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531096
+    m_Localized: Kolik lidí ještě musí umřít?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531097
+    m_Localized: Tolik, kolik je třeba!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531098
+    m_Localized: Vždyť to chceš tak moc jako já! UŽ JSME TAK BLÍZKO!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531099
+    m_Localized: Potřebuješ pomoc vybírat všechny výhry od Stíráka?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531100
+    m_Localized: Mundo ti s tím pomůže.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531101
+    m_Localized: A je tak roztomilá!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531102
+    m_Localized: Řeknu ti jedno malý tajemství...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531103
+    m_Localized: Máme pár speciálních losů, pro ty, který si to můžou dovolit.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531104
+    m_Localized: Jo, a taky dávaj 25 JP za jackpot.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531105
+    m_Localized: Za ty leta jsme vyzkoušeli snad všechno...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531106
+    m_Localized: Dokonce i černou magii
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531107
+    m_Localized: A i přes to, že jsme s ní nikdy neuspěli, udělali jsme z ní produt!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531108
+    m_Localized: Můžeš ji použít na okamžitý setření těch tvrdších losů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531109
+    m_Localized: Víš co?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531110
+    m_Localized: My si vážíme věrných zákazníků.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531111
+    m_Localized: Proto ti můžu nabídnout našeho "Předplatnáka". Pomůže ti kupovat losy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531112
+    m_Localized: Tohle je náš poslední katalog, s těma nejdražšíma losama.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531113
+    m_Localized: Jsou tvrdší než kdy předtím, ale taky ti daj 125 JP za jackpot!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531114
+    m_Localized: Nikdo před tebou se k nim nedostal!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531115
+    m_Localized: Co kdybych ti řekl, že máme zařízení, který může ovládat čas?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531116
+    m_Localized: No, je to tak!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531117
+    m_Localized: Minutka dokáže zrychlit všechny ostatní gadgety.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531118
+    m_Localized: Jen se pohodlně usaď, a koukej jak se ty peníze sypou!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545037
+    m_Localized: Tak nějak jsem se hrabal okolo, a našel jsem zbůsob, jak se dostat k tomuhle katalogu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590574088192
+    m_Localized: Tyhle losy nikdy nebyly určený k prodeji. Jsou trouchu podivný... a nebezpečný.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059712
+    m_Localized: Prosím tě, dávej si pozor.. Myslim že si lidi začínaj všímat.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545038
+    m_Localized: To je ona!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059713
+    m_Localized: Tahle mapa ukazuje, kde maj svoje tajný sídlo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059714
+    m_Localized: Ale samotná lokace nebude stačit..
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059715
+    m_Localized: Budeš potřebovat sakra velkou sílu, jestli je chceš zničit.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254016
+    m_Localized: Hodně štěstí, příteli.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545039
+    m_Localized: Omlouvám se za tohle všechno..
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254017
+    m_Localized: Nikdy bych nečekal že tě zařadí do ochrany svědků.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254018
+    m_Localized: A fakt mě mrzí že ti zabavili všechny prachy...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254019
+    m_Localized: Korporace padla, ale úřady pořád pátraj.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254020
+    m_Localized: Vypadá to, že tohle celý spiknutí jde stovky let do minulosti.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857352
+    m_Localized: A pořád toho dost chybí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857353
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857354
+    m_Localized: Ale aspoň už je tomu konec.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857355
+    m_Localized: Jo, a taky pro tebe mám dárek na rozloučenou.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882785374208
+    m_Localized: No podívejme… To je ale pořádný dluh.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957120
+    m_Localized: Je mi líto, ale musím ti dát pár našich půjček s horšími podmínkami, abychom měli jistotu, že všechno splatíš.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957121
+    m_Localized: Tahle výzva bude docela dřina…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957122
+    m_Localized: A mimochodem, tentokrát žádné nahlížení na symboly ani vyhazování špatných losů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957123
+    m_Localized: Ha ha! Výzkum a vývoj to zase dokázal!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957124
+    m_Localized: Ani ti nemusíme prodávat losy, abys dál HAZARDOVAL!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957125
+    m_Localized: V téhle výzvě se talíře slučují do Výherní Dvojky, tyhle losy se pak slučují do dalšího losu a tak pořád dál!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957126
+    m_Localized: Pro tuhle výzvu máme speciální vylepšení slučování.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957127
+    m_Localized: Čas slučování zrychluje slučování tvých losů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957128
+    m_Localized: A Počet sloučení umožňuje slučovat víc losů najednou.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957129
+    m_Localized: To je ale doba!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957130
+    m_Localized: V téhle výzvě máme k dispozici jen velmi omezený počet losů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957131
+    m_Localized: Budeš muset plánovat o něco líp než obvykle… a taky mít štěstí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957132
+    m_Localized: Přidali jsme tlačítko pro rychlý restart, aby se ti snadno zkoušelo znovu…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957133
+    m_Localized: Bude se ti hodit… Tohle možná zabere několik pokusů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957134
+    m_Localized: Tahle výzva má speciální vylepšení, která ti dají šanci uspět.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957135
+    m_Localized: 'Nová úroveň je jednoduchá: zvýší úroveň všech tvých losů.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957136
+    m_Localized: Reset a násobení funguje trochu jinak. Přidá násobitel ke všem budoucím výhrám, ale odstraní všechny losy ze stolu a nastaví tvoje peníze na 10.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957137
+    m_Localized: Hmm…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957138
+    m_Localized: Pro tuhle výzvu jsme odstranili všechny losy. Jediný způsob, jak je získat, je kupovat Šťastné Pytle.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957139
+    m_Localized: Tohle se mi nelíbí…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345728
+    m_Localized: Šťastné Pytle jsou očividný podvod. Jen způsob, jak prodat staré zboží, které nikdo nechtěl.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345729
+    m_Localized: Všechno závisí na náhodě a šance jsou vždycky proti tobě.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345730
+    m_Localized: Vím, co si myslíš, a odpověď je ne.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345731
+    m_Localized: Se stíracími losy to nemá nic společného!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345734
+    m_Localized: Vidím, že už umíš tisknout vlastní losy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345735
+    m_Localized: Ano, vím, že je to levnější. A vím taky, že náš stroj z nějakého důvodu nepozná rozdíl.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345736
+    m_Localized: Dokonce ti vyplatí trojnásobek, když kamkoliv na los vytiskneš x3.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345737
+    m_Localized: Tohle MUSÍME opravit!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345738
+    m_Localized: Ale nemysli si, že to bude tak snadné.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345739
+    m_Localized: Domácí tiskárny často chybují a je potřeba do nich neustále doplňovat inkoust.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345740
+    m_Localized: A prý jde cena inkoustu nahoru.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345743
+    m_Localized: Mě se neptej.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345744
+    m_Localized: Vůbec netuším, co se děje.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345745
+    m_Localized: V téhle výzvě se nesmíš dotýkat losů.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345746
+    m_Localized: Snažíme se totiž nahradit všechny lidi, kteří stírají losy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345747
+    m_Localized: Tahle sestava je jen prototyp. Pořád potřebuje lidskou obsluhu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345748
+    m_Localized: Ale v budoucnu už lidi nebudou potřeba… Jen stroje, které pořád stírají.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345749
+    m_Localized: A samozřejmě Mundo. Mundo se nikdy nahradit nedá.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345750
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345751
+    m_Localized: Mimochodem, dávej pozor na riskantní losy. Mundo vybere výhru z každého losu, který se jí dostane pod tlapky.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345752
+    m_Localized: A když zkrachuješ, budeš muset začít znovu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345753
+    m_Localized: Tahle výzva napodobuje staré časy, než někdo vynalezl vylepšení štěstí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345754
+    m_Localized: Tehdy ses musel spoléhat jen na vlastní štěstí.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345755
+    m_Localized: Ale jackpoty byly mnohem větší, protože jsme je museli vyplácet jen málokdy.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345756
+    m_Localized: Venku se ochlazuje a tady to není zateplené.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345757
+    m_Localized: Ale neboj, do koše jsme ti nainstalovali pec, aby ti bylo teplo.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345758
+    m_Localized: Doporučuju topit nejdražšími losy, protože dávají nejvíc tepla.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345759
+    m_Localized: Nikdy nenech pec vyhasnout!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116568494311645184
+    m_Localized: Plná verze už vyšla! Pokud tě hra baví, <color=#FFB200>kup si ji na Steamu</color>. Moc nám tím pomůžeš!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626304
+    m_Localized: Výzvy mění způsob hraní!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116195620556021760
+    m_Localized: Během výzev nemají tvoje prestižní upgrady žádný účinek.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626305
+    m_Localized: 'Čas:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626306
+    m_Localized: 'Nejlepší čas:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072959873024
+    m_Localized: Ponechat save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072993427456
+    m_Localized: Přijdeš o svůj postup i v plné verzi. Opravdu chceš pokračovat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739251691520
+    m_Localized: Tradiční čínština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857344
+    m_Localized: Čeština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857345
+    m_Localized: Vietnamština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857346
+    m_Localized: Ukrajinština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857347
+    m_Localized: Rumunština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958386338308096
+    m_Localized: V této výzvě nemá účinek
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958826085916672
+    m_Localized: 'Rekord:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117050182590439424
+    m_Localized: Platnost tohoto kódu vyprší za 30 minut
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117098753163436032
+    m_Localized: Doplňková grafika
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 119632385165926400
+    m_Localized: Tímto zrušíš aktuální run a nezískáš žádné JP. Opravdu chceš pokračovat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932112666624
+    m_Localized: Který save chceš ponechat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832448
+    m_Localized: Tvůj postup je uložený na tomto zařízení. Čeká se na synchronizaci s cloudem.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832449
+    m_Localized: Tvůj postup je uložený v cloudu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832450
+    m_Localized: Zkontroluj své savy v cloudu. Vyber jeden, aby synchronizace mohla pokračovat.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832451
+    m_Localized: Save v cloudu {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832452
+    m_Localized: "Herní čas: {0}\nUloženo: {1}\nPrestiž: {2}\nCelkem získáno JP: {3}\nSplněné výzvy: {4}\nAkt: {5}\nAktuálně: {6}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832453
+    m_Localized: Vybrat save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832454
+    m_Localized: Jakmile si vybereš save, ten druhý se smaže.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832455
+    m_Localized: Tímto ukončíš aktuální run a získáš JP, ale příběh se neposune dál. Opravdu chceš pokračovat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339840
+    m_Localized: Nová úroveň
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339841
+    m_Localized: Reset a násobení
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686272
+    m_Localized: Chyba souboru s uloženou hrou
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686273
+    m_Localized: Soubor s uloženou hrou se nepodařilo načíst
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121766481837072384
+    m_Localized: Nizozemština
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952494739456
+    m_Localized: Tento save v cloudu je z doby před resetováním progresu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952519905280
+    m_Localized: Prestiž
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256512
+    m_Localized: Obnovit postup
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256513
+    m_Localized: Pokusíme se obnovit tvůj ztracený postup podle tvých úspěchů. Ty ale poskytují jen omezené údaje, takže nebude možné obnovit celý postup. Chceš pokračovat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256514
+    m_Localized: Pamatuješ si, ve kterém aktu jsi byl?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256515
+    m_Localized: 'Obnovený postup se sloučí s tvým savem a tím opustíš aktuální run. Výsledný stav:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256516
+    m_Localized: 'Akt: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256517
+    m_Localized: 'JP: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256518
+    m_Localized: 'Žetony: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256519
+    m_Localized: 'Odznaky: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256520
+    m_Localized: 'Splněné výzvy: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256521
+    m_Localized: Všechny výzvy splněny
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256522
+    m_Localized: Zhlédnutý konec
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256523
+    m_Localized: Opravdu chceš pokračovat?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122470683852840960
+    m_Localized: Obnovit a resetovat run
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122476227921616896
+    m_Localized: Veškerý postup doložený tvými úspěchy už máš uložený. Není co obnovit.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995904
+    m_Localized: Právě teď
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995905
+    m_Localized: Před {0} min
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995906
+    m_Localized: Dnes {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995907
+    m_Localized: Včera {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995908
+    m_Localized: 1 minuta
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995909
+    m_Localized: '{0} min'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995910
+    m_Localized: 1 hodina
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995911
+    m_Localized: '{0} hod.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995912
+    m_Localized: Výzva „{0}“
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995913
+    m_Localized: Běžná hra
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995914
+    m_Localized: Výběr další hry
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122509529734881280
+    m_Localized: 'Peníze: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122584865839423488
+    m_Localized: Nepodařilo se načíst tvé úspěchy z cloudu. Ujisti se, že jsi přihlášený, a zkus to znovu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122597760564371456
+    m_Localized: OK
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423296
+    m_Localized: Nepodařilo se resetovat tvůj postup. Zkus to znovu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423297
+    m_Localized: Nepodařilo se obnovit tvůj nákup. Ujisti se, že jsi přihlášený, a zkus to znovu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226624
+    m_Localized: Konflikt savu v cloudu
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226625
+    m_Localized: Vybrat save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 126958191932252160
+    m_Localized: Prestižní upgrady koupeny
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265817034752
+    m_Localized: Smazané savy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617664
+    m_Localized: Smazané savy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617665
+    m_Localized: Obnovením smazaného savu nahradíš svůj aktuální save.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617666
+    m_Localized: Smazaný save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617667
+    m_Localized: Obnovit save
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617668
+    m_Localized: Nepodařilo se obnovit tento save. Zkus to znovu.
+    m_Metadata:
+      m_Items:
+        Array: []
+  references:
+    version: 2
+    RefIds: []

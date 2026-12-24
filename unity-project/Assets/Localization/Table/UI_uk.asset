@@ -1,0 +1,3789 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_uk
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: uk
+  m_SharedData: {fileID: 11400000, guid: 161545b4c7b288e40a87f92843d02d99, type: 2}
+  m_Metadata:
+    m_Items:
+      Array: []
+  m_TableData:
+  - m_Id: 11949189275648
+    m_Localized: Щоденна робота
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658902384640
+    m_Localized: Не джекпот усього життя, зате монетки чисті
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858560
+    m_Localized: Дві перемоги
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104896
+    m_Localized: Збери пару, щоб ВИГРАТИ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858561
+    m_Localized: Міні-стирайка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104897
+    m_Localized: Збери 3, щоб ВИГРАТИ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858562
+    m_Localized: Яблуневе дерево
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104898
+    m_Localized: Заробляй $ за кожне знайдене яблуко, але стережися черв'яків!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858563
+    m_Localized: Легкі гроші
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104899
+    m_Localized: Збери 3, щоб ВИГРАТИ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858564
+    m_Localized: Щасливий кіт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104900
+    m_Localized: Бережися риб'ячих кісток!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858565
+    m_Localized: Фінальна ставка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104901
+    m_Localized: Шанс виграти все!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409345114112
+    m_Localized: Морські їжаки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057152
+    m_Localized: Знайди скарби у піску. Склади комбінацію з 3, щоб ВИГРАТИ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858566
+    m_Localized: Почухай мені спинку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104902
+    m_Localized: Годуй черепаху. Її улюблена їжа – медузи, але будь обережним, бо пластикові пакети виглядають схоже
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858567
+    m_Localized: Зміїні очі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104903
+    m_Localized: Зіставте кількість очей із кубиками відповідного типу, але уникайте одиниць
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858568
+    m_Localized: Вибуховий джекпот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 2658961104904
+    m_Localized: Знайди 2 вогні, щоб ВИГРАТИ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057153
+    m_Localized: Пограбування банку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057154
+    m_Localized: Зламай банківське сховище, щоб дізнатися, що всередині
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057155
+    m_Localized: Відлік до Різдва
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057156
+    m_Localized: 24 дні до Різдва. Збирай символи, щоб перемогти! Чи чемною була твоя поведінка цього року?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057157
+    m_Localized: Секонд-хенд
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057158
+    m_Localized: Які модні скарби можна знайти у Клубі одягу? Головне - не підхопити шашіль!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057159
+    m_Localized: Збір ягід
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409387057160
+    m_Localized: Зривай апетитні ягоди та примножуй виграші до неймовірних розмірів, але стережися черв'яків!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251456
+    m_Localized: Цукерки або смерть
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251457
+    m_Localized: Шукай найкращі солодощі для друзів. Склади пару, щоб ВИГРАТИ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251458
+    m_Localized: Слот-машина
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251459
+    m_Localized: Склади комбінацію з 3 слотів для виграшу та 3 множників для його підсилення!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251460
+    m_Localized: Набір підсилення
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251461
+    m_Localized: Здобувай найрідкісніші карти та покращуй їх за допомогою сяючих карт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251462
+    m_Localized: До небес
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38845409391251463
+    m_Localized: Час підкорювати фондовий ринок, але стережись обвалів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203140612096
+    m_Localized: Рунічний камінь
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607040
+    m_Localized: Прадавній камінь, сповнений магії. Настільки твердий, що його не подряпати ні вручну, ні приладами
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866286006272
+    m_Localized: Рука Смерті
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866306977792
+    m_Localized: Зіграй в гру зі смертю. Знайди пару, щоб ВИГРАТИ, але туз коштуватиме тобі душі!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607043
+    m_Localized: Внутрішні документи
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203291607044
+    m_Localized: Листи від невідомого відправника. Деякі з них виглядають справді старими
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858571
+    m_Localized: Удача
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 29377603507757056
+    m_Localized: Розмір стирання
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858572
+    m_Localized: Сміттєвий бак
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858573
+    m_Localized: Вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793640931328
+    m_Localized: Швидкість вентилятора
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125632
+    m_Localized: Липкий килимок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125633
+    m_Localized: Батарея вентилятора
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125634
+    m_Localized: Зарядка вентилятора
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942042841088
+    m_Localized: Стирач-бот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589824
+    m_Localized: Швидкість стирач-бота
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589825
+    m_Localized: Місткість стирач-бота
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589826
+    m_Localized: Сила стирач-бота
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24037525348589568
+    m_Localized: Колекція значків
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375117
+    m_Localized: Велика губка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43582816988864512
+    m_Localized: Звичайна монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899264
+    m_Localized: Олов'яна монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899265
+    m_Localized: Алюмінієва монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899266
+    m_Localized: Мідна монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899267
+    m_Localized: Бронзова монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899268
+    m_Localized: Залізна монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899269
+    m_Localized: Сталева монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202549899270
+    m_Localized: Титанова монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093568
+    m_Localized: Вольфрамова монета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125635
+    m_Localized: Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125636
+    m_Localized: Швидкість Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125637
+    m_Localized: Книга заклять
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125638
+    m_Localized: Швидкість зарядки заклинань
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942080589827
+    m_Localized: Бот для підписок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132389621760
+    m_Localized: Швидкість покупки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125641
+    m_Localized: Яйце-таймер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125642
+    m_Localized: Ресурс таймера
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38848793645125643
+    m_Localized: Заряд таймера
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45765132423176192
+    m_Localized: Швидкість Світла
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37733458733080576
+    m_Localized: Механізм
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175882297344
+    m_Localized: Час комбо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175894880256
+    m_Localized: Кількість комбо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044096
+    m_Localized: Щасливчик
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044097
+    m_Localized: +{x}'% за джекпоти
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044098
+    m_Localized: Перфекціоніст
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044099
+    m_Localized: '{x}% за повністю стерті білети'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044100
+    m_Localized: Колектор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044101
+    m_Localized: +{x}% за кожен окремий вид білета на столі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044102
+    m_Localized: Розумні вкладення
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739159044103
+    m_Localized: +{x}% за кожен рівень білета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858578
+    m_Localized: Переробка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858579
+    m_Localized: Викидання виграшних білетів дає...{x}x XP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858582
+    m_Localized: М’які руки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858583
+    m_Localized: '{x}% Зменшує шанс розбити посуд'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858592
+    m_Localized: Сам собі мільйонер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858593
+    m_Localized: +{x}% за вручну стерті білети
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858594
+    m_Localized: Початковий набір
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858595
+    m_Localized: Почати зі стирач-ботом
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669573996544
+    m_Localized: Нічний ринок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939590
+    m_Localized: Витрать свої токени на нічному ринку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939584
+    m_Localized: Набір підсилювачів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939591
+    m_Localized: Стирач-бот починає з більшою місткістю, силою та швидкістю
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939585
+    m_Localized: Мала ставка - великий куш!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939592
+    m_Localized: +{x}% На білетах без джекпотів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966179155968
+    m_Localized: Пояс для інструментів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43579966221099008
+    m_Localized: Почати з {y}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939587
+    m_Localized: Сила джекпоту
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939594
+    m_Localized: +{x} JP на джекпотах
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939588
+    m_Localized: Незнання - це блаженство
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939595
+    m_Localized: +{x}% За кожне повністю нестерте поле з символом
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939589
+    m_Localized: Випробування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23588669615939596
+    m_Localized: Розблокуй випробування, щоб зробити гру складнішою
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060601774080
+    m_Localized: Тарілкомайстер-5000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717120
+    m_Localized: Основна робота не має обмеження за рівнем і прокачується вдвічі швидше
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093571
+    m_Localized: М’язова пам’ять
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093572
+    m_Localized: "Розблоковується назавжди після першої смерті. \n\n+{x}% на всі білети"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736489701376
+    m_Localized: Кишенькові гроші
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255808
+    m_Localized: "Назавжди розблоковується після двох смертей. \n\nПочинати з ${x}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821312
+    m_Localized: Вчитися на практиці
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40315739175821313
+    m_Localized: Власноруч стерті білети дають у {x} разів більше досвіду
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255811
+    m_Localized: Кредитна акула
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255812
+    m_Localized: Сума виграшу збільшується відповідно до кількості взятих кредитів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255813
+    m_Localized: Досвідчений
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40314736523255814
+    m_Localized: Підвищує максимальний рівень білета на {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298081820672
+    m_Localized: Електричний вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375104
+    m_Localized: Додає акумулятор до вентилятора для тривалішої роботи
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375105
+    m_Localized: Кондиціонер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375106
+    m_Localized: Почати з вентилятором
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375107
+    m_Localized: Любитель тваринок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375108
+    m_Localized: Почати з Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375109
+    m_Localized: Вибагливий у їжі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375110
+    m_Localized: Мундо викидає невдалі білети
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375111
+    m_Localized: Повна автоматизація
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375112
+    m_Localized: Старт із ботом для підписок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375113
+    m_Localized: Посудомийка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375114
+    m_Localized: Стирач-бот може мити тарілки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375115
+    m_Localized: Вишукана кухня
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375116
+    m_Localized: Додає джекпот та суперджекпот до основної роботи
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858584
+    m_Localized: Чистюля
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858585
+    m_Localized: +{x}% на щоденній роботі за кожне підвищення рівня
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717121
+    m_Localized: З іншого тіста
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44286060643717122
+    m_Localized: '{x}% досвіду потрібно для підвищення рівня білетів'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375121
+    m_Localized: Магія?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375122
+    m_Localized: Почати з книгою заклять
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375123
+    m_Localized: Нестримні закупки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375124
+    m_Localized: Розблоковує масову купівлю білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375125
+    m_Localized: Гарячі клавіші
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375126
+    m_Localized: "Забрати нагороду: {claimButton}\nВикинути білет: {trashButton}\nКупити декілька: {multiBuyButtons}\nВикористати закляття: {spellButton}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375127
+    m_Localized: Відшкодування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298115375128
+    m_Localized: '{x}% шанс що за викинутий білет буде повернено новий білет'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569408
+    m_Localized: Супер удача
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569409
+    m_Localized: "Назавжди розблоковується після третьої смерті.\n\nСуперджекпоти трапляються частіше"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569410
+    m_Localized: Подорожі в часі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40688298119569411
+    m_Localized: "Назавжди розблоковується після четвертої смерті.\n\nПочинати з яйце-таймером"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858602
+    m_Localized: Повернутися
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858603
+    m_Localized: Скинути прогрес
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858604
+    m_Localized: Вийти з гри
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093573
+    m_Localized: 'Швидка кнопка: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858607
+    m_Localized: Видаляє збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858608
+    m_Localized: Аудіо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858609
+    m_Localized: Загальне
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858610
+    m_Localized: Ефекти
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858611
+    m_Localized: Музика
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858612
+    m_Localized: Дані збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858613
+    m_Localized: Експорт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858614
+    m_Localized: Імпорт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858615
+    m_Localized: Переносьте дані збереження між пристроями за допомогою коду.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858616
+    m_Localized: Дані збереження скопійовано в буфер обміну
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858617
+    m_Localized: Буфер обміну порожній
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858618
+    m_Localized: Буфер обміну не містить дійсних даних збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858619
+    m_Localized: Не вдалося імпортувати дані збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846641168384
+    m_Localized: Збір даних
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47195646577053696
+    m_Localized: Дозволити збір даних
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10970846670528512
+    m_Localized: Ми збираємо анонімні дані про ігровий процес, щоб покращити гру
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 111290069225037824
+    m_Localized: Наближення увімкнено
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858620
+    m_Localized: Лотерейки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858621
+    m_Localized: Гаджети
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858622
+    m_Localized: Покращення
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858623
+    m_Localized: Повідомити про помилку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858624
+    m_Localized: Заблоковано
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858625
+    m_Localized: Незабаром
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858626
+    m_Localized: Нагороди
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858627
+    m_Localized: Розблоковано
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858628
+    m_Localized: Престиж
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 38488388452392960
+    m_Localized: Скинути JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858630
+    m_Localized: Скажена каса
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23652784350863360
+    m_Localized: МЕГАКАСА
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36965021740081152
+    m_Localized: Абсолютний тріумф!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858631
+    m_Localized: Ви виграли {x} за {y}!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858632
+    m_Localized: Дякую, що зіграли в демо-версію Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502144
+    m_Localized: Дякуємо, що зіграли в нашу демо-версію!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36981085735657472
+    m_Localized: Дякуємо за гру!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858633
+    m_Localized: Якщо вам сподобалася гра, будь ласка, додайте її до списку бажаного в Steam, пройдіть наше опитування або приєднуйтесь до нашого Discord - це надзвичайно допомагає!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848064
+    m_Localized: Повна версія вийде в <color=#FFBB00>березні 2026</color> і включатиме купу нових білетів-стирайок, випробувань та багато іншого!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678301728768
+    m_Localized: Якщо хочете отримати сповіщення про повний реліз, будь ласка, додайте гру в <color=#FFB200>список бажаного в Steam</color>, це дуже допомагає!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10202678339477504
+    m_Localized: "Ми збираємо анонімні дані про ігровий процес.\nВи можете відмовитися тут або в меню налаштувань у будь-який час."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858634
+    m_Localized: Купити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205274718511104
+    m_Localized: Discord
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848065
+    m_Localized: Опитування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 11949201858635
+    m_Localized: Продовжити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 40932249346048
+    m_Localized: Козирі в рукаві
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 43096724119552
+    m_Localized: Назад
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44127122006016
+    m_Localized: Макс.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33473084143869952
+    m_Localized: Макс.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57548009807872
+    m_Localized: Українська (Ukrainian)
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 57818311729152
+    m_Localized: Мова
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205487327780864
+    m_Localized: Грати
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10205767163355136
+    m_Localized: Налаштування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 10231269647360000
+    m_Localized: Головне меню
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547840
+    m_Localized: Ігролад
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547841
+    m_Localized: Графіка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547842
+    m_Localized: Застосувати
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 12691580048547843
+    m_Localized: Повний екран
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17788775349264384
+    m_Localized: Випробування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751160688640
+    m_Localized: 'Нагорода:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279096069365760
+    m_Localized: 'Ціна:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 17826751185854464
+    m_Localized: Недоступно в демо-версії
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21048843637067776
+    m_Localized: Покинути
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21053395354488832
+    m_Localized: 'Поточне випробування:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919087374336
+    m_Localized: Кредит #{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919120928768
+    m_Localized: Розрахуватися
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24016050163982336
+    m_Localized: Банкрут
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24079903140782080
+    m_Localized: Отримати
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27964490526924800
+    m_Localized: Отримано
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785814269952
+    m_Localized: Купити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047168
+    m_Localized: Спорядити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24279785831047169
+    m_Localized: Зняти
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24391365704982528
+    m_Localized: Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845014024192
+    m_Localized: Каталог #{x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106550866319560704
+    m_Localized: '[Тільки для внутрішнього користування]'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27982994709848066
+    m_Localized: Сила {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27987378525085696
+    m_Localized: Новий рівень!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27989411290324992
+    m_Localized: Сила занадто низька!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990023545462784
+    m_Localized: Розпочати випробування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27990704897564672
+    m_Localized: Збір даних про помилку...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27991786931527680
+    m_Localized: Рів.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578624
+    m_Localized: Ласкаво просимо до Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578625
+    m_Localized: У цій грі ви стираєте ДУЖЕ БАГАТО!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578626
+    m_Localized: Якщо ви схильні до болю в зап'ясті або відчуваєте його під час гри, ви можете знайти режими захисту зап'ястя в налаштуваннях, натиснувши {x}.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578627
+    m_Localized: 'Режими захисту зап''ястя:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202554093574
+    m_Localized: Режим захисту зап'ястя
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578628
+    m_Localized: Класичний
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578629
+    m_Localized: Рекомендовано для людей, які не відчувають болю або втоми в зап'ястях
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578630
+    m_Localized: Наведення
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578631
+    m_Localized: Рекомендовано для людей, які відчувають втому в зап'ястях
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578632
+    m_Localized: Натиснути й утримувати
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 27998845047578633
+    m_Localized: Рекомендовано для людей, які відчувають біль у зап’ястях
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 28000275850502145
+    m_Localized: 'Твердість: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31539539254939648
+    m_Localized: Автори
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 31654840407658496
+    m_Localized: У власності
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33113777971830784
+    m_Localized: 'Поточний: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 33418678182518784
+    m_Localized: Шанс випадання символу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 35614940042334208
+    m_Localized: Виявлено новіше збереження!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298165727232
+    m_Localized: Перервати гру
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36250298211864576
+    m_Localized: JP не буде отримано
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 37697475857784832
+    m_Localized: 'Стрічка:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 44311187494244352
+    m_Localized: Макс.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978432
+    m_Localized: "Подобається Scritchy Scratchy?\nБудь ласка, оцініть нас!"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978433
+    m_Localized: Виявлено новіше збереження!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978434
+    m_Localized: Набір підтримки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978435
+    m_Localized: Стіл заповнено
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350523256832
+    m_Localized: Покупку відновлено
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005568
+    m_Localized: Відновити придбання
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47133651920195584
+    m_Localized: Покупка не вдалася
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005569
+    m_Localized: Це видалить ваш файл збереження, ви впевнені?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350561005570
+    m_Localized: Видалити збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47122350565199872
+    m_Localized: Відмінити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 47132781832802304
+    m_Localized: Оцініть
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48313178872782848
+    m_Localized: 'Шанс виграшу: {x}%'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 50512184428171264
+    m_Localized: "Якщо ви хочете підтримати розробку Scritchy Scratchy, у нас є саме те, що треба. Набір прихильника містить:\n\nЗолотий смітник!\nЗолотий телефон!\nЗолотий Стирач-бот!\nЗолотий вентилятор!\nНаша щира подяка <3\n\nВажлива примітка: Золоті предмети не впливають на баланс або ігровий процес. Купуючи цей набір прихильника, ви насамперед висловлюєте свою підтримку грі, а також Lunch Money (розробникам) та Funday (видавцям)."
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324639178752
+    m_Localized: "Випробування\nпройдено"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316096
+    m_Localized: Вібрація
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316097
+    m_Localized: FPS Ліміт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316098
+    m_Localized: Без ліміту
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316099
+    m_Localized: '{x} FPS'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66028324685316100
+    m_Localized: VSync
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287689793536
+    m_Localized: Престиж?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66362287731736576
+    m_Localized: Ви завжди можете перервати свій забіг у меню паузи.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 67020763881504768
+    m_Localized: Скинути жетони
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 83815325303300096
+    m_Localized: Чутливість вказівника
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074560
+    m_Localized: Пропустити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074561
+    m_Localized: Натисніть і утримуйте кнопку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074562
+    m_Localized: Випробування завершено!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074563
+    m_Localized: 'Ціль:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074564
+    m_Localized: 'Квитків залишилося: {x}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074565
+    m_Localized: Випробування провалено!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108693737164210176
+    m_Localized: У наступному забігу з'явиться новий каталог
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074566
+    m_Localized: Помилкова доставка!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074567
+    m_Localized: '{min}-{max} можуть виявитися бракованими'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336707527106560
+    m_Localized: Експортує / імпортує дані збереження між пристроями
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330568245075968
+    m_Localized: Вивантаження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330625790926848
+    m_Localized: Дані збереження вивантажено!\nВведіть цей код на іншому пристрої\n
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103330967194689536
+    m_Localized: Не вдалося вивантажити збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331120219676672
+    m_Localized: Завантаження збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175899074568
+    m_Localized: Не вдалося завантажити збереження.\nМожливо, код неправильний або його термін дії закінчився
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 103331460616806400
+    m_Localized: Не вдалося імпортувати дані збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104171742753185792
+    m_Localized: Введіть свій код нижче
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106082203362910208
+    m_Localized: Чорнило
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108601403449188352
+    m_Localized: -1 душа
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108986065166180352
+    m_Localized: Натисніть {trashButton}, щоб викинути білет
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 109033756034244608
+    m_Localized: Доступно у повній версії гри
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 110118038492323840
+    m_Localized: Це збереження створено у повній версії гри, тому його не можна відкрити в демо. Будь ласка, продовжте у повній версії гри
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170207134539776
+    m_Localized: Поточне збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114170301795786752
+    m_Localized: Нове збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114171587471597568
+    m_Localized: Час у грі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268864
+    m_Localized: Лише гаджети
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268865
+    m_Localized: Білети можна купувати, стирати та забирати лише за допомогою гаджетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268866
+    m_Localized: Помріть 4 рази
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268867
+    m_Localized: Усі білети починаються з 2 рівня
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268868
+    m_Localized: Студентські кредити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268869
+    m_Localized: Початок із 3 жахливими кредитами, без смітника, а символи приховані до повного стирання
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268870
+    m_Localized: Помріть 1 раз
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268871
+    m_Localized: +100 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268872
+    m_Localized: Ніякої удачі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268873
+    m_Localized: Без покращень удачі, але джекпоти платять у 1000 разів більше, а суперджекпоти - в 1000000 разів більше
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268874
+    m_Localized: Досягніть титрів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268875
+    m_Localized: Заряд електричного вентилятора не закінчується
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268876
+    m_Localized: Обмежений запас
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268877
+    m_Localized: Ви можете купити лише 15 білетів, але починаєте з $8,000 та всіма розблокованими до білету «Яблуневе дерево»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268878
+    m_Localized: Помріть 1 раз
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268879
+    m_Localized: Мундо починає кожний забіг швидким
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268880
+    m_Localized: Злиття квитків
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268881
+    m_Localized: Ви можете купувати лише тарілки, проте вони об’єднуються в білети вищого рівня
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268882
+    m_Localized: Помріть двічі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268883
+    m_Localized: Початок кожного забігу з $10,000
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268884
+    m_Localized: Збій друку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268885
+    m_Localized: Білети друкуються на принтері. Якщо в принтері мало чорнила, можуть виникати помилки друку, а якщо воно закінчиться - гру закінчено
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268886
+    m_Localized: Помріть тричі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 104336175903268887
+    m_Localized: Ваша монета стирає більшу площу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545025
+    m_Localized: Торбинка удачі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545026
+    m_Localized: Ви можете купувати лише торбинки удачі, які містять випадковий набір білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545027
+    m_Localized: Помріть тричі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192787623936
+    m_Localized: +200 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545028
+    m_Localized: Перемішати
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545029
+    m_Localized: Білети мають випадкові символи з інших білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545030
+    m_Localized: Помріть 4 рази
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107231192808595456
+    m_Localized: +300 JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545031
+    m_Localized: Коричнева торбинка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545032
+    m_Localized: Синя торбинка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545033
+    m_Localized: Фіолетова торбинка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545034
+    m_Localized: Золота торбинка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545035
+    m_Localized: Діамантова торбинка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545036
+    m_Localized: '???'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274196639744
+    m_Localized: Піч для білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416960
+    m_Localized: Підтримуйте вогонь у печі, щоб вижити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416961
+    m_Localized: Завершіть усі інші випробування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107567274213416962
+    m_Localized: Новий каталог білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206592
+    m_Localized: Не читай дрібний шрифт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206593
+    m_Localized: Взяти кредит
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206604
+    m_Localized: Які шанси?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206605
+    m_Localized: Зірвати куш усього життя!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206606
+    m_Localized: Погана удача
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206607
+    m_Localized: Розбити 2 тарілки поспіль
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206610
+    m_Localized: Хороша удача
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533249988206611
+    m_Localized: Отримати джекпот на першому ж зірваному білеті
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789504
+    m_Localized: Чому?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789505
+    m_Localized: Знищити джекпот-білет
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789512
+    m_Localized: Швидкісне проходження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789513
+    m_Localized: Дійти до фінішу за 30 хвилин або менше після престижу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789514
+    m_Localized: Гра не варта свічок!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789515
+    m_Localized: Смерть
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789516
+    m_Localized: Програшна ставка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789517
+    m_Localized: Померти двічі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978436
+    m_Localized: Йти ва-банк
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978437
+    m_Localized: Померти 3 рази
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978438
+    m_Localized: Будинок завжди перемагає
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978439
+    m_Localized: Померти 4 рази
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789524
+    m_Localized: Виграти все?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 22533250000789525
+    m_Localized: Стерти «Фінальну ставку», не загинувши
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116565556218470400
+    m_Localized: Купити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978440
+    m_Localized: Поганий кіт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978441
+    m_Localized: Дозволити Мундо розорити вас
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978442
+    m_Localized: Щасливий кіт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942088978443
+    m_Localized: Бережися риб'ячих кісток!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172736
+    m_Localized: Виграти свою роботу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172737
+    m_Localized: Виграти джекпот на основній роботі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172738
+    m_Localized: Усіх по одному, будь ласка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172739
+    m_Localized: Мати на столі одночасно всі види білетів з усіх 4 каталогів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172740
+    m_Localized: Серія перемог
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172741
+    m_Localized: Зірвати джекпот у кожному білеті з усіх 4 каталогів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172742
+    m_Localized: Пропустити каталог
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172743
+    m_Localized: Стерти квиток «Фінальна ставка», поки каталог ще лежить на столі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172744
+    m_Localized: Витратити всі гроші світу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172745
+    m_Localized: Купити щось дорожче за світову економіку
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172746
+    m_Localized: Час подрімати
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172747
+    m_Localized: Заробити 1Sx, перебуваючи в режимі бездіяльності принаймні 5 хв
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172748
+    m_Localized: Щасливий білет
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172749
+    m_Localized: Здобути виграш, у 1000 разів більший за ціну білета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172750
+    m_Localized: Великий куш
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172751
+    m_Localized: Здобути виграш, у 10 000 разів більший за ціну білета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172752
+    m_Localized: Азартні ігри високого рівня
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172753
+    m_Localized: Здобути виграш, що в 100 000 разів перевищує вартість білета
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172754
+    m_Localized: Мінігра-клікер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942093172755
+    m_Localized: Накопичити стопку зі 100 або більше стертих білетів у стирач-боті
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142727
+    m_Localized: Гра на автоматі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 21024810426142728
+    m_Localized: Почати з усіма розблокованими гаджетами автоматизації
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367040
+    m_Localized: Повністю покращити дерево навичок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367041
+    m_Localized: Придбати всі покращення престижу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367042
+    m_Localized: Відвідати нічний ринок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367043
+    m_Localized: Купити та спорядити косметичний предмет
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213476978368512
+    m_Localized: Гардеробна
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117248
+    m_Localized: Купити всі косметичні предмети
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367046
+    m_Localized: Чесна праця
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367047
+    m_Localized: Накопичити $2000 без купівлі лотерейних білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367048
+    m_Localized: Трудоголік
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367049
+    m_Localized: Накопичити $20M без купівлі лотерейних білетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367050
+    m_Localized: Поглинач душ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367051
+    m_Localized: Створити штучну душу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367052
+    m_Localized: Чарівник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367053
+    m_Localized: Використати магію, щоб стерти білет
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367054
+    m_Localized: Машина часу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367055
+    m_Localized: Покращити яйце-таймер до x5 швидкості
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367056
+    m_Localized: Мисливець за досягненнями
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367057
+    m_Localized: Отримати всі досягнення у грі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126224969728
+    m_Localized: Вірний слуга
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 49750126262718464
+    m_Localized: Віддати виграшний білет «Останній Шанс» корпорації
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702883192832
+    m_Localized: Початківець випробувань
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358656
+    m_Localized: Завершіть 1 випробування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358657
+    m_Localized: Новачок випробувань
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358658
+    m_Localized: Завершіть 5 випробувань
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358659
+    m_Localized: Майстер випробувань
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358660
+    m_Localized: Завершіть всі випробування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358661
+    m_Localized: Більше жодних азартних ігор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 107588702908358662
+    m_Localized: Знайдіть і зітріть штаб-квартиру Scritchy Scratchy
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123072
+    m_Localized: Дохід зменшено на {x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23991132034605056
+    m_Localized: Білети на {x}% дорожчі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123074
+    m_Localized: Розмір зони стирання зменшено на {x}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123075
+    m_Localized: Швидкість стирач-бота зменшена на {x}%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 23972919125123076
+    m_Localized: 1 з {x} це «кіт у мішку»! Отримаєш не те, на що ставив.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174621831168
+    m_Localized: Кремовий телефон
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579904
+    m_Localized: Синій телефон
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287872
+    m_Localized: Сучасний телефон
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579905
+    m_Localized: Золотий телефон
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367058
+    m_Localized: Старий телефон
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24370025052676096
+    m_Localized: Рожевий смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579907
+    m_Localized: Іржавий смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287873
+    m_Localized: Галактичний смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579908
+    m_Localized: Золотий смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367059
+    m_Localized: Листяний смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367060
+    m_Localized: Класичний смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367061
+    m_Localized: Мерзенний стирач-бот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367062
+    m_Localized: Стирач-бот «Джунглі»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579909
+    m_Localized: Золотий стирач-бот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 24287174659579910
+    m_Localized: Золота тарілка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287874
+    m_Localized: Дурненький стирач-бот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287875
+    m_Localized: Милий стирач-бот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287876
+    m_Localized: Космічний стирач-бот
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287877
+    m_Localized: Стіл з червоного дерева
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287878
+    m_Localized: Стіл для пікніка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 30487202558287879
+    m_Localized: Астрономічний стіл
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367063
+    m_Localized: Брудний стіл
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367064
+    m_Localized: Зарослий стіл
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367065
+    m_Localized: Вишуканий стіл
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 36640828569853952
+    m_Localized: Золотий вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367066
+    m_Localized: Любовний вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367067
+    m_Localized: Паршивий вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367068
+    m_Localized: Нічний вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367069
+    m_Localized: Зелений вентилятор
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367070
+    m_Localized: Білий Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367071
+    m_Localized: Черепаха Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367072
+    m_Localized: Прибулець Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367073
+    m_Localized: Жаба Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367074
+    m_Localized: Сірий Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367075
+    m_Localized: Помаранчевий Мундо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367076
+    m_Localized: Бот підписка «Троянда»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367077
+    m_Localized: Бот підписка «Слизький тип»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367078
+    m_Localized: Науково-фантастичний бот підписка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367079
+    m_Localized: Рослинний бот підписка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367080
+    m_Localized: Бот підписка «90-ті»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367081
+    m_Localized: Бот підписка «Мільйонер»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367082
+    m_Localized: Миле яйце-таймер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367083
+    m_Localized: Розумне яйце-таймер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367084
+    m_Localized: Сяючий яйце-таймер
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367085
+    m_Localized: Таймер-яйце «Пісочний годинник»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48213477016117249
+    m_Localized: Таймер «Яйце Фаберже»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367087
+    m_Localized: 'Розробник: Lunch Money Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367088
+    m_Localized: 'Видавець: Funday Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367089
+    m_Localized: 'Музика: Clothing Club'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367090
+    m_Localized: 'Локалізація: ECI Games'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019283058688
+    m_Localized: Додаткова локалізація
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001728
+    m_Localized: Турецька
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 66326019325001729
+    m_Localized: Італійська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942097367091
+    m_Localized: Тестери
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857348
+    m_Localized: Малюк розробки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561344
+    m_Localized: Особлива подяка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561345
+    m_Localized: Чудові творці контенту
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561346
+    m_Localized: 'Звукові ефекти: Zapsplat'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561347
+    m_Localized: Дизайн та Графіка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561348
+    m_Localized: Програмування та Звук
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561349
+    m_Localized: Дизайн і графіка черепахи
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561350
+    m_Localized: Додаткове аудіо
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857349
+    m_Localized: Додаткове програмування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857350
+    m_Localized: Додатковий геймдизайн
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561351
+    m_Localized: Маркетинг
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561352
+    m_Localized: Виробництво
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561353
+    m_Localized: Бізнес
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561354
+    m_Localized: Ідеї гравців
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561355
+    m_Localized: Тестування гри та Спільнота
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561356
+    m_Localized: Контент і Візуальні матеріали
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561357
+    m_Localized: Відео та Трейлери
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 45754942101561358
+    m_Localized: Контроль якості
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857351
+    m_Localized: Портування та Оптимізація
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575561277440
+    m_Localized: Продакшн і Ударні
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248960
+    m_Localized: Клавішні
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 48232575582248961
+    m_Localized: Бас
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694513393664
+    m_Localized: Втомився від своєї роботи?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531008
+    m_Localized: У мене є для тебе ідеальна пропозиція...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531009
+    m_Localized: Білети-стирайки!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531010
+    m_Localized: Чимало часу йде на те, щоб їх стерти, га?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531011
+    m_Localized: Не хвилюйся, у мене є саме те, що тобі треба. Покращення!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531012
+    m_Localized: Покращуй свій інструмент, і стиратимеш білети за мить!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531013
+    m_Localized: Повір мені, далі піде покриття, яке важче стерти, тож без сили не обійтися...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531014
+    m_Localized: Ти можеш прокачати навіть власну удачу. Неймовірно!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531015
+    m_Localized: Ого, у нас з’явився новий білетик для тебе!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531016
+    m_Localized: Тут можна виграти куди більше...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531017
+    m_Localized: Але тобі знадобиться трохи більше удачі...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531018
+    m_Localized: Набридло стирати всі ці білети власноруч?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531019
+    m_Localized: Вентилятор - це, звісно, круто, але...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531020
+    m_Localized: Але іноді, можливо, захочеться відкласти квитки на потім
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531021
+    m_Localized: Саме для цього й потрібен липкий килимок!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531022
+    m_Localized: Не можна вигравати щоразу, іноді траплятимуться й збитки
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531023
+    m_Localized: Але не хвилюйся, ти можеш просто викинути його в смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531024
+    m_Localized: Ти що! Це ж колекційні білети!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531025
+    m_Localized: Не пощастило цього разу...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531026
+    m_Localized: Треба ще підкачати удачу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531027
+    m_Localized: Починаємо знову. Прибирання на тобі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531028
+    m_Localized: Піду наготую свіженькі білети!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531029
+    m_Localized: Треба кредит, га?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531030
+    m_Localized: Не турбуйся, я зараз підготую тобі договір
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531031
+    m_Localized: Не треба читати дрібний шрифт, просто підпишися ось там, внизу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531032
+    m_Localized: Маємо для тебе дещо новеньке та цікавеньке!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531033
+    m_Localized: Особливий пристрій, з яким годувати твого стирач-бота стане набагато простіше!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531034
+    m_Localized: Настільний вентилятор! Просто затисни кнопку, щоб здувати білети прямо у стирач-бота!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531035
+    m_Localized: Схоже, ти втрапив у невелику грошову халепу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531036
+    m_Localized: Не хвилюйся, ти завжди можеш просто взяти кредит
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531037
+    m_Localized: У нас є пропозиція, яка тобі ідеально підійде. Якщо раптом надумаєш
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531038
+    m_Localized: Просто подзвони мені, і я надішлю тобі контракт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531039
+    m_Localized: Що? Алло?...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531040
+    m_Localized: І навіщо було дзвонити, якщо гроші не потрібні?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531041
+    m_Localized: У мене немає часу на теревені. Дзвони, коли влізеш у борги
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531042
+    m_Localized: Хочеш кредит - мусиш підписати документ
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531043
+    m_Localized: Не хочеш - можеш просто викинути його в смітник
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531044
+    m_Localized: З колекцією значків ти можеш милуватися всіма своїми досягненнями
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531045
+    m_Localized: А також можна поглянути, які досягнення ще чекають на тебе попереду
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531046
+    m_Localized: Ти навіть можеш отримати призи за свої досягнення!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531047
+    m_Localized: Ти ходиш по тонкій кризі! Якщо в тебе буде три кредити й ти збанкрутуєш - банкіри цього просто так не залишать
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531048
+    m_Localized: Тебе попереджали...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531049
+    m_Localized: Стираєш «Яблуневе дерево»? Остерігайся ЧЕРВ'ЯКІВ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531050
+    m_Localized: Побачив черв’яка - НЕ СТИРАЙ його!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531051
+    m_Localized: Черв'яки дають збитки, тільки якщо їх стерти повністю
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531052
+    m_Localized: Чудове рішення! ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531053
+    m_Localized: Між іншим, процентна ставка за нашими кредитами - 6000%
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531054
+    m_Localized: Щоб стимулювати тебе до виплати, ти отримаєш випадковий штраф, який діятиме до повного погашення позики
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531055
+    m_Localized: Інформацію про кредит можна переглянути у правому верхньому куті
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531056
+    m_Localized: Доступна нова серія ексклюзивних білетиків-стирайок!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531057
+    m_Localized: Вони доступні лише нашим найвідданішим клієнтам
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531058
+    m_Localized: Вони набагато міцніші за ті, до яких ти звик
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531059
+    m_Localized: Якщо ви застрягли, ви завжди можете виконати престиж, щоб витратити свої JP
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531060
+    m_Localized: Прокляття!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531061
+    m_Localized: Я справді сподівався, що цього разу спрацює
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531062
+    m_Localized: Але навіть з таким везінням ми й близько не підібралися
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531063
+    m_Localized: Час діставати важку артилерію
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531064
+    m_Localized: Прибери цей безлад. Мені треба зробити кілька дзвінків
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531065
+    m_Localized: Слухай, у мене обмаль часу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531066
+    m_Localized: Я створив пристрій, який перетворює гроші на ДУШІ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531067
+    m_Localized: Це допоможе тобі вижити в «Останньому шансі». Кожна душа дає одну спробу на білет
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531068
+    m_Localized: Я потайки підкинув його у твою крамницю гаджетів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531069
+    m_Localized: НІКОМУ НЕ КАЖИ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531070
+    m_Localized: Я не довіряю корпорації в цій справі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531071
+    m_Localized: ААААХХХХ ТАК! ТАК! ТАК!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531072
+    m_Localized: Я ЦЕ ЗРОБИВ! Я НАРЕШТІ ЦЕ ЗРОБИВ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531073
+    m_Localized: АХАХА-ХА-ХА-ХА-ха-ха-ха…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531074
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531075
+    m_Localized: Що б ти не робив, НЕ ЗАБИРАЙ виграш...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531076
+    m_Localized: Я скоро буду там, щоб забрати його!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531077
+    m_Localized: Хм...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531078
+    m_Localized: Ми все ще досить далеко
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531079
+    m_Localized: Дані свідчать, що якщо ми продовжуватимемо з таким рівнем везіння...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531080
+    m_Localized: Ми винищимо все населення планети, перш ніж здобудемо перемогу...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531081
+    m_Localized: Можливо, мені доведеться змусити відділ досліджень дати зелене світло експериментальним білетам...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531082
+    m_Localized: Гаразд, обговоримо це, коли повернешся. Позбудься трупа і повертайся сюди якнайшвидше
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531083
+    m_Localized: Буде зроблено, сер...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531084
+    m_Localized: О, нарешті, це неймовірно...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531085
+    m_Localized: Ти це відчуваєш?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531086
+    m_Localized: Відчуваю що, сер?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531087
+    m_Localized: Ми вже близько! Шанси зростають...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531088
+    m_Localized: З таким везінням нам знадобиться провести лише ще пару тисяч тестів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531089
+    m_Localized: І тоді, згідно зі статистикою, ми маємо перемогти!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531090
+    m_Localized: ПАРУ ТИСЯЧ?!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531091
+    m_Localized: А як щодо всіх піддослідних?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531092
+    m_Localized: Вони не мають значення. НІХТО ЩЕ НЕ БУВ ТАК БЛИЗЬКО!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531093
+    m_Localized: Ми вже близько, тепер нам потрібне лише терпіння
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531094
+    m_Localized: Прибери цей безлад і підготуй наступного піддослідного
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531095
+    m_Localized: Це божевілля!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531096
+    m_Localized: Скільки ще мають померти?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531097
+    m_Localized: Стільки, скільки знадобиться!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531098
+    m_Localized: Ти хочеш цього так само сильно, як і я! МИ ВЖЕ ТАААК БЛИЗЬКО!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531099
+    m_Localized: Потрібна допомога зі збором усіх виграшів від стирач-бота?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531100
+    m_Localized: Мундо може з цим допомогти
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531101
+    m_Localized: А ще вона така мила!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531102
+    m_Localized: Я відкрию тобі маленький секрет...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531103
+    m_Localized: У нас є особливі білетики-стирайки для тих, хто не шкодує грошей
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531104
+    m_Localized: О, і ці дають по 25 JP за кожен джекпот!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531105
+    m_Localized: Протягом багатьох років ми спробували все...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531106
+    m_Localized: Навіть темну магію...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531107
+    m_Localized: І хоча ми ніколи не досягали успіху, ми все ж перетворили це на продукт
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531108
+    m_Localized: Тепер ти можеш використовувати магію, щоб швидко стирати це міцне покриття!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531109
+    m_Localized: Знаєш що?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531110
+    m_Localized: Ти так давно вже з нами
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531111
+    m_Localized: Я запропоную тобі бота для підписки, який допоможе купувати білети
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531112
+    m_Localized: Це останній каталог із нашими найдорожчими білетами в історії!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531113
+    m_Localized: Вони потужніші, ніж будь-коли, і даватимуть тобі 125 JP за кожен джекпот!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531114
+    m_Localized: І ти перша людина, яка отримала до них доступ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531115
+    m_Localized: А що, якби я сказав тобі, що ми створили пристрій, який може маніпулювати самим часом?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531116
+    m_Localized: Що ж, ми це зробили!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531117
+    m_Localized: Яйце-таймер прискорює час на всіх інших твоїх гаджетах
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 68482694559531118
+    m_Localized: Тож відкинься на спинку крісла і просто спостерігай, як гроші течуть рікою!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545037
+    m_Localized: Я нишпорив у відділі розробок і знайшов спосіб отримати доступ до цього каталогу
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590574088192
+    m_Localized: Квитки з нього взагалі не мали виходити у світ. Вони дивні… і небезпечні
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059712
+    m_Localized: Будь ласка, будь обережний… Здається, довкола починають щось підозрювати.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545038
+    m_Localized: Ось воно!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059713
+    m_Localized: На цій карті позначено розташування їхньої таємної штаб-квартири!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059714
+    m_Localized: Але самого лише розташування буде замало…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590595059715
+    m_Localized: Тобі знадобиться чимало сили, якщо ти збираєшся їх здолати!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254016
+    m_Localized: Хай щастить, друже!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 106905889372545039
+    m_Localized: Вибач за все це…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254017
+    m_Localized: Я ніколи не думав, що ти потрапиш під програму захисту свідків
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254018
+    m_Localized: І мені справді шкода, що вони конфіскували всі твої гроші…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254019
+    m_Localized: Корпорацію повалено, але правоохоронці все ще ведуть розслідування
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 108259590599254020
+    m_Localized: Схоже, ця змова бере свій початок ще сотні років тому
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857352
+    m_Localized: І у цій картині досі бракує багатьох елементів
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857353
+    m_Localized: ...
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857354
+    m_Localized: Та принаймні тепер усе скінчено
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857355
+    m_Localized: І, до речі, у мене є для тебе прощальний подарунок
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882785374208
+    m_Localized: Тільки поглянь… Оце так борги.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957120
+    m_Localized: Вибач, але мені доведеться дати тобі кілька наших позик із гіршими умовами, щоб упевнитися, що ти все повернеш.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957121
+    m_Localized: У цьому випробуванні доведеться добряче попрацювати…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957122
+    m_Localized: І, до речі, цього разу не можна підглядати символи чи викидати погані квитки.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957123
+    m_Localized: Ха-ха! Відділ досліджень і розробок знову впорався!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957124
+    m_Localized: Нам навіть не треба продавати тобі квитки, щоб ти продовжував АЗАРТНУ ГРУ!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957125
+    m_Localized: У цьому випробуванні тарілки об'єднуються у квитки «Дві перемоги», а ті — у наступний квиток, і так далі!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957126
+    m_Localized: Для цього випробування в нас є особливі покращення об'єднання.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957127
+    m_Localized: «Час об'єднання» дає змогу твоїм квиткам об'єднуватися швидше.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957128
+    m_Localized: А «Кількість об'єднань» дає змогу об'єднувати більше квитків одночасно.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957129
+    m_Localized: У які ж чудові часи ми живемо!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957130
+    m_Localized: Для цього випробування в нас є лише дуже обмежена кількість квитків.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957131
+    m_Localized: Доведеться планувати трохи краще, ніж зазвичай… І ще тобі має пощастити.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957132
+    m_Localized: Ми додали кнопку швидкого перезапуску, щоб було легше спробувати знову…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957133
+    m_Localized: Вона тобі знадобиться… Тут може знадобитися кілька спроб.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957134
+    m_Localized: У цьому випробуванні є особливі покращення, які дадуть тобі шанс на успіх.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957135
+    m_Localized: '«Новий рівень» працює просто: підвищує рівень усіх твоїх квитків.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957136
+    m_Localized: '«Скидання й множення» працює трохи інакше: додає множник до всіх майбутніх виграшів, але прибирає всі квитки зі столу й встановлює суму твоїх грошей на 10.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957137
+    m_Localized: Хм…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957138
+    m_Localized: Для цього випробування ми прибрали всі квитки. Єдиний спосіб їх отримати — купувати торбинки удачі.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882797957139
+    m_Localized: Мені це не подобається…
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345728
+    m_Localized: Торбинки удачі — це ж очевидне шахрайство. Просто спосіб збути старі товари, які нікому не потрібні.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345729
+    m_Localized: Усе залежить від випадку, а шанси завжди проти тебе.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345730
+    m_Localized: Я знаю, про що ти думаєш, і відповідь — ні.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345731
+    m_Localized: Це зовсім не те саме, що скретч-квитки!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345734
+    m_Localized: Бачу, ти знайшов спосіб друкувати власні квитки.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345735
+    m_Localized: Так, я знаю, що це дешевше. І знаю, що з якоїсь причини наша машина не помічає різниці.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345736
+    m_Localized: Вона навіть виплатить тобі втричі більше, якщо просто надрукувати x3 будь-де на квитку.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345737
+    m_Localized: Ми МУСИМО це виправити!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345738
+    m_Localized: Але не думай, що все буде так просто.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345739
+    m_Localized: Домашні принтери часто помиляються, і в них постійно треба доливати чорнило.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345740
+    m_Localized: А ще я чув, що чорнило дорожчає.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345743
+    m_Localized: Мене не питай.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345744
+    m_Localized: Я гадки не маю, що відбувається.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345745
+    m_Localized: У цьому випробуванні ти не зможеш торкатися квитків.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345746
+    m_Localized: Розумієш, ми намагаємося замінити всіх людей, які стирають покриття з квитків.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345747
+    m_Localized: Ця система — лише прототип. Їй усе ще потрібен оператор-людина.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345748
+    m_Localized: Але в майбутньому люди будуть не потрібні… Лише машини, які без упину стирають покриття з квитків.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345749
+    m_Localized: І, звісно, Мундо. Мундо ніколи не замінити.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345750
+    m_Localized: …
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345751
+    m_Localized: До речі, будь обережний із ризикованими квитками. Мундо отримує виплату за кожен квиток, який потрапляє їй у лапи.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345752
+    m_Localized: А якщо збанкрутуєш, доведеться починати спочатку.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345753
+    m_Localized: Це випробування відтворює старі часи, коли покращень удачі ще не винайшли.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345754
+    m_Localized: Тоді доводилося покладатися лише на власну удачу.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345755
+    m_Localized: Але джекпоти були набагато більші, бо нам рідко доводилося їх виплачувати.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345756
+    m_Localized: Надворі холодає, а це місце не утеплене.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345757
+    m_Localized: 'Але не хвилюйся: ми встановили піч у твоєму сміттєвому баку, щоб тебе зігріти.'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345758
+    m_Localized: Раджу використовувати як паливо найдорожчі квитки, бо вони дають найбільше тепла.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116317882806345759
+    m_Localized: Нізащо не дай печі згаснути!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116568494311645184
+    m_Localized: Повна версія вже вийшла! Якщо вам подобається гра, будь ласка, <color=#FFB200>придбайте її в Steam</color>. Це дуже нам допоможе!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626304
+    m_Localized: Випробування змінюють звичний хід гри!
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116195620556021760
+    m_Localized: Під час випробувань покращення престижу не діють.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626305
+    m_Localized: 'Час:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 113426700694626306
+    m_Localized: 'Найкращий час:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072959873024
+    m_Localized: Залишити збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 114085072993427456
+    m_Localized: Ваш прогрес буде втрачено й у повній версії. Ви впевнені, що хочете продовжити?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739251691520
+    m_Localized: Традиційна китайська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857344
+    m_Localized: Чеська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857345
+    m_Localized: В'єтнамська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857346
+    m_Localized: Українська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 115920739276857347
+    m_Localized: Румунська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958386338308096
+    m_Localized: Не діє в цьому випробуванні
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 116958826085916672
+    m_Localized: 'Рекорд:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117050182590439424
+    m_Localized: Термін дії цього коду закінчиться через 30 хвилин
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 117098753163436032
+    m_Localized: Додаткова графіка
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 119632385165926400
+    m_Localized: Ви перервете поточний забіг і не отримаєте JP. Ви впевнені?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932112666624
+    m_Localized: Яке збереження залишити?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832448
+    m_Localized: Ваш прогрес збережено на цьому пристрої. Синхронізація з хмарою ще не завершена.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832449
+    m_Localized: Ваш прогрес збережено в хмарі.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832450
+    m_Localized: Перевірте свої збереження в хмарі. Виберіть одне, щоб продовжити синхронізацію.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832451
+    m_Localized: Збереження в хмарі {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832452
+    m_Localized: "Час у грі: {0}\nДата збереження: {1}\nПрестиж: {2}\nУсього отримано JP: {3}\nЗавершено випробувань: {4}\nАкт: {5}\nЗараз: {6}"
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832453
+    m_Localized: Вибрати збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832454
+    m_Localized: Коли ви виберете збереження, інше буде видалено.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121329932137832455
+    m_Localized: Ви завершите поточний забіг і отримаєте JP, але сюжет не просунеться. Ви впевнені?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339840
+    m_Localized: Новий рівень
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121336887858339841
+    m_Localized: Скидання й множення
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686272
+    m_Localized: Помилка файлу збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121432457205686273
+    m_Localized: Не вдалося прочитати файл збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 121766481837072384
+    m_Localized: Нідерландська
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952494739456
+    m_Localized: Це збереження в хмарі створено до скидання вашого прогресу.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122069952519905280
+    m_Localized: Престиж
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256512
+    m_Localized: Відновити прогрес
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256513
+    m_Localized: Спробуємо відновити втрачений прогрес за вашими досягненнями. Вони містять лише обмежені дані, тому відновити весь прогрес не вдасться. Продовжити?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256514
+    m_Localized: Пам’ятаєте, на якому акті ви зупинилися?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256515
+    m_Localized: 'Відновлений прогрес буде об’єднано з вашим збереженням, а поточний забіг буде припинено. Підсумковий результат:'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256516
+    m_Localized: 'Акт: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256517
+    m_Localized: 'JP: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256518
+    m_Localized: 'Жетони: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256519
+    m_Localized: 'Значки: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256520
+    m_Localized: 'Завершено випробувань: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256521
+    m_Localized: Усі випробування завершено
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256522
+    m_Localized: Фінал переглянуто
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122451358232256523
+    m_Localized: Ви впевнені, що хочете продовжити?
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122470683852840960
+    m_Localized: Відновити й почати забіг заново
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122476227921616896
+    m_Localized: Увесь прогрес, підтверджений вашими досягненнями, уже збережено. Відновлювати нічого.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995904
+    m_Localized: Щойно
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995905
+    m_Localized: '{0} хв тому'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995906
+    m_Localized: Сьогодні о {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995907
+    m_Localized: Учора о {0}
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995908
+    m_Localized: 1 хвилина
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995909
+    m_Localized: '{0} хв'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995910
+    m_Localized: 1 година
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995911
+    m_Localized: '{0} год'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995912
+    m_Localized: Випробування «{0}»
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995913
+    m_Localized: Звичайне проходження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122504864959995914
+    m_Localized: Вибір наступного проходження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122509529734881280
+    m_Localized: 'Гроші: {0}'
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122584865839423488
+    m_Localized: Не вдалося завантажити ваші досягнення з хмари. Переконайтеся, що ви ввійшли в обліковий запис, і спробуйте ще раз.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122597760564371456
+    m_Localized: Гаразд
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423296
+    m_Localized: Не вдалося скинути ваш прогрес. Спробуйте ще раз.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122609254362423297
+    m_Localized: Не вдалося відновити вашу покупку. Переконайтеся, що ви ввійшли в обліковий запис, і спробуйте ще раз.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226624
+    m_Localized: Конфлікт збереження в хмарі
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 122620726547226625
+    m_Localized: Вибрати збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 126958191932252160
+    m_Localized: Усі покращення престижу придбано
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265817034752
+    m_Localized: Видалені збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617664
+    m_Localized: Видалені збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617665
+    m_Localized: Після відновлення видалене збереження замінить ваше поточне збереження.
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617666
+    m_Localized: Видалене збереження
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617667
+    m_Localized: Відновити
+    m_Metadata:
+      m_Items:
+        Array: []
+  - m_Id: 130169265829617668
+    m_Localized: Не вдалося відновити це збереження. Спробуйте ще раз.
+    m_Metadata:
+      m_Items:
+        Array: []
+  references:
+    version: 2
+    RefIds: []

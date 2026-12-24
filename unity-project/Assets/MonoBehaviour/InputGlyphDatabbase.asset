@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1025502854, guid: b44e8e0fd3817104c9e8289429cebf0a, type: 3}
+  m_Name: InputGlyphDatabbase
+  m_EditorClassIdentifier:
+  gamepadSchemes:
+  - scheme: 2
+    entries:
+    - button: 5
+      sprite: {fileID: 21300000, guid: 9ad575560d1ac7d42a5ffbef9c109567, type: 2}
+    - button: 6
+      sprite: {fileID: 21300000, guid: 274e95a18b1fb634fb25366a06c189a8, type: 2}
+    - button: 7
+      sprite: {fileID: 21300000, guid: a8b81172a243f164fa7c684860d19de3, type: 2}
+    - button: 4
+      sprite: {fileID: 21300000, guid: 6fb8555701620164e9cfb46869bd3568, type: 2}
+    - button: 10
+      sprite: {fileID: 21300000, guid: 1cacc4273b113864f86a0bd24b3fae68, type: 2}
+    - button: 32
+      sprite: {fileID: 21300000, guid: fed2de85d691ab64da2599dd496033ed, type: 2}
+    - button: 11
+      sprite: {fileID: 21300000, guid: 11582c2cbe6066546b2018982204ea61, type: 2}
+    - button: 33
+      sprite: {fileID: 21300000, guid: 14ae29b6ee8a5da44865a6c7144169e3, type: 2}
+  - scheme: 1
+    entries:
+    - button: 6
+      sprite: {fileID: 21300000, guid: d9dd418b7aa65e04e83c609d6f8333cf, type: 2}
+    - button: 5
+      sprite: {fileID: 21300000, guid: f137dadc6ef1c98478f1dd5da982781b, type: 2}
+    - button: 7
+      sprite: {fileID: 21300000, guid: 92ab14643f921904a8b7b34633d31226, type: 2}
+    - button: 4
+      sprite: {fileID: 21300000, guid: 0ab5e7da2f2113e4387c46528445f728, type: 2}
+    - button: 10
+      sprite: {fileID: 21300000, guid: fecf32a86c72ff445b261e260163dad3, type: 2}
+    - button: 32
+      sprite: {fileID: 21300000, guid: 1b0b0786bb56ea845b7c5ea1038ebe2c, type: 2}
+    - button: 11
+      sprite: {fileID: 21300000, guid: 8971a7311f2d9de49b3d8d9eb40fc0c3, type: 2}
+    - button: 33
+      sprite: {fileID: 21300000, guid: 8033ca58a8ae83042b843359db529020, type: 2}
+  - scheme: 3
+    entries:
+    - button: 5
+      sprite: {fileID: 21300000, guid: 2e27642ca17535640b3e0e93e46962fd, type: 2}
+    - button: 6
+      sprite: {fileID: 21300000, guid: 700370b05450ec9418024eb22c3f894e, type: 2}
+    - button: 4
+      sprite: {fileID: 21300000, guid: f20b8cbea4abad748bcc3dd4ba1f8ccd, type: 2}
+    - button: 7
+      sprite: {fileID: 21300000, guid: 8a3650171ef22d74d87737480de3a2ee, type: 2}
+    - button: 10
+      sprite: {fileID: 21300000, guid: 5c4ca57b2fce5854096e92abb6ba110f, type: 2}
+    - button: 11
+      sprite: {fileID: 21300000, guid: 9664544f638584747a2c4c481ac73b87, type: 2}
+    - button: 32
+      sprite: {fileID: 21300000, guid: e308657482452a743aaddde38cdac99a, type: 2}
+    - button: 33
+      sprite: {fileID: 21300000, guid: c4d1d67104b307d408b440d5a7c67a90, type: 2}
+  - scheme: 4
+    entries:
+    - button: 6
+      sprite: {fileID: 21300000, guid: 7a793f2a035b691419e162b3e2add507, type: 2}
+    - button: 5
+      sprite: {fileID: 21300000, guid: 7856737afff008245b3e2b25beeb675b, type: 2}
+    - button: 7
+      sprite: {fileID: 21300000, guid: b782ec81b925f96489a88b81fca2f218, type: 2}
+    - button: 4
+      sprite: {fileID: 21300000, guid: ee966d1dd5465654fb472e9b6fe9cc13, type: 2}
+    - button: 10
+      sprite: {fileID: 21300000, guid: 4891e525047903c4e92d0e4c484ffce3, type: 2}
+    - button: 32
+      sprite: {fileID: 21300000, guid: add51c122158f824eb111b7792b6cb73, type: 2}
+    - button: 11
+      sprite: {fileID: 21300000, guid: 0b01dc4fb105b1343b44a5fd2008137a, type: 2}
+    - button: 33
+      sprite: {fileID: 21300000, guid: 6d840494364b6c54aad40a3364c948b6, type: 2}

@@ -1,0 +1,126 @@
+[Developed by Lunch Money Games]
+(Design & Art) Constantin Lervig
+(Programming & Audio) Hannibal Sigfusson
+(Turtle Design & Art) Katrine Buttenschøn
+(Additional Audio) Thorbjørn Lervig
+(Additional Programming) Catherine Yan
+(Additional Game Design) Peter Riemer Bjørn
+(Additional Art) Ellen Eel Meier
+[Published by Funday Games]
+(Marketing) Emil Stidsholt
+(Product) Emil Kjæhr
+(Business) Jeppe Kønig
+(Player Insights) Maja From Andersen
+(Player Insights) Agata Foti
+(Playtesting & Community) Katrine Buttenschøn
+(Content & Visuals) Sophie Refshauge
+(Video & Trailer) Louise Lynggaard Olsen
+(QA) Sarah Lusher
+(Porting & Optimizations) Christian Biskopstø Thomsen
+[Music by Clothing Club]
+(Production & Drums) Thorbjørn "Phairo Z" Lervig
+(Keys) Nikolaj "Deepchain" Berg
+(Bass) Rasmus "MS Lowkey" Lykke
+[Localization by ECI Games]
+[Additional Localization]
+(Turkish) Helin Dalkılıç
+(Traditional Chinese) Yuma Mak
+(Ukranian) Totemka & Dilda
+(Vietnamese) DuongVietHoang
+(Czech) Martin ALexa 
+(Romanian) Pitigoi Robert Ionut
+(Dutch) Myrdin
+[Testers]
+BloodEp
+Kane Fussell
+Szinak Ádám
+Thunderpony
+AshBandicoot
+Anna Carmagnola
+Irea
+Maria Schunck
+Wiktoria Krawczyk
+Lasse Handberg Gohlke
+Scrimpus
+Anakin Vaughn
+TheOriginalFaFa
+Misha
+Mathias Westergaard Guldfeldt
+Joachim "Johope" Peschardt
+CERC
+Crash1gamer
+Vicente Ferrández "Selk"
+Nathan Deardorff
+Joyce van der Wal
+nybor
+Kristen Flannigan
+CaptainNadine
+Evelyth
+Jasmine Carroll
+marco2005
+ThatGuyEli
+Evonion
+Rombus9
+Rom
+Radpenguin40
+Jacob Harless
+alextapfish
+arcadia
+WubWubPwny
+chirpy-chase
+FlaurosSH
+Kailee
+Sora
+OldKnight
+Harry George Robert Cilliers
+David Nyrup Dyrholm
+Sav3_St4te
+Ender of Games
+Klowborg
+Moyabashi
+Qaz
+Jean-Pierre Le
+Atero_0
+Kajitii
+Artur 'Tapsel' Lehrfeld
+Moermotte
+sweetcuppincakes
+Micke90s
+David Paul Mix
+DemoKrak
+Joel S
+bobthebuildor
+Ace Play Pony
+Combustable
+PurpleElixir
+vamp
+Doggo
+Hunterturtle
+wehaxon
+Dididadadodo
+GameSportGuy
+[Production Baby]
+Mini Nungus
+[Special Thanks]
+Amalie Kae
+Theresa Valbæk
+Esben Kjær Ravn
+Søren Lass
+Rasmus Pilgaard
+Sille Sterll
+Thorbjørn Ingemann Lervig
+Linnea Sebastian Ejersbo
+Julie Bjørnskov
+Simon Juhl
+Iben Tryel
+Daniel Hansen
+Olle Wedenmark
+[Awesome Content Creators]
+Idle Cub
+Real Civil Engineer
+ImCade
+Chiblee
+Markiplier
+#Tools
+#Made with Unity Engine
+#Zapsplat

@@ -1,0 +1,8 @@
+ACS@AddressablesContentState?IdÇKhttp://schemas.datacontract.org/2004/07/UnityEditor.AddressableAssets.Build	i)http://www.w3.org/2001/XMLSchema-instance	z3http://schemas.microsoft.com/2003/10/Serialization/@cachedBundles?Idà?Sizeà@CachedBundleState?Idà@bundleFileId?Idàòî{UnityEngine.AddressableAssets.Addressables.RuntimePath}/StandaloneWindows64/localization-locales_assets_all_228c1454663ae1bf14cf79348dcf5b3a.bundle@data.typeòa:AssetBundleRequestOptions?Idà	aXhttp://schemas.datacontract.org/2004/07/UnityEngine.ResourceManagement.ResourceProviders^AssetLoadModeôRequestedAssetAndDependencies^
+BundleName?Idàô ec6bd45942ea8518d9b6d82bf6b9f933^
+BundleSizeã^ChunkedTransferÖ^"ClearOtherCachedVersionsWhenLoadedÖ^Crcç–É]^Hash?Idà^RedirectLimitâˇ^
+RetryCountÅ^TimeoutÅ^UseCrcForCachedBundleÖ^!UseUnityWebRequestForLocalBundlesÖ@CachedBundleState?Idà@bundleFileId?Idà	ò°{UnityEngine.AddressableAssets.Addressables.RuntimePath}/StandaloneWindows64/b276a0facf6847ef6461cfb1e447a554_monoscripts_487dff6949b93f44ff1a35fac2ba5641.bundle@data.typeòa:AssetBundleRequestOptions?Idà
+	aXhttp://schemas.datacontract.org/2004/07/UnityEngine.ResourceManagement.ResourceProviders^AssetLoadModeôRequestedAssetAndDependencies^
+BundleName?Idàô,b276a0facf6847ef6461cfb1e447a554_monoscripts^
+BundleSizeã:^ChunkedTransferÖ^"ClearOtherCachedVersionsWhenLoadedÖ^Crcç£ä¨=^Hash?Idàô 487dff6949b93f44ff1a35fac2ba5641^RedirectLimitâˇ^
+RetryCountÅ^TimeoutÅ^UseCrcForCachedBundleá^!UseUnityWebRequestForLocalBundlesÖ@cachedInfos?Idà?SizeÄ@editorVersion?Idàô6000.0.83f1@playerVersion?Idàô1.0@remoteCatalogLoadPath?Refà.nilÜ

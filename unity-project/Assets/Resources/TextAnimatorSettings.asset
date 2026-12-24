@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -794775799, guid: 9696977d5f178508710155176f9a7102, type: 3}
+  m_Name: TextAnimatorSettings
+  m_EditorClassIdentifier:
+  behaviors:
+    defaultDatabase: {fileID: 11400000, guid: 6708f9c51e9a5e7479f357999424c7f6, type: 2}
+    enabled: 1
+    openingSymbol: 60
+    closingSymbol: 62
+  appearances:
+    defaultDatabase: {fileID: 11400000, guid: 6b0330d490c4e144899a45a9c9fc341e, type: 2}
+    enabled: 1
+    openingSymbol: 123
+    closingSymbol: 125
+  actions:
+    defaultDatabase: {fileID: 11400000, guid: bd07bd53e770c724298e4a334142080a, type: 2}
+    enabled: 1
+    openingSymbol: 60
+    closingSymbol: 62
+  disappearancesMiddleSymbol: 35
+  defaultStyleSheet: {fileID: 11400000, guid: 0b26951f354c67143b356c126def6f31, type: 2}
+  controlTags:
+    disableTypewriter: notype

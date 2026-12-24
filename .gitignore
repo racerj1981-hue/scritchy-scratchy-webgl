@@ -1,17 +1,11 @@
-# Game assets and binaries are not stored here
-*.dll
-*.exe
-*.wasm
-*.data
-*.bundle
-*.unity
-*.prefab
-*.asset
-*.png
-*.jpg
-*.log
+# Unity build caches and local files
 Library/
-Build/
+Temp/
+Logs/
+obj/
+UserSettings/
 Builds/
-StreamingAssets/
 node_modules/
+*.log
+.DS_Store
+Thumbs.db
