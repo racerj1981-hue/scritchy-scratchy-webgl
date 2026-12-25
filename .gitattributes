@@ -13,3 +13,4 @@
 *.dll binary filter=lfs diff=lfs merge=lfs -text
 *.resS binary filter=lfs diff=lfs merge=lfs -text
 *.unitypackage binary filter=lfs diff=lfs merge=lfs -text
+*.br binary filter=lfs diff=lfs merge=lfs -text

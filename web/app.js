@@ -140,11 +140,33 @@
     document.addEventListener("fullscreenerror", fullscreenUnavailable);
   }
 
+  // ---------- Scene change loading cover ----------
+  // The game calls these through the WebGL plugin while it fades out before a scene load.
+  // The cover uses only opacity and transform changes, so it keeps animating on the
+  // compositor while the game blocks the page main thread to load the next scene.
+  var sceneLoader = document.getElementById("sceneLoader");
+
+  window.__ssSceneLoaderShow = function (delaySeconds) {
+    if (!sceneLoader) return;
+    var delay = Number(delaySeconds);
+    if (!(delay > 0)) delay = 0;
+    sceneLoader.style.setProperty("--ss-delay", delay + "s");
+    sceneLoader.classList.add("is-on");
+    sceneLoader.setAttribute("aria-hidden", "false");
+  };
+
+  window.__ssSceneLoaderHide = function () {
+    if (!sceneLoader) return;
+    sceneLoader.style.setProperty("--ss-delay", "0s");
+    sceneLoader.classList.remove("is-on");
+    sceneLoader.setAttribute("aria-hidden", "true");
+  };
+
   // ---------- Unity ----------
   var buildUrl = "Build";
   var baseName = "Scritchy Scratchy";
   var enc = encodeURIComponent;
-  var cacheBust = "?v=30";
+  var cacheBust = "?v=33";
   var loaderUrl = buildUrl + "/" + enc(baseName) + ".loader.js" + cacheBust;
   var config = {
     arguments: [],

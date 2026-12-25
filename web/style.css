@@ -205,6 +205,60 @@ button { font: inherit; }
   .rotate-hint { display: none; }
 }
 
+/* ---------- Scene change loading cover ---------- */
+#sceneLoader {
+  position: absolute;
+  inset: 0;
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(66, 91, 41, .45), transparent 62%),
+    #0a0e08;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease 0s;
+  will-change: opacity;
+}
+
+#sceneLoader.is-on {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity .18s ease var(--ss-delay, 0s);
+}
+
+.scene-load-logo {
+  display: block;
+  width: min(48vw, 294px);
+  height: auto;
+  opacity: .95;
+}
+
+.scene-load-spinner {
+  width: 46px;
+  height: 46px;
+  border: 4px solid rgba(247, 240, 223, .18);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: ssSpin .9s linear infinite;
+  will-change: transform;
+}
+
+.scene-load-text {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+@keyframes ssSpin {
+  to { transform: rotate(360deg); }
+}
+
 /* ---------- Loading screen ---------- */
 #loading {
   position: absolute;

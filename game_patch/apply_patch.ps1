@@ -22,6 +22,7 @@ $cscArgs = @(
   "-r:$mb\lib\mono\4.5\Facades\netstandard.dll",
   "-r:$pristine",
   "-r:$um\UnityEngine.CoreModule.dll",
+  "-r:$um\UnityEngine.AudioModule.dll",
   "-r:$um\UnityEngine.UIModule.dll",
   "-r:$um\UnityEngine.Physics2DModule.dll",
   "-r:$scriptAsm\Unity.InputSystem.dll",

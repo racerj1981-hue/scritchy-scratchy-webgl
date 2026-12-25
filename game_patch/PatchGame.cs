@@ -693,6 +693,38 @@ class PatchGame
         Console.WriteLine("Patched ChallengeUnlockCondition.TryParse -> Patches.ChallengeUnlockTryParse");
     }
 
+    // The recovered TryParseValuedEntry<T> calls __Rewind.Reference<string>(text.Length).Equals(null),
+    // which always calls Equals on null and throws NullReferenceException for every challenge rule/reward.
+    // Replace that check with String.IsNullOrEmpty(text).
+    static void FixChallengeTryParseValuedEntry(AssemblyDefinition asm)
+    {
+        TypeDefinition t = asm.MainModule.GetType("ChallengeData");
+        MethodDefinition m = t != null ? t.Methods.FirstOrDefault(x => x.Name == "TryParseValuedEntry") : null;
+        if (m == null || !m.HasBody) { Console.WriteLine("ERROR: ChallengeData.TryParseValuedEntry not found"); return; }
+        Instruction i37 = FindIns(m, 0x0037);
+        Instruction i38 = FindIns(m, 0x0038);
+        Instruction i3d = FindIns(m, 0x003d);
+        Instruction i3e = FindIns(m, 0x003e);
+        Instruction i43 = FindIns(m, 0x0043);
+        Instruction i44 = FindIns(m, 0x0044);
+        if (i37 == null || i38 == null || i3d == null || i3e == null || i43 == null || i44 == null
+            || i38.OpCode != OpCodes.Callvirt || i3e.OpCode != OpCodes.Call || i44.OpCode != OpCodes.Callvirt)
+        {
+            Console.WriteLine("ERROR: ChallengeData.TryParseValuedEntry unexpected IL layout");
+            return;
+        }
+        MethodReference isNullOrEmpty = new MethodReference("IsNullOrEmpty", asm.MainModule.TypeSystem.Boolean, asm.MainModule.TypeSystem.String);
+        isNullOrEmpty.HasThis = false;
+        isNullOrEmpty.Parameters.Add(new ParameterDefinition(asm.MainModule.TypeSystem.String));
+        i38.OpCode = OpCodes.Call;
+        i38.Operand = isNullOrEmpty;
+        i3d.OpCode = OpCodes.Nop; i3d.Operand = null;
+        i3e.OpCode = OpCodes.Nop; i3e.Operand = null;
+        i43.OpCode = OpCodes.Nop; i43.Operand = null;
+        i44.OpCode = OpCodes.Nop; i44.Operand = null;
+        Console.WriteLine("Patched ChallengeData.TryParseValuedEntry null/empty check");
+    }
+
     static void FixCursorManagerStart(AssemblyDefinition asm)
     {
         TypeDefinition t = asm.MainModule.GetType("CursorManager");
@@ -972,6 +1004,69 @@ class PatchGame
         Console.WriteLine("Patched ItemSpawner.Create launch speed -> cos(angle)");
     }
 
+    // WebGL: PlayScheduled starts music loops far too early, so intro and loop tracks overlap.
+    // Replace MusicPlayer.StartMusic with a helper that starts the loop when the intro ends.
+    static void FixMusicPlayer(AssemblyDefinition asm, AssemblyDefinition patchesAsm)
+    {
+        TypeDefinition t = asm.MainModule.GetType("MusicPlayer");
+        MethodDefinition m = t != null ? t.Methods.FirstOrDefault(x => x.Name == "StartMusic" && x.Parameters.Count == 1) : null;
+        TypeDefinition pt = patchesAsm.MainModule.GetType("Patches");
+        MethodDefinition def = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "StartMusicFixed") : null;
+        if (m == null || !m.HasBody || def == null) { Console.WriteLine("ERROR: MusicPlayer.StartMusic patch target missing"); return; }
+        ClearBody(m);
+        m.Body.InitLocals = false;
+        ILProcessor il = m.Body.GetILProcessor();
+        il.Emit(OpCodes.Ldarg_0);
+        il.Emit(OpCodes.Ldarg_1);
+        il.Emit(OpCodes.Call, ImportHelper(asm, def));
+        il.Emit(OpCodes.Ret);
+        Console.WriteLine("Patched MusicPlayer.StartMusic -> Patches.StartMusicFixed");
+        // MusicManager.StartMusic builds the MusicPlayer coroutine itself, so it needs the hook too.
+        TypeDefinition mm = asm.MainModule.GetType("MusicManager");
+        MethodDefinition mgrStart = mm != null ? mm.Methods.FirstOrDefault(x => x.Name == "StartMusic" && x.Parameters.Count == 2) : null;
+        MethodDefinition mgrDef = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "StartMusicManager") : null;
+        if (mgrStart == null || !mgrStart.HasBody || mgrDef == null) { Console.WriteLine("ERROR: MusicManager.StartMusic patch target missing"); return; }
+        ClearBody(mgrStart);
+        mgrStart.Body.InitLocals = false;
+        ILProcessor il2 = mgrStart.Body.GetILProcessor();
+        il2.Emit(OpCodes.Ldarg_0);
+        il2.Emit(OpCodes.Ldarg_1);
+        il2.Emit(OpCodes.Ldarg_2);
+        il2.Emit(OpCodes.Call, ImportHelper(asm, mgrDef));
+        il2.Emit(OpCodes.Ret);
+        Console.WriteLine("Patched MusicManager.StartMusic -> Patches.StartMusicManager");
+    }
+
+    // Tell the web page when a scene transition starts and when the new scene has loaded, so the
+    // page can show an animated loading cover while the synchronous WebGL scene load blocks.
+    static void FixSceneTransition(AssemblyDefinition asm, AssemblyDefinition patchesAsm)
+    {
+        TypeDefinition pt = patchesAsm.MainModule.GetType("Patches");
+        TypeDefinition t = asm.MainModule.GetType("SceneTransitionManager");
+        MethodDefinition load = t != null ? t.Methods.FirstOrDefault(x => x.Name == "LoadScene") : null;
+        MethodDefinition prep = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "PrepareSceneLoader") : null;
+        if (load == null || !load.HasBody || prep == null) { Console.WriteLine("ERROR: SceneTransitionManager.LoadScene patch target missing"); }
+        else
+        {
+            ILProcessor il = load.Body.GetILProcessor();
+            Instruction first = load.Body.Instructions[0];
+            il.InsertBefore(first, il.Create(OpCodes.Ldarg_0));
+            il.InsertBefore(first, il.Create(OpCodes.Call, ImportHelper(asm, prep)));
+            Console.WriteLine("Patched SceneTransitionManager.LoadScene -> Patches.PrepareSceneLoader");
+        }
+        MethodDefinition end = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "EndSceneLoader") : null;
+        MethodDefinition loaded = t != null ? t.Methods.FirstOrDefault(x => x.Name == "OnSceneLoaded") : null;
+        if (loaded == null || !loaded.HasBody || end == null) { Console.WriteLine("ERROR: SceneTransitionManager.OnSceneLoaded patch target missing"); }
+        else
+        {
+            ILProcessor il = loaded.Body.GetILProcessor();
+            Instruction first = loaded.Body.Instructions[0];
+            il.InsertBefore(first, il.Create(OpCodes.Ldarg_0));
+            il.InsertBefore(first, il.Create(OpCodes.Call, ImportHelper(asm, end)));
+            Console.WriteLine("Patched SceneTransitionManager.OnSceneLoaded -> Patches.EndSceneLoader");
+        }
+    }
+
     static void PatchCompletedTask(AssemblyDefinition asm, MethodReference completedTaskRef)
     {
         TypeDefinition t = asm.MainModule.GetType("UnityServicesBootstrapper");
@@ -1036,6 +1131,7 @@ class PatchGame
             PatchReplaceStorageNewObj(asm, "SaveManager", "DeleteSaveOnDisk", "FileSystemSaveStorage", "WebSaveStorage");
             FixAllVector2Bits(asm);
             FixChallengeUnlockTryParse(asm, patchesAsm);
+            FixChallengeTryParseValuedEntry(asm);
             FixCursorManagerStart(asm);
             FixShopPanelLevelLabel(asm, patchesAsm);
             FixPrestigeWarningActive(asm, patchesAsm);
@@ -1049,6 +1145,8 @@ class PatchGame
             PatchNoOp(asm, "ProgressionManager", "UpdateProgressionBar");
             PatchNoOp(asm, "ItemSpawner", "SpawnScratchParticle");
             FixCheckGenerateCustomTicket(asm, patchesAsm);
+            FixMusicPlayer(asm, patchesAsm);
+            FixSceneTransition(asm, patchesAsm);
             PatchCompletedTask(asm, completedRef);
             asm.Write(tempOut);
         }

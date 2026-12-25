@@ -1,6 +1,8 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
@@ -707,5 +709,244 @@ public static class Patches
             SetField(self, "_virtualCursorPosition", ((Pointer)device).position.ReadValue());
             SetField(self, "_lastPointerActivity", Time.unscaledTime);
         }
+    }
+
+    // Replacement for MusicManager.StartMusic(MusicType, float). Same order as the original:
+    // optional start delay, challenge music override, "Started music" log, then the fixed start.
+    // (MusicManager builds the MusicPlayer coroutine itself, so patching MusicPlayer.StartMusic
+    // alone does nothing.)
+    public static void StartMusicManager(MusicManager self, MusicType type, float startDelay)
+    {
+        try
+        {
+            if (self == null) return;
+            if (startDelay > 0f)
+            {
+                self.StartCoroutine(DoStartMusicWithDelay(self, type, startDelay));
+                return;
+            }
+            MusicType t = type;
+            if (type == MusicType.DayJob || type == MusicType.FinalChance || type == MusicType.Catalog1 || type == MusicType.Catalog2 || type == MusicType.Catalog3 || type == MusicType.Catalog4)
+            {
+                try
+                {
+                    if (ChallengeManager.Current != null)
+                    {
+                        MusicType? ov = ChallengeRules.MusicOverride;
+                        if (ov.HasValue) t = ov.Value;
+                    }
+                }
+                catch (Exception) { }
+            }
+            MusicPlayer mp = GetField(self, "musicPlayer") as MusicPlayer;
+            if (mp == null) return;
+            Debug.Log("Started music: " + t.ToString());
+            StartMusicFixed(mp, t);
+        }
+        catch (Exception) { }
+    }
+
+    private static IEnumerator DoStartMusicWithDelay(MusicManager self, MusicType type, float startDelay)
+    {
+        yield return new WaitForSecondsRealtime(startDelay);
+        StartMusicManager(self, type, 0f);
+    }
+
+    // WebGL music fix. The original code read AudioClip.samples / frequency and called
+    // AudioSource.PlayScheduled(start + length). On WebGL the clip data loads asynchronously and
+    // the long loop clips take about 1 s to decode, so the loop started right after the intro
+    // began and both tracks played together (the theme sounded doubled). Now the intro plays,
+    // the loop clip is preloaded with LoadAudioData(), and the loop starts with Play() when the
+    // intro has finished. AudioClip.samples / frequency stay 0 on WebGL until the clip is loaded
+    // and Time.unscaledTime does not track real time, so the wait uses realtimeSinceStartup. If
+    // the track changes or stops during the intro, the wait is cancelled.
+    public static void StartMusicFixed(MusicPlayer self, MusicType type)
+    {
+        try
+        {
+            if (self == null) return;
+            try { SS_HideLoader(); } catch (Exception) { }
+            object current = GetField(self, "currentMusic");
+            if (current != null)
+            {
+                object curType = GetField(current, "type");
+                object faded = GetField(self, "fadedOut");
+                bool isFadedOut = faded is bool && (bool)faded;
+                if (curType != null && type.Equals(curType) && !isFadedOut) return;
+            }
+            object dict = GetField(self, "musicDict");
+            object track = null;
+            if (dict != null)
+            {
+                MethodInfo tryGet = dict.GetType().GetMethod("TryGetValue", Inst);
+                if (tryGet != null)
+                {
+                    object[] args = new object[] { type, null };
+                    object found = tryGet.Invoke(dict, args);
+                    if (found is bool && (bool)found) track = args[1];
+                }
+            }
+            if (track == null)
+            {
+                Debug.LogError("No music found for type: " + type);
+                return;
+            }
+            SetField(self, "lastMusic", current);
+            SetField(self, "currentMusic", track);
+            SetField(self, "fadedOut", false);
+            self.StartCoroutine(DoStartMusicFixed(self, track));
+        }
+        catch (Exception) { }
+    }
+
+    private static IEnumerator DoStartMusicFixed(MusicPlayer self, object track)
+    {
+        if (self == null || track == null) yield break;
+        object fading = GetProp(self, "IsFading");
+        while (fading is bool && (bool)fading)
+        {
+            yield return null;
+            fading = GetProp(self, "IsFading");
+        }
+        if (!IsMusicCurrent(self, track)) yield break;
+        if (GetField(self, "lastMusic") != null)
+        {
+            float fadeTime = 0.2f;
+            object tf = GetField(self, "transitionFadeOutDuration");
+            if (tf is float) fadeTime = (float)tf;
+            MethodInfo fadeMethod = typeof(MusicPlayer).GetMethod("FadeVolume", Inst);
+            if (fadeMethod != null)
+            {
+                IEnumerator fade = fadeMethod.Invoke(self, new object[] { false, fadeTime }) as IEnumerator;
+                if (fade != null) yield return fade;
+            }
+        }
+        if (!IsMusicCurrent(self, track)) yield break;
+        AudioSource introSource = GetField(self, "introSource") as AudioSource;
+        AudioSource musicSource = GetField(self, "musicSource") as AudioSource;
+        AudioClip intro = GetField(track, "intro") as AudioClip;
+        AudioClip loop = GetField(track, "loop") as AudioClip;
+        if (introSource == null || musicSource == null) yield break;
+        introSource.Stop();
+        musicSource.Stop();
+        introSource.loop = false;
+        musicSource.loop = true;
+        musicSource.volume = 1f;
+        if (intro != null)
+        {
+            introSource.volume = 1f;
+            introSource.clip = intro;
+            introSource.Play();
+            if (loop == null) yield break;
+            float startedAt = Time.realtimeSinceStartup;
+            musicSource.clip = loop;
+            // WebGL decodes an audio clip's data when it is first needed; the long loop clips
+            // take about 1 s to decode, and AudioSource.Play() on an unloaded clip starts late.
+            // Start loading the loop clip now so Play() starts at once when the intro ends.
+            try { loop.LoadAudioData(); } catch (Exception) { }
+            // WebGL loads clip data asynchronously: samples and frequency are 0 until the clip
+            // is ready. Poll until the length is known.
+            while (Time.realtimeSinceStartup - startedAt < 0.2f)
+            {
+                if (!IsMusicCurrent(self, track)) yield break;
+                yield return null;
+            }
+            int samples = 0;
+            int frequency = 0;
+            while (true)
+            {
+                if (!IsMusicCurrent(self, track)) yield break;
+                samples = intro.samples;
+                frequency = intro.frequency;
+                if ((samples > 0 && frequency > 0) || Time.realtimeSinceStartup - startedAt > 2.5f) break;
+                float w0 = Time.realtimeSinceStartup;
+                while (Time.realtimeSinceStartup - w0 < 0.05f)
+                {
+                    if (!IsMusicCurrent(self, track)) yield break;
+                    yield return null;
+                }
+            }
+            float introLength = 0f;
+            if (samples > 0 && frequency > 0) introLength = (float)((double)samples / (double)frequency);
+            else if (intro.length > 0f) introLength = intro.length;
+            // On WebGL the intro source starts about 0.12 s after Play() (the game's own start
+            // latency), while the preloaded loop clip starts in the same frame as Play(). Add a
+            // little time so the loop starts at the end of the intro and not before it.
+            float wait = introLength > 0f ? introLength + 0.09f : 0f;
+            // WebGL: AudioSource.time, isPlaying and Time.unscaledTime do not track real time
+            // reliably, so use realtimeSinceStartup for the wait.
+            while (Time.realtimeSinceStartup - startedAt < wait)
+            {
+                if (!IsMusicCurrent(self, track)) yield break;
+                yield return null;
+            }
+            if (!IsMusicCurrent(self, track)) yield break;
+            musicSource.volume = 1f;
+            musicSource.Play();
+        }
+        else
+        {
+            introSource.volume = 0f;
+            if (loop == null) yield break;
+            musicSource.clip = loop;
+            musicSource.Play();
+        }
+    }
+
+    // The track must still be the current one (not switched or stopped) before we touch the sources.
+    private static bool IsMusicCurrent(MusicPlayer self, object track)
+    {
+        object cur = GetField(self, "currentMusic");
+        if (cur == null || track == null || !object.Equals(cur, track)) return false;
+        object faded = GetField(self, "fadedOut");
+        if (faded is bool && (bool)faded) return false;
+        return true;
+    }
+
+    [DllImport("__Internal")] private static extern void SS_ShowLoader(float delaySeconds);
+    [DllImport("__Internal")] private static extern void SS_HideLoader();
+
+    // WebGL scene loads block the main thread for about 3 s. Ask the page to show its animated
+    // loading cover just before the in-game fade finishes, so the wait looks smooth, and hide
+    // the cover when the new scene has loaded.
+    public static void PrepareSceneLoader(SceneTransitionManager self)
+    {
+        try
+        {
+            float duration = 1f;
+            if (self != null)
+            {
+                FieldInfo f = typeof(SceneTransitionManager).GetField("duration", Inst);
+                if (f != null)
+                {
+                    object v = f.GetValue(self);
+                    if (v is float) duration = (float)v;
+                }
+            }
+            float delay = duration - 0.25f;
+            if (delay < 0f) delay = 0f;
+            SS_ShowLoader(delay);
+        }
+        catch (Exception) { }
+    }
+
+    public static void EndSceneLoader(SceneTransitionManager self)
+    {
+        try
+        {
+            if (self != null) { self.StartCoroutine(DoEndSceneLoader()); return; }
+            SS_HideLoader();
+        }
+        catch (Exception) { try { SS_HideLoader(); } catch (Exception) { } }
+    }
+
+    // OnSceneLoaded fires while the synchronous WebGL scene load still blocks the main thread.
+    // Wait for a few frames of the new scene, then hide the page loading cover.
+    private static IEnumerator DoEndSceneLoader()
+    {
+        for (int i = 0; i < 4; i++) yield return null;
+        float t0 = Time.unscaledTime;
+        while (Time.unscaledTime - t0 < 0.15f) yield return null;
+        try { SS_HideLoader(); } catch (Exception) { }
     }
 }

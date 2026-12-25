@@ -49,10 +49,19 @@ Bun.serve({
       return new Response("Forbidden", { status: 403 });
     }
 
-    const file = Bun.file(path);
-    if (!(await file.exists())) {
+    const original = Bun.file(path);
+    if (!(await original.exists())) {
       return new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
     }
+
+    // Serve a precompressed Brotli sidecar (<file>.br) when the client accepts br.
+    // Unity's loader sees the decoded bytes transparently. The sidecars are built with
+    // quality 11 and cover the wasm, data and framework.js files in Build/.
+    const acceptsBr = /(^|,)\s*br\s*(;|,|$)/i.test(req.headers.get("accept-encoding") || "");
+    const sidecar = Bun.file(path + ".br");
+    const hasSidecar = !path.toLowerCase().endsWith(".br") && (await sidecar.exists());
+    const useBr = acceptsBr && hasSidecar;
+    const file = useBr ? sidecar : original;
 
     const ext = extname(path).toLowerCase();
     const headers: Record<string, string> = {
@@ -60,6 +69,8 @@ Bun.serve({
       "Content-Length": String(file.size),
       "X-Content-Type-Options": "nosniff",
     };
+    if (hasSidecar) headers["Vary"] = "Accept-Encoding";
+    if (useBr) headers["Content-Encoding"] = "br";
 
     const relLower = rel.replace(/\\/g, "/").toLowerCase();
     const isCatalogFile =

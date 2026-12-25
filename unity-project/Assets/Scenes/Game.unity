@@ -38244,7 +38244,6 @@ Transform:
   - {fileID: 2066}
   - {fileID: 5408}
   - {fileID: 2048}
-  - {fileID: 990002}
   m_Father: {fileID: 2054}
   m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
 --- !u!4 &2066
@@ -207494,8 +207493,8 @@ MonoBehaviour:
     m_TableReference:
       m_TableCollectionName: GUID:8f4d7235ab4f5644981ae2170cfd4813
     m_TableEntryReference:
-      m_KeyId: 17826751185854464
-      m_Key: Not available in demo
+      m_KeyId: 109033756034244608
+      m_Key: Available in full game
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
@@ -228665,16 +228664,16 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   bgFadeDuration: 1
-  ticketSpawnPosY: 5
+  ticketSpawnPosY: 3
   ticketMoveDuration: 1
-  cameraZoomSize: 1
-  ticketMoveInEase: 6
+  cameraZoomSize: 1.2
+  ticketMoveInEase: 7
   ticketMoveOutEase: 5
   superJackpotBG: {fileID: 2267}
-  mainCanvasGroup: {fileID: 5780}
+  mainCanvasGroup: {fileID: 5765}
   drumRollAudioSource: {fileID: 2174}
-  defaultDrumRoll: {fileID: 8300000, guid: 5f93f97f64cd0c24993f04604512639e, type: 3}
-  deepDrumRoll: {fileID: 8300000, guid: 0240c39df12eb024eb77a7aece301d14, type: 3}
+  defaultDrumRoll: {fileID: 8300000, guid: d29914f37b4f2e845a7e52c9b9cced35, type: 3}
+  deepDrumRoll: {fileID: 8300000, guid: 962f73bb60e16fe409803c8eb26b9705, type: 3}
   superJackpotPopup: {fileID: 7749}
   superJackpotPopupCountLabel: {fileID: 5903}
   superJackpotPopupJPIcon: {fileID: 8873}
@@ -237475,7 +237474,7 @@ MonoBehaviour:
   progressionBar: {fileID: 6732}
   progressionBarLabel: {fileID: 6189}
   textSpacing: 4
-  upgradeShop: {fileID: 180}
+  upgradeShop: {fileID: 451}
   unlockedItemString:
     m_TableReference:
       m_TableCollectionName: GUID:8f4d7235ab4f5644981ae2170cfd4813
@@ -239021,7 +239020,7 @@ MonoBehaviour:
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
-  buttonDisabledColor: {r: 0.62, g: 0.62, b: 0.62, a: 1}
+  buttonDisabledColor: {r: 0.40784314, g: 0.40784314, b: 0.40784314, a: 1}
   labelBounceScale: 0.2
   labelBounceDuration: 0.4
 --- !u!114 &8257
@@ -241465,18 +241464,18 @@ MonoBehaviour:
   m_Script: {fileID: -781635388, guid: b44e8e0fd3817104c9e8289429cebf0a, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  deathSoundDelay: 0.4
-  phoneRingingDelay: 3
-  pickupPhoneDelay: 3
+  deathSoundDelay: 0.2
+  phoneRingingDelay: 1.5
+  pickupPhoneDelay: 4
   whiteScreenFadeDuration: 1
   vignette: {fileID: 8720}
   whiteScreen: {fileID: 8945}
-  prestigePanelButton: {fileID: 500}
-  prestigeButton: {fileID: 8551}
+  prestigePanelButton: {fileID: 1932}
+  prestigeButton: {fileID: 6372}
   prestigeWarningPopup: {fileID: 7413}
   prestigeCurrencyMult: 5
   demoCompletePopup: {fileID: 7873}
-  prestigeButtonLabel: {fileID: 5858}
+  prestigeButtonLabel: {fileID: 6234}
   prestigeButtonString:
     m_TableReference:
       m_TableCollectionName: GUID:8f4d7235ab4f5644981ae2170cfd4813
@@ -241486,7 +241485,7 @@ MonoBehaviour:
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
-  prestigeMusicDelayOnDeath: 1
+  prestigeMusicDelayOnDeath: 2
 --- !u!114 &8355
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -254881,8 +254880,8 @@ MonoBehaviour:
     m_TableReference:
       m_TableCollectionName: GUID:8f4d7235ab4f5644981ae2170cfd4813
     m_TableEntryReference:
-      m_KeyId: 17826751185854464
-      m_Key: Not available in demo
+      m_KeyId: 109033756034244608
+      m_Key: Available in full game
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
@@ -260648,15 +260647,33 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   horizon: {fileID: 2272}
   backgroundShake: {fileID: 537}
-  objectsToDisable: []
+  objectsToDisable:
+  - {fileID: 3}
+  - {fileID: 1606}
+  - {fileID: 172}
+  - {fileID: 1}
+  - {fileID: 2}
   scratchingSlots:
+  - {fileID: 6548}
   - {fileID: 8334}
   - {fileID: 9127}
-  - {fileID: 6548}
+  - {fileID: 7315}
+  - {fileID: 7600}
+  - {fileID: 8484}
   cursorIcons:
-  - {fileID: 21300000, guid: dffe32dfafbce2249878371dd506025d, type: 2}
+  - {fileID: 21300000, guid: e50cf18f06a3a5441b9515d5a82367d6, type: 2}
+  - {fileID: 21300000, guid: ee9c3df5993dd4a48bc492ccfd97f6d3, type: 2}
+  - {fileID: 21300000, guid: d49eb759e1de4094d96c8c920b79bb6a, type: 2}
+  - {fileID: 21300000, guid: 79d08e7e04eabfd45aec40e62e645789, type: 2}
+  - {fileID: 21300000, guid: 0a8c7c91712e5fd43b2b1249ff56ed3c, type: 2}
+  - {fileID: 21300000, guid: 99157aca5dc257a4fb7b5e8fc86ecacf, type: 2}
   cursorIconsPressed:
-  - {fileID: 21300000, guid: c48190252247b4c49a6f8c00014d4bb1, type: 2}
+  - {fileID: 21300000, guid: 922004a2e57709348b5380f6c6cdff51, type: 2}
+  - {fileID: 21300000, guid: 25de7888d1c12e24083d5432df475f89, type: 2}
+  - {fileID: 21300000, guid: 494bba7d9274d02468d9a04ed508d559, type: 2}
+  - {fileID: 21300000, guid: 8ec15f7cc6bf4ff4882a32b7254b9116, type: 2}
+  - {fileID: 21300000, guid: 47cb8b80f90904845a7271579346705f, type: 2}
+  - {fileID: 21300000, guid: 9ad9ce432cd3a0442b3ad36487f65b2e, type: 2}
   winPopup: {fileID: 7928}
   winString:
     m_TableReference:
@@ -260667,19 +260684,26 @@ MonoBehaviour:
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
-  finalChanceBaked: {fileID: 990001}
+  finalChanceBaked: {fileID: 778}
   finalCredits: {fileID: 8932}
   creditsScroller: {fileID: 6907}
   horizonFadeStartScratchRatio: 0.42
   enableNextSlotDelay: 1
-  startCreditsDelay: 2
+  startCreditsDelay: 3
   horizonMinAlphaBeforeFullyScratched: 0.2
   horizonFinalFadeDuration: 0.2
-  finalChanceWinChances: []
+  finalChanceWinChances:
+  - 0.2
+  - 0.5
+  - 1
+  - 2
+  - 4
+  - 6
+  - 10
   finalCanvasGroup: {fileID: 5769}
   finalTimeLabel: {fileID: 6310}
-  finalTimeLabelAllJackpotsColor: {r: 1, g: 0.78431374, b: 0, a: 1}
-  finalTimeLabelAllSuperJackpotsColor: {r: 1, g: 0.35, b: 0.85, a: 1}
+  finalTimeLabelAllJackpotsColor: {r: 0.99607843, g: 0.78039217, b: 0.043137256, a: 1}
+  finalTimeLabelAllSuperJackpotsColor: {r: 0.043137256, g: 0.9882353, b: 0.99607843, a: 1}
   prestigeButton: {fileID: 8551}
   mainMenuButton: {fileID: 7994}
   youveEarnedString:
@@ -260702,19 +260726,19 @@ MonoBehaviour:
     m_WaitForCompletion: 0
     m_LocalVariables: []
   finalBlackBackground: {fileID: 1889}
-  scratchParticles: {fileID: 2208}
+  scratchParticles: {fileID: 2207}
   shockwaveParticles: {fileID: 2206}
   shakingObjects:
   - {fileID: 8276}
   - {fileID: 8868}
   beachEnding: {fileID: 7960}
   beachSlots:
-  - {fileID: 7315}
-  - {fileID: 7600}
-  - {fileID: 8484}
-  - {fileID: 8282}
-  - {fileID: 8531}
+  - {fileID: 6548}
+  - {fileID: 8334}
+  - {fileID: 9127}
   - {fileID: 6594}
+  - {fileID: 8531}
+  - {fileID: 8282}
   secondEnding: {fileID: 6818}
 --- !u!114 &9140
 MonoBehaviour:
@@ -260744,35 +260768,3 @@ MonoBehaviour:
   upgradesList: {fileID: 8655}
   minShown: 0.6
   gap: 12
-
---- !u!1 &990001
-GameObject:
-  serializedVersion: 6
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Component:
-  - component: {fileID: 990002}
-  m_Layer: 0
-  m_Name: Final Chance Baked
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &990002
-Transform:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 990001}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2065}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
