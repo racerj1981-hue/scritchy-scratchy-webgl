@@ -13,6 +13,7 @@ This repository contains game assets, scenes, binaries and the game assembly. Al
 - `scripts/` — Bun/TypeScript and Python tools used on the scene and asset files:
   - `fix_scenes.ts`, `fix_scenes2.ts`, `fix_scenes3.ts`, `fix_scenes4.ts` — restore lost serialized fields in scenes and prefabs.
   - `fix_scenes5.ts` — remove the components that hid the main menu logo (`LocalizeSpriteEvent` on the main menu logo and the pause logo object). Supports `--check`.
+  - `fix_scenes6.ts` — replace guessed serialized fields with values recovered from the desktop build (`EndingManager`, `SuperJackpotManager`, `TheMachine`, `ChallengeInfoPanel`, `PrestigeManager`, `ProgressionManager`) and drop the temporary `finalChanceBaked` placeholder. Supports `--check`.
   - `fix_sprite_imports.ts` — change PNG texture type from Sprite to Default when a matching extracted Sprite `.asset` exists, so `Resources.LoadAll<Sprite>` gets no duplicate names. Supports `--check`.
   - `extract_loc_data.py` — extract all 17 locale tables from the desktop game's Addressables bundles into `Assets/Resources/full_localization.txt`.
   - `hollowall2.ts` — scan scenes/prefabs for hollow components.
@@ -22,7 +23,7 @@ Large binary files (`.wasm`, `.data`, `.br`, `.bundle`, images, audio, fonts, `.
 ## Build notes
 
 1. Run `game_patch/apply_patch.ps1` against the Unity project to produce the patched `Assets/Plugins/ScritchyGame.dll` and `ScritchyPatches.dll`.
-2. Run `scripts/fix_scenes4.ts`, `scripts/fix_scenes5.ts` and `scripts/fix_sprite_imports.ts` on the project copy (the earlier `fix_scenes*.ts` scripts were already applied). `scripts/extract_loc_data.py` generates `Assets/Resources/full_localization.txt` from the desktop bundles.
+2. Run `scripts/fix_scenes4.ts`, `scripts/fix_scenes5.ts`, `scripts/fix_scenes6.ts` and `scripts/fix_sprite_imports.ts` on the project copy (the earlier `fix_scenes*.ts` scripts were already applied). `scripts/extract_loc_data.py` generates `Assets/Resources/full_localization.txt` from the desktop bundles.
 3. Build Addressables for WebGL with `BuildAddressablesWebGL.Build`, then the player with `BuildWebGL.Build` (Unity 6000.0.83f1). Unset `NODE_OPTIONS` for the Unity process if an old Emscripten Node version fails on `??` syntax.
 4. Copy `Builds/WebGL/Build/WebGL.*` to `web/Build/Scritchy Scratchy.*`, regenerate the `.br` sidecars for `.data`, `.framework.js` and `.wasm` (`brotli -q 11 -f -o "<file>.br" "<file>"`), and raise `cacheBust` in `web/app.js`.
 
