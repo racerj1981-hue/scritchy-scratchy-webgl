@@ -713,8 +713,9 @@ public static class Patches
 
     // Replacement for MusicManager.StartMusic(MusicType, float). Same order as the original:
     // optional start delay, challenge music override, "Started music" log, then the fixed start.
-    // MusicManager.StartMusic is the only entry point that starts music, so this hook covers all
-    // tracks.
+    // The other start paths in MusicManager (OnTicketUnlocked, OnGameSceneLoaded) call
+    // MusicPlayer.DoStartMusic, which is patched to StartTrackFixed, so every track uses the
+    // same fixed coroutine.
     public static void StartMusicManager(MusicManager self, MusicType type, float startDelay)
     {
         try
@@ -750,6 +751,15 @@ public static class Patches
     {
         yield return new WaitForSecondsRealtime(startDelay);
         StartMusicManager(self, type, 0f);
+    }
+
+    // Replacement for MusicPlayer.DoStartMusic(MusicTrack), the factory that returns the coroutine
+    // which starts a track. MusicManager has two more inline copies of the music start
+    // (OnTicketUnlocked and the OnGameSceneLoaded handler) that call this factory directly, so
+    // patching it makes every start path use the fixed coroutine below.
+    public static IEnumerator StartTrackFixed(MusicPlayer self, MusicTrack track)
+    {
+        return DoStartMusicFixed(self, track);
     }
 
     // WebGL music fix. The original code read AudioClip.samples / frequency and called
@@ -858,9 +868,25 @@ public static class Patches
             introSource.Play();
             float startedAt = Time.realtimeSinceStartup;
             if (loop == null) yield break;
-            float introLength = 0f;
-            if (samples > 0 && frequency > 0) introLength = (float)((double)samples / (double)frequency);
-            else if (intro.length > 0f) introLength = intro.length;
+            if (samples <= 0 || frequency <= 0)
+            {
+                // The clip was not ready in 3 s, so Play() may still start it late. Wait for the
+                // clip data while it plays (samples stays 0 until the clip is loaded) and time
+                // the intro from that moment. If the clip never loads, keep the intro only, so
+                // the loop can never start on top of it.
+                float playStart = Time.realtimeSinceStartup;
+                while (true)
+                {
+                    if (!IsMusicCurrent(self, track)) yield break;
+                    samples = intro.samples;
+                    frequency = intro.frequency;
+                    if (samples > 0 && frequency > 0) break;
+                    if (Time.realtimeSinceStartup - playStart > 3f) yield break;
+                    yield return null;
+                }
+                startedAt = Time.realtimeSinceStartup;
+            }
+            float introLength = (float)((double)samples / (double)frequency);
             // Both clips are loaded, so Play() starts each source in its own frame. Add a little
             // time so the loop starts right after the intro ends (never before it); the frame
             // step is about 0.02 s on a 60 Hz display.

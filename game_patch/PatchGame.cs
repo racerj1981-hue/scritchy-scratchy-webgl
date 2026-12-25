@@ -1005,9 +1005,10 @@ class PatchGame
     }
 
     // WebGL: PlayScheduled starts music loops far too early, so intro and loop tracks overlap.
-    // MusicManager.StartMusic is the only method that starts music (it builds the MusicPlayer
-    // coroutine itself; MusicPlayer.StartMusic is never called), so replace it with a helper
-    // that preloads the clips and starts the loop when the intro ends.
+    // MusicManager.StartMusic is replaced with a helper (challenge music override, "Started music"
+    // log, then the fixed start). MusicManager also has two inline copies of the music start
+    // (OnTicketUnlocked and the OnGameSceneLoaded handler) that call MusicPlayer.DoStartMusic
+    // directly, so that factory is replaced too; all paths then use Patches.DoStartMusicFixed.
     static void FixMusicPlayer(AssemblyDefinition asm, AssemblyDefinition patchesAsm)
     {
         TypeDefinition pt = patchesAsm.MainModule.GetType("Patches");
@@ -1024,6 +1025,18 @@ class PatchGame
         il2.Emit(OpCodes.Call, ImportHelper(asm, mgrDef));
         il2.Emit(OpCodes.Ret);
         Console.WriteLine("Patched MusicManager.StartMusic -> Patches.StartMusicManager");
+        TypeDefinition mp = asm.MainModule.GetType("MusicPlayer");
+        MethodDefinition doStart = mp != null ? mp.Methods.FirstOrDefault(x => x.Name == "DoStartMusic" && x.Parameters.Count == 1) : null;
+        MethodDefinition trackDef = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "StartTrackFixed") : null;
+        if (doStart == null || !doStart.HasBody || trackDef == null) { Console.WriteLine("ERROR: MusicPlayer.DoStartMusic patch target missing"); return; }
+        ClearBody(doStart);
+        doStart.Body.InitLocals = false;
+        ILProcessor il3 = doStart.Body.GetILProcessor();
+        il3.Emit(OpCodes.Ldarg_0);
+        il3.Emit(OpCodes.Ldarg_1);
+        il3.Emit(OpCodes.Call, ImportHelper(asm, trackDef));
+        il3.Emit(OpCodes.Ret);
+        Console.WriteLine("Patched MusicPlayer.DoStartMusic -> Patches.StartTrackFixed");
     }
 
     // Tell the web page when a scene transition starts and when the new scene has loaded, so the

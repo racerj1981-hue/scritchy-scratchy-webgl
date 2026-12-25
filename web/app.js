@@ -166,7 +166,7 @@
   var buildUrl = "Build";
   var baseName = "Scritchy Scratchy";
   var enc = encodeURIComponent;
-  var cacheBust = "?v=35";
+  var cacheBust = "?v=36";
   var loaderUrl = buildUrl + "/" + enc(baseName) + ".loader.js" + cacheBust;
   var config = {
     arguments: [],
