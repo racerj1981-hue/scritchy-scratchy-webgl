@@ -713,8 +713,8 @@ public static class Patches
 
     // Replacement for MusicManager.StartMusic(MusicType, float). Same order as the original:
     // optional start delay, challenge music override, "Started music" log, then the fixed start.
-    // (MusicManager builds the MusicPlayer coroutine itself, so patching MusicPlayer.StartMusic
-    // alone does nothing.)
+    // MusicManager.StartMusic is the only entry point that starts music, so this hook covers all
+    // tracks.
     public static void StartMusicManager(MusicManager self, MusicType type, float startDelay)
     {
         try
@@ -755,8 +755,8 @@ public static class Patches
     // WebGL music fix. The original code read AudioClip.samples / frequency and called
     // AudioSource.PlayScheduled(start + length). On WebGL the clip data loads asynchronously and
     // the long loop clips take about 1 s to decode, so the loop started right after the intro
-    // began and both tracks played together (the theme sounded doubled). Now the intro plays,
-    // the loop clip is preloaded with LoadAudioData(), and the loop starts with Play() when the
+    // began and both tracks played together (the theme sounded doubled). Now both clips are
+    // preloaded with LoadAudioData(), the intro plays, and the loop starts with Play() when the
     // intro has finished. AudioClip.samples / frequency stay 0 on WebGL until the clip is loaded
     // and Time.unscaledTime does not track real time, so the wait uses realtimeSinceStartup. If
     // the track changes or stops during the intro, the wait is cancelled.
@@ -765,7 +765,6 @@ public static class Patches
         try
         {
             if (self == null) return;
-            try { SS_HideLoader(); } catch (Exception) { }
             object current = GetField(self, "currentMusic");
             if (current != null)
             {
@@ -836,43 +835,36 @@ public static class Patches
         {
             introSource.volume = 1f;
             introSource.clip = intro;
-            introSource.Play();
-            if (loop == null) yield break;
-            float startedAt = Time.realtimeSinceStartup;
             musicSource.clip = loop;
-            // WebGL decodes an audio clip's data when it is first needed; the long loop clips
-            // take about 1 s to decode, and AudioSource.Play() on an unloaded clip starts late.
-            // Start loading the loop clip now so Play() starts at once when the intro ends.
-            try { loop.LoadAudioData(); } catch (Exception) { }
-            // WebGL loads clip data asynchronously: samples and frequency are 0 until the clip
-            // is ready. Poll until the length is known.
-            while (Time.realtimeSinceStartup - startedAt < 0.2f)
-            {
-                if (!IsMusicCurrent(self, track)) yield break;
-                yield return null;
-            }
+            // WebGL decodes an audio clip's data when it is first needed (the long clips take
+            // about 1 s), and AudioSource.Play() on an unloaded clip starts late. That shifts
+            // the real start of the intro away from Play(), so load the intro first and wait
+            // until its length is known. Then start the intro and time the loop from that
+            // moment. The loop clip loads in the background while the intro plays.
+            try { intro.LoadAudioData(); } catch (Exception) { }
+            try { if (loop != null) loop.LoadAudioData(); } catch (Exception) { }
             int samples = 0;
             int frequency = 0;
+            float loadStart = Time.realtimeSinceStartup;
             while (true)
             {
                 if (!IsMusicCurrent(self, track)) yield break;
                 samples = intro.samples;
                 frequency = intro.frequency;
-                if ((samples > 0 && frequency > 0) || Time.realtimeSinceStartup - startedAt > 2.5f) break;
-                float w0 = Time.realtimeSinceStartup;
-                while (Time.realtimeSinceStartup - w0 < 0.05f)
-                {
-                    if (!IsMusicCurrent(self, track)) yield break;
-                    yield return null;
-                }
+                if ((samples > 0 && frequency > 0) || Time.realtimeSinceStartup - loadStart > 3f) break;
+                yield return null;
             }
+            if (!IsMusicCurrent(self, track)) yield break;
+            introSource.Play();
+            float startedAt = Time.realtimeSinceStartup;
+            if (loop == null) yield break;
             float introLength = 0f;
             if (samples > 0 && frequency > 0) introLength = (float)((double)samples / (double)frequency);
             else if (intro.length > 0f) introLength = intro.length;
-            // On WebGL the intro source starts about 0.12 s after Play() (the game's own start
-            // latency), while the preloaded loop clip starts in the same frame as Play(). Add a
-            // little time so the loop starts at the end of the intro and not before it.
-            float wait = introLength > 0f ? introLength + 0.09f : 0f;
+            // Both clips are loaded, so Play() starts each source in its own frame. Add a little
+            // time so the loop starts right after the intro ends (never before it); the frame
+            // step is about 0.02 s on a 60 Hz display.
+            float wait = introLength > 0f ? introLength + 0.02f : 0f;
             // WebGL: AudioSource.time, isPlaying and Time.unscaledTime do not track real time
             // reliably, so use realtimeSinceStartup for the wait.
             while (Time.realtimeSinceStartup - startedAt < wait)
@@ -889,6 +881,16 @@ public static class Patches
             introSource.volume = 0f;
             if (loop == null) yield break;
             musicSource.clip = loop;
+            // No intro: load the loop clip first so Play() does not start it late.
+            try { loop.LoadAudioData(); } catch (Exception) { }
+            float loopStart = Time.realtimeSinceStartup;
+            while (loop.samples <= 0 || loop.frequency <= 0)
+            {
+                if (!IsMusicCurrent(self, track)) yield break;
+                if (Time.realtimeSinceStartup - loopStart > 3f) break;
+                yield return null;
+            }
+            if (!IsMusicCurrent(self, track)) yield break;
             musicSource.Play();
         }
     }
@@ -941,12 +943,14 @@ public static class Patches
     }
 
     // OnSceneLoaded fires while the synchronous WebGL scene load still blocks the main thread.
-    // Wait for a few frames of the new scene, then hide the page loading cover.
+    // Wait for a few frames of the new scene, then hide the page loading cover. This is the only
+    // place that hides the cover (music start no longer touches it). Time.unscaledTime runs fast
+    // on this WebGL build, so the 0.15 s settle uses realtimeSinceStartup.
     private static IEnumerator DoEndSceneLoader()
     {
         for (int i = 0; i < 4; i++) yield return null;
-        float t0 = Time.unscaledTime;
-        while (Time.unscaledTime - t0 < 0.15f) yield return null;
+        float t0 = Time.realtimeSinceStartup;
+        while (Time.realtimeSinceStartup - t0 < 0.15f) yield return null;
         try { SS_HideLoader(); } catch (Exception) { }
     }
 }

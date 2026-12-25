@@ -1005,23 +1005,12 @@ class PatchGame
     }
 
     // WebGL: PlayScheduled starts music loops far too early, so intro and loop tracks overlap.
-    // Replace MusicPlayer.StartMusic with a helper that starts the loop when the intro ends.
+    // MusicManager.StartMusic is the only method that starts music (it builds the MusicPlayer
+    // coroutine itself; MusicPlayer.StartMusic is never called), so replace it with a helper
+    // that preloads the clips and starts the loop when the intro ends.
     static void FixMusicPlayer(AssemblyDefinition asm, AssemblyDefinition patchesAsm)
     {
-        TypeDefinition t = asm.MainModule.GetType("MusicPlayer");
-        MethodDefinition m = t != null ? t.Methods.FirstOrDefault(x => x.Name == "StartMusic" && x.Parameters.Count == 1) : null;
         TypeDefinition pt = patchesAsm.MainModule.GetType("Patches");
-        MethodDefinition def = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "StartMusicFixed") : null;
-        if (m == null || !m.HasBody || def == null) { Console.WriteLine("ERROR: MusicPlayer.StartMusic patch target missing"); return; }
-        ClearBody(m);
-        m.Body.InitLocals = false;
-        ILProcessor il = m.Body.GetILProcessor();
-        il.Emit(OpCodes.Ldarg_0);
-        il.Emit(OpCodes.Ldarg_1);
-        il.Emit(OpCodes.Call, ImportHelper(asm, def));
-        il.Emit(OpCodes.Ret);
-        Console.WriteLine("Patched MusicPlayer.StartMusic -> Patches.StartMusicFixed");
-        // MusicManager.StartMusic builds the MusicPlayer coroutine itself, so it needs the hook too.
         TypeDefinition mm = asm.MainModule.GetType("MusicManager");
         MethodDefinition mgrStart = mm != null ? mm.Methods.FirstOrDefault(x => x.Name == "StartMusic" && x.Parameters.Count == 2) : null;
         MethodDefinition mgrDef = pt != null ? pt.Methods.FirstOrDefault(x => x.Name == "StartMusicManager") : null;
